@@ -1489,3 +1489,589 @@ association otherwise than for the purposes of profit or gain to the
 individual members of that society or association,
 (c) [Repealed.]
 is exempt from income tax.
+
+## 25A. EXEMPTION OF CHARITABLE BODIES.
+(1) In this section, “charitable purpose” means relief of the poor, education
+and medical relief or any other object of general public utility not involving an
+activity for profit.
+(2) The income of an approved body or institution established for charitable
+purposes is exempt from income tax.
+(3) An institution or body may be approved by the Commissioner General by a
+notice in the National Gazette where–
+(a) it is evidenced by an irrevocable trust deed duly executed; and
+(b) no benefit accrues to the settlor of the trust or the trustee; and
+(c) not less than 80% of its income is utilized for the purpose for which the
+trust was established; and
+(d) regular books of account are maintained.
+(4) The Commissioner General may allow accumulation of income for a
+specified period where he is satisfied that the accumulation is necessary for
+achieving the main object for which the trust was established.
+(5) An institution or body shall be allowed exemption under Subsection (2) for
+a period of five years.
+(6) The Commissioner General may extend exemption to an institution or body
+from time to time for further periods of not more than five years at a time.
+(7) The exemption granted to an already prescribed institution or body shall
+cease to have effect on expiry of five years from the date of exemption or on 31
+December 2000 whichever is later, except where the institution has applied for the
+extension of exemption before the expiry of five years or before the specified date.
+
+## 26. EXEMPTION OF TRADE UNIONS, ETC.
+The income of a trade union, or of an association of employers or employees
+registered under any Act relating to the settlement of industrial disputes is exempt
+from income tax.
+
+## 27. EXEMPTION OF CERTAIN NON-PROFIT BODIES.
+The income of a society, association or club that is not carried on for the
+purposes of profit or gain to its individual members and is–
+(a) a society, association or club established for musical purposes, or for the
+encouragement of music, art, science or literature; or
+(b) a society, association or club established for the encouragement or
+promotion of an athletic game or athletic sport in which human beings
+are the sole participants; or
+(c) a society, association or club established for the purpose of promoting
+the development of aviation or of the agricultural, pastoral,
+horticultural, viticultural, manufacturing, human or industrial
+resources of Papua New Guinea,
+is exempt from income tax.
+
+## 28. EXEMPTION OF CERTAIN FUNDS.
+The income of a fund established for the purpose of enabling scientific research
+to be conducted by or in conjunction with a public university or public hospital is
+exempted from income tax if the fund is being applied for the purpose for which it
+was established.
+
+## 29. EXEMPTION OF PENSION, ETC.
+(1) The following pensions, allowances and other payments are exempt from
+income tax or salary or wages tax:–
+(a) pensions and attendants’ allowances paid, and payments of a like
+nature made by the Government of Australia, under the Repatriation
+Act 1920-1958, the Repatriation (Far East Strategic Reserve) Act 1956 or
+the Seamen’s War Pensions and Allowances Act 1940-1958;
+(b) pensions and allowances paid, and payments made, by the Government
+of Australia or by the Government of the United Kingdom, being
+pensions, allowances or payments that, in the opinion of the
+Commissioner General, are of a similar nature to pensions, allowances
+or payments specified in Paragraph (a);
+(c) wounds and disability pensions of the kinds specified in Section 380(2)
+of the United Kingdom Income Tax Act 1952;
+(d) pensions, allowances, endowments or benefits paid by the Government
+of Australia under the Social Services Act 1947-1958;
+(e) allowances paid by the Government of Australia under the Tuberculosis
+Act 1948;
+(f) allowances under Part III of the Public Service (Overseas Officers’
+Allowances) Determination 1968 and child allowances paid by the State,
+a public authority or the Government of Australia which, in the opinion
+of the Commissioner General, are substantially analogous to such
+allowances;
+(g) allowances and expenses to disabled persons paid by the Government of
+Australia under Part IV of the Re-establishment and Employment Act
+1945-1958;
+(h) re-employment allowances under Division VI.2 of the Re-establishment
+and Employment Act 1945-1958;
+(i) any allowance or other amount provided by the State, a public authority
+or the Government of Australia in connection with the education of a
+person referred to in Section 213A(1), whether provided voluntarily, by
+agreement or by compulsion of law;
+(j) pensions paid from 1 July 1974 to a person resident in Australia and
+who is not a resident of Papua New Guinea;
+(k)36 [Repealed.]
+(l) allowances or expenses paid to meet the annual fees imposed by a school
+or college for the purpose of educating a student child of an employee
+but not including expenses of tertiary studies;
+(m) pensions, benefits and lump sum payments paid under the
+Parliamentary Members’ Retirement Benefits Act 1997;
+(n)37 [Repealed.]
+(o) distributions by a unit trust or property unit trust;
+(p) benefits paid in cash as a substitute for benefits otherwise provided in
+kind (being benefits that, had they been provided in kind would not
+have been convertible into cash) pursuant to a determination of the
+Parliamentary Salaries and Remuneration Commission but not
+including, where there is a value prescribed for such benefit provided in kind or as an allowance for the purposes of Section 65E, the value so
+prescribed;
+(q) benefits by way of a subsidy provided by an employer to an employee
+(being a citizen) towards the capital cost of purchasing a residential
+dwelling under a low cost housing scheme approved by the
+Commissioner General;
+(r)38 repayable amounts advanced to a first home owner for the purpose of
+purchasing property used for housing the cost of which was K75,000.00
+or less where these advances have been debited against amounts owed
+in respect of recreation leave, furlough, superannuation or gratuity
+entitlements; and
+(s)39 distribution of an employee’s own contributions from an authorized
+superannuation fund from 1 January 1993.
+(t)40 income derived from investments held by a retirement savings account,
+to the extent prescribed;
+(u)41 amounts not exceeding the prescribed sum, drawn from a retirement
+savings account.
+(2) The exemptions provided for in Subsection (1)(a) to (i), inclusive, apply only
+if such income is exempt from income tax, under the income tax laws of the country
+making the payment, when paid to a resident of that country.
+
+## 30. ALIMONY EXEMPT IN CERTAIN CASES.
+Income received by way of periodical payments in the nature of alimony or
+maintenance by a woman from her husband or former husband is exempt from
+income tax or salary or wages tax if, for the purpose of making the payments, the
+husband or former husband, as the case may be, has not divested himself of any
+income-producing assets or diverted from himself income upon which he would
+otherwise have been liable to tax.
+
+## 31. EXEMPTION OF INTERNATIONAL TRADE FINANCIAL INSTITUTIONS.
+The income of the following international trade financial institutions are
+exempt:–
+(a) Multilateral Investment Guarantee Agency;
+(b) Export Finance Insurance Corporation of Australia;
+(c) European Investment Bank.
+
+## 32 - 34. [REPEALED.]
+## 35. EXEMPTION OF CERTAIN INTEREST INCOME.
+(1) In this section–
+“financial institution” means the Bank of Papua New Guinea and a bank
+or financial institution licensed under the Banks and Financial
+Institutions Act 2000;
+46“long term bond” means a fixed interest security approved by the Central
+Bank issued by the State or a resident corporation or society with a
+maturity date not less than five years from the date of issue.
+(2) Interest income credited to a person shall be exempt from income tax to the
+following extent:–
+(a)47 interest income derived by any person from a long term bond issued on
+or before 16 November 2004;
+(b)48 [Repealed.]
+(c) interest income derived by any person from a foreign currency deposit
+where–
+(i) the Bank of Papua New Guinea has given its authority under the
+Central Banking (Foreign Exchange and Gold) Regulation 1973
+for the placing of that deposit in a foreign currency with a
+financial institution appointed as an authorized dealer under
+Section 2(1) of that Regulation; and
+(ii) [Repealed.]
+(d) interest derived by the New Ireland Trust Fund from Mineral Resources
+Development Corporation Pty Limited pursuant to a European
+Investment Bank Loan Agreement dated 28 December 1995;
+(e) interest derived by a non-resident lender from a company engaged in
+mining, petroleum or gas operations in Papua New Guinea, to the extent such interest is payable under a financial arrangement approved
+by the Bank of Papua New Guinea.
+(3) Interest paid on an amount deposited on behalf of a person subject to a
+legal disability where the amount deposited was paid pursuant to an order of a court
+and the interest is not paid over to the person by reason of the person remaining
+under a legal disability is exempt from income tax.
+
+## 35A. EXEMPTION OF CERTAIN INCOME FROM FISHING OPERATIONS.
+(1) Subject to Subsection (2), income derived by a non-resident company or its
+employees from fishing operations in territorial waters or from other activities in
+relation to such fishing operations is exempt from income tax or salary or wages tax.
+(2) Subsection (1) applies only to fishing operations or other activities in
+relation to such fishing operations carried out by a non-resident company under an
+Agreement with the State where the Agreement was signed on or before 25 May 1992
+and the State receives or is entitled to receive fees in relation to the company’s
+operations in accordance with the Treaty on Fisheries between the State and the
+United States of America.
+(3) The exemption under this section shall extend to income by way of fees
+from the charter of vessels to another person where the charterer is a person exempt
+under Subsections (1) and (2) and the Agreement referred to in Subsection (2) makes
+provision for such charter.
+
+## 36. EXEMPTION OF INCOME DERIVED BY NON-RESIDENT OUT OF PAPUA NEW GUINEA.
+Income derived by a non-resident from sources wholly out of Papua New Guinea is exempt from income tax or salary or wages tax.
+
+## 36A(51). [REPEALED.]
+
+## 36B. EXEMPTION OF INCOME FROM SALE OF SHARES ON PORT MORESBY STOCK EXCHANGE.
+52Income derived from the sale of shares on the Port Moresby Stock Exchange
+by a non-resident beneficial shareholder is exempt from income tax.
+
+## 37. EXEMPTION OF CERTAIN PAY AND ALLOWANCES OF MEMBERS OF DEFENCE FORCE, ETC.
+The pay and allowances earned in Papua New Guinea by a person enlisted in
+or appointed to the naval, military or air forces of the government of a country
+outside Papua New Guinea as a member of those forces are exempt from income tax or salary or wages tax if the pay and allowances are not paid, given or granted by
+Papua New Guinea or by Australia.
+(2) . . . [Omitted]
+(3) . . . [Omitted]
+
+## 38. EXEMPTION OF INCOME OF PERSONS ASSISTING IN DEFENCE OF AUSTRALIA OR PAPUA NEW GUINEA
+Income derived by a person visiting Papua New Guinea from an occupation
+carried on by him while in Papua New Guinea is exempt from income tax or salary or
+wages tax if, in the opinion of the Minister, the visit and occupation are primarily
+and principally directed to assisting the government in the defence of Papua New
+Guinea and the Commissioner General is satisfied that the income is not exempt
+from income tax in the country where the person is ordinarily resident.
+
+## 39. EXEMPTION OF INTERNATIONAL ORGANIZATIONS, ETC.
+(1) The income of a prescribed organization of which Papua New Guinea and
+one or more other countries are members is exempt from income tax or salary or
+wages tax.
+(2) The official salary and emoluments of an official of a prescribed
+organisation of which Papua New Guinea and one or more other countries are
+members are, to the prescribed extent and subject to the prescribed conditions,
+exempt from income tax or salary or wages tax.
+
+## 40. EXEMPTION OF SCHOLARSHIPS, ETC.
+(1) Income derived by way of a scholarship, bursary or other educational
+allowance by a student receiving full-time education at a school, college or university,
+other than an amount received by the student from a person or authority upon
+condition that the student will (or will, if required) render, or continue to render,
+services to that person or authority, is exempt from income tax or salary or wages
+tax.
+(2) Income derived by way of an educational allowance in respect of a student,
+being an allowance paid by the State (other than an allowance paid upon condition
+that the student will, or will, if required, render or continue to render, services to the
+State), is exempt from income tax or salary or wages tax.
+(3) Income derived by way of an education allowance (other than an allowance
+paid upon condition that the student shall, or shall if required, render or continue to
+render service to the person paying or incurring the allowance), being the cost of
+annual fees imposed by a school or college, other than for tertiary studies, to the
+extent that the allowance does not exceed the cost incurred, is exempt from income
+tax or salary or wages tax.
+(4) Income derived by way of a scholarship, bursary or educational or living or
+other allowance (being a scholarship, bursary or allowance provided by the government of a country outside Papua New Guinea) by a person who is pursuing in
+a country outside Papua New Guinea a course of study or training, and who is in that
+country substantially for the purpose of pursuing that course, is exempt from income
+tax or salary or wages tax.
+
+## 40AA. EXEMPTION OF CERTAIN TRAVEL BENEFITS.
+53Income or any benefit assessable under this Act, derived by an employee by
+way of–
+(a)
+(i) one annual leave fare for himself and his family paid from his
+place of employment to the employee’s place of origin or
+recruitment; and
+(ii) additional leave fares for travel within Papua New Guinea to a
+person employed solely in, or in connection with a mining lease,
+special mining lease or mining project or prospecting authority
+granted under the Mining Act 1992, or a pipeline licence or a
+petroleum development licence granted under the Oil and Gas
+Act 1998; and
+(iii) additional leave fares, where due to remoteness, or hardship as a
+result of being located in a remote area away from urban centres,
+and the Commissioner General is satisfied that the conditions
+warrant additional leave fares due to remoteness or hardship; or
+(b) recreational fares and accommodation within Papua New Guinea, to a
+value not exceeding the total value of the benefit allowable under
+Paragraph (a),
+is exempt from income tax or salary and wages tax provided that the income or
+benefit is applied exclusively for the purposes referred to in Paragraph (a) or (b).
+
+## 40A. EXEMPTION OF SAVINGS AND LOAN SOCIETIES.
+The income of Savings and Loan Societies is exempt from income tax.
+
+## 40B - 4154. [REPEALED.]
+
+## 42. EXEMPTION OF CERTAIN DIVIDENDS.
+(1) The assessable income of a shareholder does not include dividends paid
+wholly and exclusively out of profits arising from the sale or revaluation of assets not
+acquired for the purpose of resale at a profit, if the dividends paid from those profits
+are satisfied by the issue of shares (other than redeemable shares) of the company
+declaring the dividends.
+
+(2) For the purposes of Subsection (1), a share issued by a company shall be
+deemed to be a redeemable share if–
+(a) the share is, or at the option of the company is to be, liable to be
+redeemed; or
+(b) the share was issued in pursuance of, or as part of, an agreement or
+arrangement, whether oral or in writing and whether entered into
+before or after the commencement of this subsection, that had the
+purpose, or purposes that included the purpose, of enabling the
+company, by means of the redemption, purchase or cancellation, or of a
+reduction in the paid-up value, of that share or of any other share in the
+company, to pay, transfer or apply to, on behalf of or at the direction of
+the person to whom the share was issued or any other person, whether
+upon the exercise of an option by the company or by any other person or
+not, any money or other property other than shares in the company.
+(3) The assessable income of a shareholder does not include the amount of any
+dividends paid directly or indirectly out of income that was assessable income from
+petroleum operations or assessable income from gas operations, but only to the
+extent that the Commissioner General is satisfied that they were so paid.
+(4)55 [Repealed.]
+
+## 43(56). [REPEALED.]
+
+## 43A. REDEMPTION OF PREMIUM SECURITIES REDEEMABLE AT A PREMIUM.
+(1) Subject to Subsection (2), no part of the amount received by a person upon
+the redemption of a Territory Premium Security, other than a part of that amount
+paid as accrued interest, shall, for any purpose of this Act, be taken to be income
+derived by that person.
+(2) Subsection (1) does not affect the operation of this Act in relation to the
+redemption of a Territory Premium Security owned by a person where, if the bond
+had been sold by that person at the time of the redemption–
+(a) the proceeds of the sale; or
+(b) any profit arising from the sale,
+would have been included in the assessable income of that person.
+(3) In this section, “Territory Premium Security” means a security of
+Papua New Guinea issued under the Loan Securities Act 1960 and bearing on its face
+the words “Territory Premium Bond” or any other such security redeemable at a
+premium and declared by the Treasurer, by notice in the Gazette, to be a Territory
+Premium Security for the purposes of this section.
+
+## 44. LIMITATION OF EXEMPTION.
+
+Where any income is exempt from income tax or salary or wages tax, the
+exemption is limited to the specified or original recipient of the income and does not
+extend to persons receiving payments from that recipient, although the payments
+may be made wholly or in part out of that income.
+
+## 45. LIABILITY TO FURNISH RETURNS NOT AFFECTED BY EXEMPTION.
+The exemption of any income from income tax or salary or wages tax does not
+exempt a person from furnishing a return or information that is required by the
+Commissioner General or from including in his return such information as is
+prescribed or as is required by the Commissioner General.
+
+# Division 1A.
+# Export Incentives.
+
+45A. INTERPRETATION.
+
+(1) In this Division, unless the contrary intention appears–
+“allowable deductions” means all deductions that would be allowable under
+this Act if no part of the income of the taxpayer was exempted from tax
+by the operation of this Division;
+“average export sales” means an amount equal to the export sales of the
+base period divided by three;
+“base period” means the three years of income immediately preceding the
+year of income in respect of which an exemption under this Division is
+claimed;
+“consideration receivable”, in relation to a sale or other disposal of export
+goods, means–
+(a) in the case of a sale or disposal other than one to which
+Paragraph (b) applies–the amount or value of the consideration
+for the sale or disposal; or
+(b) where the sale or disposal is part of or is connected with a
+transaction in which any other assets are sold or disposed of–such
+part of the amount or value of the consideration as the
+Commissioner General is satisfied is attributable to the sale or
+disposal of the export goods,
+reduced by any amounts paid or payable (otherwise than as an agent) by
+the person selling or disposing of the goods, by way of freight for
+carriage of the goods outside Papua New Guinea or by way of insurance
+or other outgoings in relation to the goods attributable to events or
+contingencies occurring or arising, or services performed, after the placing of the goods upon a ship or aircraft for export from Papua New
+Guinea;
+“declared year of income” means the year in respect of which the taxpayer
+became entitled to the exemption offered under Section 45B;
+“export goods” means goods exported from Papua New Guinea by the
+taxpayer, being goods–
+(a) which were manufactured by the taxpayer in Papua New Guinea;
+and
+(b) which were sold or disposed of by the taxpayer; and
+(c) of which the taxpayer was the owner at the time of the sale or
+disposal; and
+(d) which are not non-qualifying goods; and
+(e) which are qualifying goods;
+“export sales” means the consideration received by the taxpayer in relation
+to the sale or other disposal of export goods;
+“new manufactured product” has the meaning ascribed to it in Section 1 of
+the Industrial Development (Wage Subsidy) Act 1984;
+“non-qualifying goods”, in relation to export goods means–
+(a) goods exported by way of gift; and
+(b) goods taken or sent out of Papua New Guinea with the intention
+that they will at some later time be returned to Papua New
+Guinea otherwise than for repair or replacement;
+(c) goods which are sold by retail to persons departing from Papua
+New Guinea; and
+(d) such other goods as are prescribed as non-qualifying goods for the
+purposes of this Division; and
+(e) goods (except new manufactured products) not prescribed as
+qualifying goods;
+“qualifying goods”, in relation to export goods, means such goods, or goods
+included in such classes of goods, as are prescribed for the purposes of
+this Division, or new manufactured products.
+(2) For the purposes of calculating the average export sales of a taxpayer,
+where during a year of income the taxpayer acquired, by purchase or otherwise, an
+existing business, the export sales of the taxpayer for the base period shall be
+deemed to be an amount equal to the sum of the export sales derived by the taxpayer
+during the base period and the export sales derived by each other person who owned
+that business during that period.
+
+## 45B. EXEMPTION RELATED TO EXPORT SALES.
+(1) Subject to Subsection (3) and Section 45C, where a taxpayer first derives
+income from export sales after 1 September 1984–
+(a) 100% of the amount of the export sales made prior to the last day of the
+third year of income following the year in which export sales
+commenced; and
+(b) 100% of the amount by which the export sales for each subsequent year
+exceeds the average export sales,
+shall be exempt income.
+(2) Subject to Subsection (3) and Section 45C, where a taxpayer derives income
+from export sales before 1 September 1984–
+(a) in any year of income which commenced prior to 1 January 1982 or any
+approved substituted accounting period in lieu thereof, 50% of the
+amount by which the export sales for the year of income exceeds the
+average export sales; or
+(b) in any year of income which commenced on or after 1 January 1982, but
+prior to 1 January 1984, or any approved substituted accounting period
+in lieu thereof, 100% of the amount by which the export sales for the
+year of income exceeds the average export sales; or
+(c) in any year of income which commenced on or after 1 January 1984, or
+any approved substituted accounting period in lieu thereof–
+(i) 100% of the amount by which the export sales made prior to 1
+September 1984 exceed 75% of the average export sales; and
+(ii) 100% of the amount derived from export sales made after 1
+September 1984 but prior to the end of the third year of income
+following the date of the commencement of export sales; and
+(iii) 100% of the amount by which the export sales for each
+subsequent year exceeds the average export sales,
+shall be exempt income.
+(3) The provisions of Subsections (1) and (2) shall apply to income derived from
+export sales during each of the seven years commencing with the declared year of
+income.
+
+## 45C. EXEMPTION IN RESPECT OF RESTRICTED PERIOD.
+Where, during a year of income, a taxpayer acquired, by purchase or
+otherwise, or disposed of, an existing business, the exempt income of the taxpayer
+under Section 45B in relation to that business shall be no greater than that which
+would have accrued to the previous owner had the business not been disposed of.
+
+## 45D. CALCULATION WHERE GOODS QUALIFY FOR PART PERIOD ONLY.
+(1) Where, during a year of income, goods in respect of which this Division
+would otherwise apply became non-qualifying goods, the calculation of the export
+sales for the base period shall be adjusted by excluding those goods, for the purposes
+of calculating any increase in export sales in accordance with this Division.
+(2) Where, during a year of income, goods that were not qualifying goods
+became qualifying goods, calculation of export sales for the base period shall be
+adjusted by including those goods, for the purpose of calculating any increase in
+export sales in accordance with this Division.
+
+## 45E. ARRANGEMENTS TO INCREASE EXEMPTIONS.
+Notwithstanding anything in this Division, where the Commissioner General
+is of the opinion that arrangements have been made between a taxpayer and any
+other person with a view to the affairs of the taxpayer being so conducted to have the
+effect of obtaining for the taxpayer an improper advantage under this Division that
+he would not, but for that arrangement, have otherwise obtained, the amount of
+exempt income calculated under this Division in respect of that taxpayer shall not
+exceed the amount that, in the opinion of the Commissioner General, would have
+been calculated if that arrangement had not been made.
+
+## 45F. MODIFICATION OF TAX INFORMATION.
+(1) Subject to Subsection (2), where, after considering the information
+furnished or otherwise available to him as to the amount of export sales of a taxpayer
+for a year of income or for the base period, the Commissioner General is not satisfied
+as to the accuracy of that information, he is not required to determine the
+appropriate amount or the amount of income of the taxpayer that, but for this
+section, would have been exempt income under this Division.
+(2) Where, in a case where Subsection (1) would otherwise apply, the
+Commissioner General is satisfied that the amount of export sales of the taxpayer for
+the year of income or the base period does not exceed a particular amount, but he is
+not satisfied that it is less than that particular amount, that particular amount shall
+be deemed to be the amount of the relevant export sales for the purpose of
+determining the exempt income of the taxpayer under this Division.
+(3) Where, within the time within which he is required to furnish a return of
+his income for a year of income, or within such further time as the Commissioner
+General permits, a taxpayer makes application in writing to the Commissioner
+General for a reduction of the amount that would otherwise be the amount of his
+export sales for the base period for the purpose of determining exempt income under
+this Division, on the grounds that, by reasons of abnormal trading conditions or other
+extraordinary circumstances during the base period the amount of export sales for
+the base period is greater than it would otherwise have been and that he is, by
+reason of that fact, under an unfair disadvantage, the Commissioner General may, for the purposes of this Division, make such adjustments in respect of the amount of
+those export sales as he thinks fit.
+
+## 45G. DEDUCTIONS IN CALCULATING EXEMPTION.
+
+(1) Subject to Subsection (2), where, in a year of income a taxpayer derives any
+income which is exempt under this Division, the amount to be excluded from his
+allowable deductions for the year of income shall be the amount of the allowable
+deductions (excluding any amount allowable under Section 72C) relating to that
+exempt income or, where the Commissioner General is satisfied that the amount
+cannot accurately be determined, an amount which bears to that total allowable
+deduction relating to the business from which the exempt income arose the same
+ratio as the exempt income under this Division bears to the total income arising from
+carrying on that business during the year of income.
+(2) The amount to be excluded under Subsection (1) from a taxpayer’s
+allowable deductions shall not exceed the amount of exempt income referred to in
+that subsection.
+
+## 45H. GAINING IMPROPER ADVANTAGES, ETC.
+(1) A taxpayer, or where the taxpayer is a company, the company, or a public
+officer or a director, servant or agent of the company, who or which, by any act,
+default or neglect, or by any fraud or contrivance whatever, gains or attempts to gain
+an improper advantage or an exemption to which he or it or his company would not
+lawfully be entitled under this Division, is guilty of an offence.
+Penalty: 57A fine of not less than K1,000.00 and not exceeding K50,000.00.
+(2) In addition to any fine imposed under Subsection (1), the Court before
+which the action is brought may order the person or company, as the case may be, to
+pay to the Commissioner General a sum not exceeding double the amount of tax that,
+in the opinion of the court, was avoided or attempted to be avoided.
+(3) Without derogating the provisions of any other law, where the court is
+satisfied that the commission of an offence against this section was counselled or
+assisted in any way by any other person (whether in a professional or other capacity)
+the court may order that person to be liable, or jointly and severally liable with any
+other person, for the payment of the additional tax under Subsection (2).
+
+# Division 1B.
+## Rural Development Incentive.
+## 45I. INTERPRETATION.
+(1) In this Division, unless the contrary intention appears–
+“existing business” means a business or enterprise which, in the opinion of
+the Commissioner General, was carried on by the taxpayer or any other person at any time prior to 1 January 1988 and includes a business or
+enterprise which formed part of an existing business;
+“rural development area” means a prescribed rural area but not including
+any such area in which is situated a Petroleum Development Licence
+issued under the Oil and Gas Act 1998 or a Special Mining Lease issued
+under the Mining Act 1992;
+“rural development income” means the income, as defined in Section 45J,
+derived from carrying on a rural development industry in a rural
+development area;
+“rural development industry” means a prescribed industry, which may
+include a service, primary or other industry but shall not include–
+(a) an industry engaged in the exploitation, extraction, processing or
+transportation of the non-renewable natural resources of Papua
+New Guinea; or
+(b) an industry that does not, through a fixed base located in the
+rural development area, carry on business on an ongoing basis in
+that rural development area.
+(2) Notwithstanding Subsection (1), where the Commissioner General is
+satisfied that a business was established in a prescribed rural area prior to the later
+of–
+(a) 7 November 1989; or
+(b) the date of issue of a Special Mining Lease or a Petroleum Development
+Licence in the prescribed rural area,
+this Division shall apply to the taxpayer as if the Special Mining Lease or Petroleum
+Development Licence had not been issued.
+
+## 45J. RURAL DEVELOPMENT INCOME.
+
+(1) The rural development income derived by a taxpayer is, subject to
+Subsection (2), the amount remaining after deducting from the assessable income
+derived from the assessable income derived from carrying on a rural development
+industry in a rural development area all allowable deductions relating to that
+income.
+(2) Where the Commissioner General–
+(a) having regard to any connection between a taxpayer carrying on a rural
+development industry and to a taxpayer carrying on any other industry
+or business, is satisfied that the parties were not dealing at arm’s
+length; or
+(b) is satisfied that the rural development income derived by a taxpayer
+carrying on a rural development industry and any other industry or
+business is greater or less than would have been the case had that other
+industry or business not been carried on; or 
+(c) is of the opinion that arrangements have been made between the
+taxpayer and any other person with a view to the affairs of the taxpayer
+being so conducted as to have the effect of obtaining for the taxpayer an
+improper advantage under this Division, that he would not, but for
+those arrangements, have otherwise obtained,
+then the amount of rural development income calculated under this Division in
+respect of that taxpayer shall not exceed the amount that, in the opinion of the
+Commissioner General, would have been calculated had–
+(d) those dealings been at arm’s length; or
+(e) the rural development industry been carried on as a separate and
+distinct enterprise; or
+(f) those arrangements not been made,
+and the Commissioner General may, for the purposes of this Act, make such
+adjustments to any rural development income or taxable income declared, or which
+should have been declared, by any taxpayer as, in his view, are necessary to give
+effect to that correction.
+
+## 45K. GAINING IMPROPER ADVANTAGE, ETC.
+(1) A taxpayer, or where the taxpayer is a company, the company, or a public
+officer or a director, servant or agent of the company, who or which, by any act,
+default or neglect, or by any fraud or contrivance whatever, gains or attempts to gain
+an improper advantage or an exemption to which he or it or his company would not
+lawfully be entitled under this Division, is guilty of an offence.
+Penalty: 58A fine of not less than K1,000.00 and not exceeding K50,000.00.
+(2) In addition to any fine imposed under Subsection (1), the Court may order
+the person or company, as the case may be, to pay to the Commissioner General a
+sum not exceeding double the amount of tax that, in the opinion of the Court, was
+avoided or attempted to be avoided.
+(3) Without derogating the provisions of any other law, where the Court is
+satisfied that the commission of an offence against this section was counselled or
+assisted in any way by another person (whether in a professional or other capacity)
+the Court may order that person to be liable, or jointly and severally liable with any
+other person, for payment of the additional tax under Subsection (2).
