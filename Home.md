@@ -1036,3 +1036,456 @@ the royalty, or the part of the royalty, as the case may be is an outgoing incur
 the payer in carrying on business in Papua New Guinea at or through a permanent
 establishment of the payer in Papua New Guinea.
 5. [REPEALED.]
+
+# PART II. – ADMINISTRATION.
+## 6. COMMISSIONER GENERAL OF INTERNAL REVENUE.
+25(1) There shall be a Commissioner General of Internal Revenue who shall–
+(a) be appointed by the Head of State, acting on advice, by notice in the
+National Gazette; and
+(b) be appointed for such period, of not less than five years or more than
+seven years, as the Head of State, acting on advice, determines; and
+(c) be eligible for re-appointment; and
+(d) subject to this Act, not otherwise be subject to the direction and control
+of any person.
+(2) The office of Commissioner General of Internal Revenue is hereby declared
+to be an office to and in relation to which Division III.2 (leadership code) of the
+Constitution applies.
+(3) The salary, allowances and benefits (financial and otherwise) of the
+Commissioner General shall be fixed by the National Parliament following
+consideration of a recommendation by the Salaries and Remuneration Commission in
+accordance with Section 216A (The Salaries and Remuneration Commission) of the
+Constitution.
+
+## 6A. REMOVAL OF COMMISSIONER GENERAL FROM OFFICE.
+26(1) The Commissioner General may be removed from office only by–
+(a) the Head of State, acting with or in accordance with the
+recommendation of an independent tribunal established under the
+Organic Law on the Duties and Responsibilities of Leadership; or
+(b) the Head of State, acting on advice, in accordance with the provisions of
+this section.
+(2) The Head of State, acting on advice, shall remove the Commissioner
+General from office 21 days after a determination of the National Executive Council
+that the Commissioner General should be removed from office where the
+determination is reached after the process and procedure specified in Subsections (4),
+(5) and (6).
+(3) In this section, **“Committee”** means the Committee formed for the purpose
+of this section comprising–
+(a) the Chief Secretary to Government, who shall be chairman; and
+(b) the Departmental Head of the Department responsible for personnel
+management matters; and 
+(c) the Departmental Head of the Department responsible for planning
+matters; and
+(d) the Attorney–General.
+(4) Where, in the reasonable opinion of the Committee, the Commissioner
+General is guilty of conduct prejudicial to the performance of his duties under this
+Act, the Committee may make a recommendation (which recommendation shall
+contain full reasons for the recommendation), to the Minister that the Commissioner
+General be removed from office.
+(5) The Minister upon receiving the recommendation and reasons of the
+Committee pursuant to Subsection (4) shall–
+(a) place the recommendation of the Committee and reasons before the
+National Executive Council; and
+(b) advise the Commissioner General that the Commissioner General may
+by a particular date (such date being not less than 21 days from the date
+the Commissioner General is advised of the recommendation of the
+Committee and reasons) submit reasons to the National Executive
+Council why the Commissioner General should not be removed from
+office; and
+(c) provide the Commissioner General with full copies of the
+recommendation of the Committee and the reasons for the
+recommendation.
+(6) The National Executive Council shall on the earlier of the date it receives
+the submission of the Commissioner General or the date stipulated for such
+submission–
+(a) consider the reasons for the recommendation of the Committee and the
+submission of the Commissioner General, if any; and
+(b) where, in the reasonable opinion of the National Executive Council–
+(i) the Commissioner General is not guilty of conduct prejudicial to
+the performance of his duties under this Act; or
+(ii) the Commissioner General should not be removed from office,
+the National Executive Council shall notify the
+Commissioner General in writing and the Commissioner
+General shall continue in office; and
+(c) where in the reasonable opinion of the National Executive Council–
+(i) the Commissioner General is guilty of conduct prejudicial to the
+performance of his duties under this Act; and
+(ii) the Commissioner General should be removed from office,
+the National Executive Council shall–
+(iii) give the Commissioner General written notice of its decision as
+soon as possible; and
+(iv) not earlier than 21 days thereafter, or where, within such 21
+days, a decision of the National Executive Council is reviewed or
+appealed under Subsection (7), until a decision is handed down,
+advise the Head of State to remove the Commissioner General
+from office.
+(7) A decision by the Committee or the National Executive Council is a
+decision that may be fully reviewed (including on its merits) by any competent court.
+
+## 6B. COMMISSIONER OF TAXATION.
+27(1) There shall be a Commissioner of Taxation who shall–
+(a) be appointed by notice in the National Gazette by the National
+Executive Council after considering a recommendation from the
+Commissioner General; and
+(b) be appointed for such period, being not less than five years or more than
+seven years, as the National Executive Council determines; and
+(c) be eligible for re-appointment.
+(2) The office of Commissioner of Taxation is hereby declared to be an office to
+and in relation to which Division III.2 (leadership code) of the Constitution applies.
+
+## 7. DELEGATION.
+(1) The Commissioner General may, either generally or in relation to a matter
+or class of matters and either in relation to the whole or part of Papua New Guinea,
+by writing under his hand, delegate all or any of his powers and functions (except
+this power of delegation) under this Act or any other Act that is an Act with respect
+to taxation.
+(2) A power or function delegated under Subsection (1) may be exercised or
+performed by the delegate in accordance with the instrument of delegation.
+(3) Where under this Act or any other Act that is an Act relating to taxation,
+the exercise of a power or the performance of a function by the Commissioner
+General is dependent upon the opinion, belief or state of mind of the Commissioner
+General in relation to a matter and that power or function has been delegated under
+this section, that power or function may be exercised or performed by the delegate
+upon the opinion, belief or state of mind of the delegate in relation to the matter.
+(4) A delegation under this section is revocable at will and does not prevent the
+exercise of a power or performance of a function by the Commissioner General.
+(5) A delegation under this section may be made subject to a power of review
+and alteration by the Commissioner General, within a period specified in the instrument of delegation, of acts done under the delegation and a decision given upon
+such a review or alteration shall be deemed to be a decision of the Commissioner
+General.
+
+## 8. REPORT BY COMMISSIONER GENERAL.
+(1) The Commissioner General shall furnish to the Minister annually, for
+presentation to the Parliament, a report on the working of this Act.
+(2) In the report referred to in Subsection (1), the Commissioner General shall
+draw attention to any breaches or evasions of this Act that have come to his notice.
+
+## 9. OFFICERS TO OBSERVE SECRECY.
+(1) In this section, **“officer”** means a person who is or has been appointed to or
+employed in the Public Service, and who, by reason of that appointment or
+employment, or in the course of that employment, may acquire or has acquired
+information respecting the affairs of any other person disclosed or obtained under the
+provisions of this Act.
+(2) Subject to this section, an officer shall not, either directly or indirectly
+except in the performance of a duty as an officer, and either while he is or after he
+ceases to be an officer, make a record of, or divulge or communicate to any person,
+any such information so acquired by him.
+(3) An officer shall not be required to produce in any court a return,
+assessment or notice of assessment, or to divulge or communicate to any court any
+matter or thing coming under his notice in the performance of his duties as an officer,
+except when it is necessary to do so for the purpose of carrying into effect the
+provisions of this Act.
+(4) Nothing in this section prevents the Commissioner General or an Assistant
+Commissioner, or a person authorized by the Commissioner General or an Assistant
+Commissioner, from communicating any information to–
+(a) a person performing, in pursuance of any appointment or employment
+in the Public Service, any duty arising under any Act administered by
+the Commissioner General, for the purpose of enabling that person to
+carry out that duty; or
+(b) the Review Tribunal constituted under Section 240; or
+(c) the Board referred to in Section 367; or
+(d) the Commissioner of Taxation for Australia, a Second Commissioner of
+Taxation for Australia and any Deputy Commissioner of Taxation for
+Australia if the Commissioner, Second Commissioner and any Deputy
+Commissioner is authorized by a law of Australia to afford similar
+information to the Commissioner General; or 
+(e) the person, known as the Controller of Foreign Exchange, acting under
+and in accordance with Section 61 or 61A of the Central Banking Act
+2000; or
+(f) a Review Tribunal appointed under Section 12(1) of the Industrial
+Development (Wage Subsidy) Act 1984; or
+(g) the Tribunal established under Section 69.
+(h)28 the Bank of Papua New Guinea, or any officer thereof, exercising
+powers and functions of the Bank of Papua New Guinea pursuant to
+Section 7 of the Superannuation (General Provision) Act 2000.
+(5) A person to whom information is communicated under Subsection (4), and
+any person or employee under his control, is, in respect of that information, subject to
+the same rights, privileges obligations and liabilities under Subsection (2) and (3), as
+if he were an officer.
+(6) For the purposes of Subsections (2) and (5), an officer or other person shall
+be deemed to have communicated the information referred to in those subsections to
+another person in contravention of those subsections if he communicates that
+information to any Minister.
+(7) An officer shall, if and when required by the Commissioner General or an
+Assistant Commissioner to do so, make an oath or declaration, in the manner and
+form prescribed, to maintain secrecy in conformity with the provisions of this section.
+Penalty: 29For the breach of any of the provisions of this section, a fine of
+K10,000.00 or imprisonment for a term of 12 months.
+
+## 9A. COMMUNICATION OF INFORMATION WHERE TAXPAYER HAS
+ENGAGED IN TRANSFER PRICING MANIPULATION.
+(1) In this section, “transfer pricing manipulation” includes the practice of
+directly or indirectly obscuring the actual value of any transaction whether it relates
+to goods, services or otherwise.
+(2) Notwithstanding any other provision in this Act, where the Commissioner
+General has reasonable grounds to believe that a taxpayer has deliberately engaged
+in transfer pricing manipulation, which has or is likely to have the effect of evading
+liability for taxation under this Act, he may, at his absolute discretion, make a record
+of, or divulge or communicate only such information acquired or obtained under the
+provisions of this Act as the Commissioner General is satisfied is necessary to enable
+any officer, who has responsibility for the administration of any other Act that has
+application to the taxpayer, to take any action that is required to be taken against
+the taxpayer under such other Act.
+(3) Whenever it is practical to do so, the communication of such information
+under Subsection (2) shall be made only to the Departmental Head of the relevant
+Department.
+(4) The provision of Section 9 shall have no application to any recipient of
+information under Subsection (2).
+(5) If no action is taken under any other Act, the recipient of information under
+Subsection (2) shall take all reasonable precautions to ensure such information
+received from the Commissioner General remains confidential.
+
+## 10. OFFICERS NOT TO ASSIST IN PREPARATION OF TAX RETURNS, ETC.
+(1) In this section, **“officer”** means a person who is an officer for the purposes
+of Section 9, other than a person whose appointment to, or employment in, the Public
+Service, has ceased.
+(2) An officer shall not, except in the performance of a duty as an officer–
+(a) prepare a return or objection under this Act for any other person; or
+(b) advise or assist any person in relation to the preparation of such a
+return or objection.
+Penalty: 30A fine of not less than K200.00 and not exceeding K2,000.00.
+
+# PART III. – LIABILITY TO TAXATION.
+### Division 1.
+### General.
+
+## 11. IMPOSITION OF INCOME TAX.
+(1) Subject to this Act, a tax by the name of income tax is imposed and shall be
+levied and paid, at such rates as are declared by Act, for the fiscal year that
+commenced on 1 July 1975, and for each subsequent fiscal year, on the taxable
+income derived during the year of income by any person, whether a resident or a nonresident.
+(2) Notwithstanding anything in this Act, income tax is not imposed on a
+taxable income that does not exceed K4,000.00 derived by–
+(a) a resident person other than a company; or
+(b) a non-profit company.
+
+## 12. ACCOUNTING PERIOD
+Where, prior to 4 March 1986, a person had–
+(a) with the leave of the Commissioner General adopted an accounting
+period ending on a date other than 31 December; and
+(b) the taxable income of any year of income was decreased or increased by
+the Commissioner General for a reason connected with the adoption of
+that accounting period; and
+(c) the Commissioner General is of the opinion that, by reason of the repeal
+of the provisions which allowed the adoption of an accounting period
+other than the year ended 31 December, the taxable incomes of that
+person as assessed total a greater or lesser amount than they would
+have totalled had that person used an accounting period ended 31
+December at all times,
+the Commissioner General may make such adjustments to the taxable incomes or
+assessments of any of the years of income ending not later than 31 December 1986
+as, in his opinion, are required to ensure that neither a greater nor a lesser amount
+of income is assessed to that person than would have been assessed had that person
+used an accounting period ended 31 December at all times.
+
+## 12A. ACCOUNTING PERIODS.
+(1) With the leave of the Commissioner General and subject to such conditions
+as he determines, a person may adopt for the purposes of this Act, in place of a fiscal
+year, an accounting period that is a period of 12 months ending on some date other
+than 31 December.
+(2) Where a person adopts an accounting period under Subsection (1), his
+accounting period in each succeeding year shall end on the corresponding date of that
+year, unless with the leave of the Commissioner General some other date is adopted.
+(3) Where the Commissioner General is of the opinion that, by reason of the
+adoption of an accounting period by a person, his taxable income of a year of income
+is liable to be greater or less than the amount that it otherwise would have been, the
+conditions on which the Commissioner General grants leave to him to adopt the
+accounting period may include a condition that his taxable income of the year of
+income shall be decreased or increased by an amount to be determined in accordance
+with the terms of the condition.
+
+## 13. MONEY CREDITED, REINVESTED, ETC., TO BE INCOME.
+Income shall be deemed to have been derived by a person although it is not
+actually paid over to him but is reinvested, accumulated, capitalised, carried to any
+reserve, sinking fund or insurance fund, however designated, or otherwise dealt with
+on his behalf or as he directs.
+
+## 14. INCOME TO BE EXPRESSED IN PAPUA NEW GUINEA CURRENCY.
+(1) Subject to Subsections (2), (3) and (4), for the purposes of this Act, income
+wherever derived and any expenses wherever incurred shall be expressed in terms of
+Papua New Guinea currency.
+(2) The Commissioner General may by notice in writing consent to a person
+reporting income and expenses in a currency other than Papua New Guinea currency
+subject to any conditions that the Commissioner General considers appropriate.
+(3) A notice issued under Subsection (2) shall specify the currency or
+currencies in which the income and expenses are to be reported, and may apply to all
+or to any specified activities of that person.
+(4) The Commissioner General may at any time cancel a notice under
+Subsection (2), but such cancellation is effective only from the year next following
+that in which the cancellation is made.
+(5) A notice issued under Subsection (2) does not affect the liability of the
+person granted consent to pay income tax in Papua New Guinea currency or in any
+other currency as prescribed by law.
+
+## 15. WHERE CONSIDERATION NOT IN CASH.
+31Subject to Section 155P, where, upon any transaction, any consideration is
+paid or given otherwise than in cash, the money value of that consideration shall, for
+the purposes of this Act, be deemed to have been paid or given.
+
+## 16. NON-PROFIT COMPANIES.
+Where the taxable income of a non-profit company does not exceed K6,000.00,
+the maximum amount of tax payable is 50% of the amount by which taxable income
+exceeds K4,000.00.
+
+## 17. MINIMUM TAX.
+Where, but for this section, the amount of income tax that a person would be
+liable to pay under this Act, after deducting all rebates to which that person is
+entitled in his assessment, is less than K1.00 the income tax payable by that person
+is K1.00.
+
+## 1832. [REPEALED.]
+
+## 19. EXEMPTION OF CERTAIN OFFICIAL SALARIES.
+The official salary of, and the income derived from sources out of the country
+by, any of the following persons are exempt from income tax or salary or wages tax:–
+(a) the representative in Papua New Guinea of the government of any
+country (not being a person in relation to whom any of the provisions of
+the Vienna Conventions on Diplomatic and Consular Relations, as
+having the force of law by virtue of the Diplomatic and Consular
+Privileges and Immunities Act 1975, apply) or a member of the official
+staff of such a representative if the representative or member, as the
+case may be, is domiciled in the country represented by the
+representative, is temporarily resident in Papua New Guinea by
+direction of the government of the country so represented for the
+purposes of performing his official duties and that country grants
+exemptions from taxes upon income, corresponding to the exemptions
+granted to that country’s representative by virtue of this paragraph, to
+officials of the State temporarily resident in that country for similar
+purposes;
+(b) any officer of the government of a Commonwealth country, who is
+temporarily in Papua New Guinea to render service on behalf of that
+country or the State in accordance with an arrangement between the
+government of that country and the State, if the salaries of officers of
+the State in that country for similar purposes in accordance with a
+similar arrangement are exempted from income tax by that country.
+
+## 19A. EXEMPTION OF PRESCRIBED PERSONNEL.
+The–
+(a) official emoluments; and
+(b) income derived from a source or sources outside Papua New Guinea,
+of a person who is in Papua New Guinea, are, to the prescribed extent and subject to
+the prescribed conditions, exempt from income tax or salary or wages tax where–
+(c) that person is an employee or an officer of a government of a country,
+which is a prescribed donor of agreed international aid; and
+(d) the official emoluments and income of that person are not exempt from
+income tax or salary or wages tax in the country where that person is
+ordinarily resident.
+
+## 19B. EXEMPTION OF PEACE CORPS PERSONNEL.
+The official salary of, and any other income derived from a source or sources
+outside Papua New Guinea by an officer of, or citizen of the United States of America
+employed by, Peace Corps and who is temporarily in Papua New Guinea to render
+services under the Peace Corps Understanding is exempt from income tax or salary
+or wages tax.
+
+## 19C. EXEMPTION OF NON PAPUA NEW GUINEA INCOME.
+The income derived from a source or sources outside Papua New Guinea by a
+person who–
+(a) is in Papua New Guinea solely to render assistance to a prescribed aid
+organisation; and
+(b) derives no remuneration for rendering that service; and
+(c) derives no income from a source in Papua New Guinea,
+is exempt from income tax.
+
+## 20. EXEMPTION OF REMUNERATION PAID TO NON-RESIDENT MEMBER OF COMMISSION OF INQUIRY.
+The remuneration paid by the State to a non-resident as a Commissioner under the Commissions of Inquiry Act 1951 is exempt from income tax or salary and wages tax.
+
+## 21. EXEMPTION OF INCOME OF REPRESENTATIVES OF CLUBS, ETC.
+Income derived–
+(a) in the capacity of representative of an association or club established in
+any country for the control of any out-door athletic sport or game in that
+country by any person visiting Papua New Guinea in that capacity for
+the purpose of engaging in contests in Papua New Guinea in that sport
+or game; or
+(b) by any association or club in any Commonwealth country as its share of
+the proceeds of cricket, football or similar matches played in Papua New Guinea by a team controlled by that association or club visiting Papua
+New Guinea from that Commonwealth country and recognised by the
+authority controlling that class of match in Papua New Guinea as being
+representative of that Commonwealth country; or
+(c) by the representative of any government, visiting Papua New Guinea on
+behalf of that government, or by any member of the entourage of that
+representative, in his official capacity as such a representative or
+member; or
+(d) in the capacity of representative of any society or association established
+for educational, scientific, religious or philanthropic purposes, by any
+person visiting Papua New Guinea in that capacity for the purpose of
+attending international conferences or for the purpose of carrying on
+investigation or research for that society or association; or
+(e) in the capacity of representative of the press outside Papua New
+Guinea, by any person visiting Papua New Guinea in that capacity for
+the purpose of reporting the proceedings relating to any matters
+referred to in the preceding paragraphs of this section,
+is exempt from income tax or salary or wages tax.
+
+## 22. EXEMPTION OF INCOME OF PERSONS UNDER TECHNICAL COOPERATION AGREEMENT.
+(1) Income derived by a person from an occupation carried on by him, or by a
+company from business carried on by it, in Papua New Guinea is exempt from income
+tax or salary or wages tax, as the case may be, where–
+(a) the income is derived from work carried out under a prescribed
+technical assistance agreement and paid wholly under that agreement
+from a source outside Papua New Guinea from funds which do not
+require repayment from within Papua New Guinea; and
+(b) that person is carrying on that occupation or that company is carrying
+on business in Papua New Guinea in accordance with the terms of a
+prescribed technical assistance agreement.
+(2) For the purposes of this section, where the Commissioner General is
+satisfied in accordance with Subsection (1), the provisions of Part III.14A relating to
+Overseas Construction Contractors shall not apply.
+
+## 22A. EXEMPTION OF INSTITUTIONS.
+With effect on and from 1 January 1997, the income of–
+(a) Kula Fund Limited, a company incorporated in Vanuatu; and
+(b) Pacific Capital Partners (PNG) Pty Ltd, a company incorporated under
+the Companies Act 1997,
+shall be exempt from income tax.
+
+## 23. EXEMPTION OF THE DISCIPLINED FORCES INSTITUTIONAL HOUSING PROJECT.
+The income derived by Syarikat Pembenaan Yeoh Tiong Lay Sdn Bhd and its
+non-citizen staff in the course of and arising out of, the construction of the
+Disciplined Forces Institutional Housing Project shall be exempt from any taxes
+imposed under this Act, to the extent the Commissioner General is satisfied that the
+State has agreed that such income shall be exempted in the Articles of Agreement
+signed by the representatives of Syarikat Pembenaan Yeoh Tiong Lay Sdn Bhd and
+the Independent State of Papua New Guinea on 15 December 1993.
+
+## 24. EXEMPTION OF PUBLIC AUTHORITIES, ETC.
+(1) The revenue of a public authority constituted by or under an Act (other
+than a public authority referred to in Subsection (2) or prescribed in the Regulations
+as being taxable) is exempt from income tax.
+(2)33 34All income of a Provincial Government or of a Local-level Government
+received pursuant to the Organic Law on Provincial Governments and Local-level
+Governments is exempt from income tax, except income received from a commercial
+enterprise conducted by a Provincial Government or a Local-level Government.
+(3) In respect of–
+(a) Papua New Guinea Electricity Commission; and
+(b) Papua New Guinea Harbours Board; and
+(c) Papua New Guinea Banking Corporation; and
+(d) Niugini Insurance Corporation,
+prescribed in the Regulations as being taxable, income tax is payable on income
+derived from 1 January 1979 and–
+(e) Papua New Guinea Defence Force Retirement Fund; and
+(f) Papua New Guinea Retirement Benefits Fund; and
+(g) Public Officers Superannuation Fund; and
+(h) National Provident Fund,
+prescribed in the Regulations as being taxable, income tax is payable on income
+derived from 1 January 1981 and–
+(i) Post and Telecommunication Corporation,
+prescribed in the Regulations as being taxable, income tax is payable on income
+derived from 1 January 1984; and
+(j) Investment Corporation of Papua New Guinea,
+prescribed in the Regulations as being taxable, income tax is payable on income
+derived from 1 January 1985; and
+(k) State Services and Statutory Authorities Superannuation Fund,
+prescribed in the Regulations as being taxable, income tax is payable on income
+derived from 1 January 1991; and
+(l) Motor Vehicles Insurance Fund,
+prescribed in the Regulations as being taxable, income tax is payable on income
+derived from 1 January 1997.
+
+## 25. EXEMPTION OF RELIGIOUS INSTITUTIONS, HOSPITALS, ETC.
+The income of–
+(a) a religious, scientific or public educational institution; or
+(b) a public hospital or a hospital that is carried on by a society or
+association otherwise than for the purposes of profit or gain to the
+individual members of that society or association,
+(c) [Repealed.]
+is exempt from income tax.
