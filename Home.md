@@ -1088,11 +1088,8 @@ from the carried interest of the St ate or the State’s nominee under an
 agreement between the State and the taxpayer relating to gas operations or petroleum operations carried on by the taxpayer as part of a gas project or a petroleum project, as the case may be; 
 “adopted child” , in relation to a person means a person adopted by the first-
 mentioned person– 
-(a) under the laws of Papua New Guinea relating to the adoption of 
-children; or 
-(b) under the laws of any other place relating to the adoption of 
-children, if the validity of the adoption would be recognised under the laws of Papua New Guinea; 
-“agent”  includes– 
+(a) under the laws of Papua New Guinea relating to the adoption of children; or 
+(b) under the laws of any other place relating to the adoption of children, if the validity of the adoption would be recognised under the laws of Papua New Guinea; “agent”  includes– 
 (a) a person who in Papua New Guinea, for or on behalf of any 
 person out of Papua New Guinea, holds or has the control, receipt 
 or disposal of any money belonging to that person; and 
@@ -8002,10 +7999,4 @@ taxpayer or any other person; and
 (f) expenditure of a capital nature incurred by the taxpayer in relation to 
 works carried out directly in connection with accommodation and 
 facilities referred to in Paragraphs (d) and (e), including works for the 
-provision of water, light, power, access or communications, or 
-contributions towards the cost of any facilities related to any such 
-accommodation or facilities; and 
-(g) expenditure of a capital nature incurred by the taxpayer on plant or 
-articles for which a deduction for depreciation is allowable under 
-                                                                                                                                   
-177 Section 155D Subsection (2) amended by No. 22 of 2004, s. 28; Subsection (2) amended by No. 22 of
+provision of water, light, 
