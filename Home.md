@@ -1,30 +1,30 @@
-1. Are there any exemptions from stamp duty for people buying their first home?
+# 1. Are there any exemptions from stamp duty for people buying their first home?
 Ans: Yes. Citizens who purchase a first family residence for family use as principal home is eligible for exemption from stamp duty if the prize paid for the home is less than K500,000.00. If the value is above K500,000.00, you pay 5% of the value in excess of K500,000.00. For example if it is worth K700,000.00 you pay 5% of K200,000.00 as stamp duty under first home buyer concession. If a married person is buying a house then his/her spouse must not already owned a home. If they do, then the first home buyer concession will not apply to the spouse trying to purchase a property.
 
-2. If I am having trouble paying my tax debts can I pay by instalments?
+# 2. If I am having trouble paying my tax debts can I pay by instalments?
 Ans: Yes, provided early contact is made with the Debt Management Section, so an arrangement can be approved that is suitable with both IRC and the taxpayer. Penalties may be imposed for late payment.
 
-3. Can I split payment to account for labour and materials so that I stay under the K500.00 limit?
+# 3. Can I split payment to account for labour and materials so that I stay under the K500.00 limit?
 Ans: No, a contract let for a service that requires the payee to also supply materials is considered to be a single contract.
 
-4. Does the Income Reporting system apply to persons who only supply goods?
+# 4. Does the Income Reporting system apply to persons who only supply goods?
 Ans: No, as no work is performed the payment is not an eligible payment.
 
-5. Does the system apply to persons who supply goods for sale either wholesale or retail sales?
+# 5. Does the system apply to persons who supply goods for sale either wholesale or retail sales?
 Ans: No, as no work is performed the payment is not an eligible payment.
 
-6. My clients insist on a certificate of compliance yet I am not subject to the income reporting system, what can I do?
+# 6. My clients insist on a certificate of compliance yet I am not subject to the income reporting system, what can I do?
 Ans: You may either apply, for a certificate of compliance and supply that to them, or ask for a determination that your company is in fact exempt from the system. Such requests for exemption are to be made in writing to the address below.
 
-7. Is there any justification as to why SBT is imposed?
+# 7. Is there any justification as to why SBT is imposed?
 Ans: Every business conducted in PNG is subject to the income tax regime. Under this regime tax requirements regardless of the size of the business is the same.
 The small business tax was introduced providing a regime that is simple and suits the micro and small businesses. Small businesses who are eligible for tax under small business tax can chose to stay in the income tax regime.
 In addition, many small businesses are not contributing to national building by paying their fair share of tax. Tax is borne by 15% -20% of PNG's population mainly through employee taxes to fund goods and services provided by the government for all citizens.
 
-8. How many informal small businesses are you going to attract? As many as possible
+# 8. How many informal small businesses are you going to attract? As many as possible
 Ans: As many as possible. Taxes are not voluntary payments. It is law that businesses must pay taxes at the rates prescribed in the tax law
 
-9. Should SBT taxpayers lodge salary and wage remittances every month during the year?
+# 9. Should SBT taxpayers lodge salary and wage remittances every month during the year?
 Ans: A sole trader who engages the services of others and pays them a wage must keep a wage register.
 Name of casual/employee 
 Date of Payment 
@@ -34,34 +34,31 @@ Net Pay
 
 A salary/wages remittance must be lodged with the IRC every month even where no salary or wages tax is deducted as the wages may below the tax threshold.
 
-10. Do I still pay tax even if there is no business in one of the quarter in SBT small business?
+# 10. Do I still pay tax even if there is no business in one of the quarter in SBT small business?
 Ans : Yes. All you pay is K62.50 in one quarter.
 SBT is more like a subscription fee. K250 is the annual subscription fee and divided by 4 quarters you pay K62.50 for each quarter. Should your turnover in one year go over K60,000, the excess amount will be taxed at 2%
 
-11. Will taxpayers above K250 000 turnover have any incentive as the small business taxpayer have their incentive of paying very low tax only paying 2%. Yes to be considered later.
+# 11. Will taxpayers above K250 000 turnover have any incentive as the small business taxpayer have their incentive of paying very low tax only paying 2%. Yes to be considered later.
 Ans: Sole traders with above K250,000 annual turnover will remain under income tax regime.
 Under the income tax regime, tax is charged on the taxable income i.e. business related expenses and loss are deducted from the turnover to arrive at the taxable income. Is the taxable income is beloe K12,500 then there is no tax charged
 
-12. Is there a list that shows which businesses will be subject to SBT?
+# 12. Is there a list that shows which businesses will be subject to SBT?
 Ans: Any business other than professional services conducted by a sole trader that satisfies the SBT conditions will be subject to small business tax. Also, investment income being dividends, interest and rental income are not considered as business income
 
-13. What is the justification in Projecting Revenue from SBT with existing SMEs'?
+# 13. What is the justification in Projecting Revenue from SBT with existing SMEs'?
 Ans: There is no rustication as yet. However, the initiative is to get as much small businesses into the tax net to pay their fair share of taxes. The incentive is that small business should worry less on tax and more on growing their business.
 
-14. With the roll out of the SBT, how many informal small businesses are you going to attract?
+# 14. With the roll out of the SBT, how many informal small businesses are you going to attract?
 Ans: As many as possible
 
-15. Can you offset salary and wages tax against small business tax paid?
+# 15. Can you offset salary and wages tax against small business tax paid?
 Ans: No, you cannot
 
-16. Is there any incentive for the SBT taxpayers that pay the GST component on goods and services used?
+# 16. Is there any incentive for the SBT taxpayers that pay the GST component on goods and services used?
 Ans: No, small business taxpayer becomes the final consumer of the goods and services like everybody else
 
-17. Is there a list which shows which businesses will be subject to SBT?
+# 17. Is there a list which shows which businesses will be subject to SBT?
 Currently, IRC does not have a list now but will look at providing one
-
-
-
 	
 
 No. 24 of 1959. 
@@ -1059,10 +1056,11 @@ Division 3 – Miscellaneous.
  
 AN ACT 
 entitled 
-Income Tax Act 1959 , 
+# Income Tax Act 1959 , 
 Being an Act to impose a tax upon incomes and to provide for its assessment and 
 collection. 
-PART I. – PRELIMINARY. 
+
+# PART I. – PRELIMINARY. 
 1. SHORT TITLE. 
 This Act may be cited as the Income Tax Act 1959 . 
 2 - 3.  [ REPEALED .] 
@@ -1083,9 +1081,9 @@ No. 22 of 2004, s. 1;  Section 4 Subsection (1) amended by No. 22 of 2004, s. 1;
 additional profits from petroleum mining”) repealed by No 56 of 1978, s2(e);  Section 4 (definition of “the Chief Collector”) repealed by No 34 of 1992, s1(a)(vi);  Section 4 (definition of “the Commonwealth Income Tax Act”) 
 repealed by No 36 of 1976, s2(e).
  
-s. 4. Income Tax 1959  
+# s. 4. Income Tax 1959  
  
- – 2 –  “accumulated liability”  means the State’s liability to the taxpayer arising 
+ – 2 –  **“accumulated liability”**  means the State’s liability to the taxpayer arising 
 from the carried interest of the St ate or the State’s nominee under an 
 agreement between the State and the taxpayer relating to gas operations or petroleum operations carried on by the taxpayer as part of a gas project or a petroleum project, as the case may be; 
 “adopted child” , in relation to a person means a person adopted by the first-
@@ -1187,7 +1185,7 @@ or through any interposed companies, partnerships or trusts; or
 under an obligation, whethe r formal or informal, to 
 act in accordance with the directions, instructions or 
                                          
-6 Section 4 (definition of “Assistant Collector”) repealed by No 34 of 1992;  Section 4 (definition of “associated 
+# 6 Section 4 (definition of “Assistant Collector”) repealed by No 34 of 1992;  Section 4 (definition of “associated 
 company”) repealed by No 48 of 1983;  Section 4 (definition of “chargeable income”) repealed by No 117 of 1975;  
 Section 4 (definition of “concessional deductions”) repealed by No 117 of 1975;  Section 4 Subsection (1) amended by No. 22 of 2004, s. 1;  Section 4 Subsection (1) amended by No. 22 of 2004, s. 1;  Section 4 Subsection (1) amended by No. 22 of 2004, s. 1;  Section 4 Subsection (1) amended by No. 22 of 2004, s. 1;  Section 4 (definition of 
 “frontier area petroleum development licence”) repealed by No 68 of 2000;  Section 4 (definition of “frontier area 
@@ -1201,7 +1199,7 @@ No. 22 of 2004, s. 1;  Section 4 Subsection (1) amended by No. 22 of 2004, s. 1;
 additional profits from petroleum mining”) repealed by No 56 of 1978, s2(e);  Section 4 (definition of “the Chief Collector”) repealed by No 34 of 1992, s1(a)(vi);  Section 4 (definition of “the Commonwealth Income Tax Act”) 
 repealed by No 36 of 1976, s2(e).
  
-Income Tax 1959  s. 4.
+# Income Tax 1959  s. 4.
  
  – 5 –  wishes of the taxpayer, of another person who is an 
 associate of the taxpayer by virtue of another subparagraph of this paragraph, of a company that is an associate of the taxpayer by virtue of another application of this subparagraph or of any two or 
@@ -1238,7 +1236,7 @@ that person were the taxpayer would be associates of
 that person by virtue of Paragraph (a), by virtue of 
 Clause (A), by virtue of another subparagraph of this 
 paragraph or by virtue of Paragraph (c) are in a 
-s. 4. Income Tax 1959  
+# s. 4. Income Tax 1959  
  
  – 6 –  position to cast, or control the casting of, more than 
 50% of the maximum number of votes that might be cast at a general meeting of the taxpayer company; or 
@@ -1274,7 +1272,7 @@ or this paragraph; or
 (iii) where a person who is an associate of the taxpayer by 
 virtue of Subparagraph (i) or (ii) is a company–any person 
 who, if that company were the taxpayer, would be an 
-Income Tax 1959  s. 4.
+# Income Tax 1959  s. 4.
  
  – 7 –  associate of that company by vi rtue of Paragraph (b) or this 
 paragraph; or 
@@ -1286,7 +1284,7 @@ Paragraph (a) or (c); or
 (iii) where any partner in the partnership is a company–any 
 person who, if the company were the taxpayer, would be an 
 associate of the company by virtue of Paragraph (b) or (c); 
-7“Authorized Superannuation Fund”  means: – 
+7# “Authorized Superannuation Fund”  means: – 
 (a) a superannuation fund authorized by the Bank of Papua New 
 Guinea pursuant to Section 8 of the Superannuation (General 
 Provision) Act 2000 ; and 
@@ -1310,8 +1308,8 @@ Australia, Barbados, Republic of Botswana, Canada, Sri Lanka,
 Republic of Cyprus, Fiji, Republic of the Gambia, Republic of 
 G h a n a ,  Gu y an a,  R e p u bl i c  o f  I n d i a,  J a m a ic a,  R e p u b li c  o f  K e n y a,  Kingdom of Lesotho, Republic of Malawi, Malaysia, Malta, Mauritius, Republic of Nauru, New Zealand, Federal Republic of Nigeria, Sierra Leone, Republic of Singapore, Kingdom of 
                                          
-7 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
-s. 4. Income Tax 1959  
+# 7 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# s. 4. Income Tax 1959  
  
  – 8 –  Swaziland, United Republic of Tanzania, Independent State of 
 Western Samoa, Kingdom of Tonga, Trinidad and Tobago, Republic of Uganda, United Kingdom of Great Britain and Northern Ireland, Republic of Zambia; and 
@@ -1345,11 +1343,11 @@ whether in money or other property; and
 (b) any amount credited by a company to any of its shareholders as 
 shareholders; and 
                                          
-8 Section 4 (definition of “court of summary jurisdiction”) This should read “Local Court or District Court”.  
-9 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 8 Section 4 (definition of “court of summary jurisdiction”) This should read “Local Court or District Court”.  
+# 9 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
 Income Tax 1959  s. 4.
  
- – 9 –  (c) the paid-up value of shares issued by a company to any of its 
+#  – 9 –  (c) the paid-up value of shares issued by a company to any of its 
 shareholders to the extent to which the paid-up value represents a capitalization of profits, 
 but does not include– (d) moneys paid or credited by a company to a shareholder or any 
 other property distributed by a company to shareholders (not 
@@ -1383,9 +1381,9 @@ wages tax and includes income that is not assessable income;
 “fishing operations”  means– 
 (a) operations relating directly to the taking or catching of fish, 
 turtles, dugong, crustacea or oysters or other shellfish; or 
-s. 4. Income Tax 1959  
+# s. 4. Income Tax 1959  
  
- – 10 –  (b) pearling operations, 
+#  – 10 –  (b) pearling operations, 
 and includes oyster farming, but does not include whaling and also does 
 not include operations conducted otherwise than for the purposes of a business; 
 “fortnight”  means a period of two weeks consisting of 14 consecutive calendar 
@@ -1400,13 +1398,13 @@ from time to time prior to 1 January 1980;
 development licence, which, by reason of the application of a gas to oil ratio in the manner prescribe d, constitutes a gas field; 
 11“gas income tax”  means income tax on taxable income from gas operations, 
 but does not include additional profits tax payable under Section 159C; 
-12“gas operations”  means petroleum operations relating to the recovery of, 
+12# “gas operations”  means petroleum operations relating to the recovery of, 
 processing, transportation or sale of petroleum recovered from a gas 
 field; 
-“housing allowance”  is any allowance paid or provided to an employee, 
+**“housing allowance”**  is any allowance paid or provided to an employee, 
 whether directly or indirectly, for the purpose of subsidising residential 
 accommodation to be occupied by the employee; 
-“housing expenditure”  means expenditure (including rental (at arms 
+**“housing expenditure”**  means expenditure (including rental (at arms 
 length) in the case of rented premises) and amounts deductible by way 
 of depreciation on the house (not being a boat) and its fittings, incurred 
 by an employee deriving a housing allowance (which shall include, 
@@ -1421,12 +1419,12 @@ been income-producing in his or her hands, provided that–
 allowance; and 
 (b) prescribed expenditure of a personal nature is not deductible; 
                                          
-10 Section 4 (definition of “gas field”) inserted by No 68 of 2000.  
-11 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
-12 Section 4 (definition of “gas operations”) repealed and replaced by No 68 of 2000.  
-Income Tax 1959  s. 4.
+# 10 Section 4 (definition of “gas field”) inserted by No 68 of 2000.  
+# 11 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 12 Section 4 (definition of “gas operations”) repealed and replaced by No 68 of 2000.  
+# Income Tax 1959  s. 4.
  
- – 11 –  “income tax”  means income tax imposed as such by this Act as assessed 
+ – 11 –  **“income tax”**  means income tax imposed as such by this Act as assessed 
 under this Act, but does not include dividend (withholding) tax or salary or wages tax and includes specific gains tax; 
 13“joint venture”  means an enterprise carried on by two or more persons in 
 common otherwise than as a partnership; 
@@ -1460,23 +1458,23 @@ repayments of money;
 whether directly or indirectly, for the acquisition or use of a motor 
 vehicle in Papua New Guinea; 
                                          
-13 Section 4 (definition of “joint venture”) inserted by No 28 of 2000.  
-14 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
-15 Section 4 (definition of “mine products”) The current Mining Act  1992 does not define “mine products”.  
-16 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
-17 Section 4 (definition of “mining operations”) repealed and replaced by No 68 of 2000.  
-s. 4. Income Tax 1959  
+# 13 Section 4 (definition of “joint venture”) inserted by No 28 of 2000.  
+# 14 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 15 Section 4 (definition of “mine products”) The current Mining Act  1992 does not define “mine products”.  
+# 16 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 17 Section 4 (definition of “mining operations”) repealed and replaced by No 68 of 2000.  
+# s. 4. Income Tax 1959  
  
- – 12 –  “motor vehicle excess benefit tax”  is deemed to be an income tax for the 
+ – 12 –  **“motor vehicle excess benefit tax”**  is deemed to be an income tax for the 
 purposes of any provision in this Act dealing with the assessment or collection of income tax; 
 “motor vehicle expenditure”  means expenditure and amounts deductible by 
 way of depreciation, incurred in connection with the use of a motor 
 vehicle in Papua New Guinea where such use is substantially in relation to the employment of the user and the expenditure incurred is of a type that would have been deductible under Division III.3; 
-“non-profit company”  means a company that is not carried on for the 
+**“non-profit company”**  means a company that is not carried on for the 
 purposes of profit or gain to its individual members and is, by the terms 
 of the memorandum or articles of association, rules or other document constituting the company or governing its activities, prohibited from making any distribution, whether in mo ney, property or otherwise, to its 
 members; 
-“non-resident”  means a person who is not a resident of Papua New Guinea; 
+**“non-resident”**  means a person who is not a resident of Papua New Guinea; 
 “paid” , in relation to dividends or unit trust dividends, includes credited or 
 distributed; 
 “partnership”  means an association of persons carrying on business as 
@@ -1501,7 +1499,7 @@ where the goods are manufactured, assembled, processed, packed
 or distributed, 
 Income Tax 1959  s. 4.
  
- – 13 –  but does not include– 
+ # – 13 –  but does not include– 
 (e) a place where the person is engaged in business dealings through 
 a bona fide  commission agent or broker who, in relation to those 
 dealings, acts in the ordinary course of his business as a 
@@ -1534,14 +1532,14 @@ for the taxpayer to be able to conduct those operations;
 (d) exploration activities within the area of and pursuant to a 
 development licence, 
                                          
-18 Section 4 (definition of “petroleum income tax”) amended in consequence of No 68 of 2000.  
+# 18 Section 4 (definition of “petroleum income tax”) amended in consequence of No 68 of 2000.  
 s. 4. Income Tax 1959  
  
  – 14 –  but does not include exploration or gas operations; 
 19“petroleum project”  has the meaning given in Section 157A; 
 “Prescribed Product (Withholding) Tax”  is an instalment of income tax 
 payable under Part III.12A; 
-“primary production”  means production resulting directly from– 
+**“primary production” ** means production resulting directly from– 
 (a) the cultivation of land; 
 (b) the maintenance of animals or poultry for the purpose of selling 
 them or their bodily produce, including natural increase; or 
@@ -1571,7 +1569,7 @@ at any time;
 (v) where there were prescribed for the purposes of this 
 definition conditions relating to the number of its unit 
                                          
-19 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 19 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
 Income Tax 1959  s. 4.
  
  – 15 –  holders, dispersal of ownership of its units or public 
@@ -1585,17 +1583,17 @@ periods the trust failed to comply with the preceding conditions; or
 relevant, 
 it is reasonable that the trust shou ld be treated as a property unit 
 trust, the trust shall notwithstanding any default be deemed to be a property unit trust for that year of income; 
-“provincial law”  means a law made or adopted by a provincial legislature, 
+**“provincial law”**  means a law made or adopted by a provincial legislature, 
 and includes a subordinate legislative enactment made under any such 
 law; 
-“public utility allowance”  means an allowance provided to an employee in 
+**“public utility allowance”**  means an allowance provided to an employee in 
 connection with his electricity, gas, water or garbage expenses; 
 “redetermination”  means a determination or redetermination pursuant to a 
 co-ordinated development agreement of the rights and obligations of a 
 Co-ordinated Development Participant as to the costs of gas operations or petroleum operations in respect of  the petroleum pools to which that 
 co-ordinated development agreement re lates or production of petroleum 
 therefrom or both; 
-“relative”  in relation to a person, means any of the following, namely:– 
+**“relative”**  in relation to a person, means any of the following, namely:– 
 (a) the parent, grandparent, brother, sister, uncle, aunt, nephew, 
 niece, lineal descendant or adopted child of that person or of his or her spouse; and 
 (b) the spouse of that person or of any other person specified in 
@@ -1643,8 +1641,8 @@ Paragraph (a), or any such knowledge or information as is mentioned in Paragraph
 (f) total or partial forbearance in re spect of the use of a property or 
 right referred to in this definition, 
                                          
-20 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
-21 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 20 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 21 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
 Income Tax 1959  s. 4.
  
  – 17 –  but does not include so much of an y payment as Section 155L authorizes 
@@ -1684,21 +1682,21 @@ the company as such a premium–that account;
 “specific gains tax”  means tax payable under Division 14B; or 
 s. 4. Income Tax 1959  
  
- – 18 –  22“superannuation fund”  has the same meaning as in the Superannuation 
+ – 18 –  22**“superannuation fund”**  has the same meaning as in the Superannuation 
 (General Provision) Act 2000 ; 
 “tax”  means income tax; 
 23“taxable additional profits from resource operations”  has the meaning 
 given in Section 159A; 
-24“taxable income from mining operations”  means the taxable income 
+24**“taxable income from mining operations”**  means the taxable income 
 that comprises the amount remaining after deducting from the 
 assessable income from mining operations all the deductions allowable 
 under this Act relating to such income; 
-“taxable gain”  means that amount of the consideration from sale of shares 
+**“taxable gain”**  means that amount of the consideration from sale of shares 
 received or receivable in accordance with the provisions of Division 14B; 
-“taxable income”  means the amount remaining after deducting from 
+**“taxable income”**  means the amount remaining after deducting from 
 assessable income all allowable deductions and includes taxable additional profits from mining operat ions and taxable additional profits 
 from petroleum operations; 
-“taxable income from gas operations”  means the taxable income that 
+**“taxable income from gas operations”**  means the taxable income that 
 comprises the amount remaining after deducting from the assessable income from gas operations all the deductions allowable under this Act relating to such income; 
 “taxable income from petroleum operations”  means the taxable income 
 that comprises the amount remaining after deducting from the 
@@ -1719,9 +1717,9 @@ liquidator; and
 control of income affected by an express or implied trust, or acting 
 in a fiduciary capacity, or having the possession, control or 
                                          
-22 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
-23 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
-24 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 22 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 23 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
+# 24 Section 4 Subsection (1) amended by No. 22 of 2004, s. 1.  
 Income Tax 1959  s. 4.
  
  – 19 –  management of the income of a person under a legal or other 
@@ -1743,7 +1741,7 @@ regard to any voting rights atta ching to units of the trust); and
 following conditions:– 
 (i) it was resident in Papua New Guinea; 
 (ii) its only undertaking was the investing of funds of the trust; 
-( i i i )  a t  n o  t i m e  i n  t h e  y e a r  d i d  m o r e  t h a n  1 0 %  o f  i t s  p r o p e r ty  
+(iii) at no time in the year  did  more  than  10%  of  its  property  
 consist of shares, bonds or securities of any one company or debtor other than the Government of Papua New Guinea; 
 (iv) where there were prescribed for the purposes of this 
 definition conditions relating to the number of its unit 
@@ -1761,7 +1759,7 @@ the trust shall notwithstanding any default be deemed to be a
 unit trust for that year of income; 
 s. 4. Income Tax 1959  
  
- – 20 –  “year of income”  means– 
+ – 20 –  **“year of income”**  means– 
 (a) in the case of a company (other than a company in the capacity of 
 a trustee: 
 (i) in relation to a year of tax ending prior to 31 December 
@@ -1771,14 +1769,14 @@ accounting period (if any) adopted under this Act in lieu of any such fiscal yea
 (being a year ended 31 December) immediately preceding 
 that year of tax; and 
 (b) in the case of any other person– 
-( i )  i n  r e l a t i o n  t o  a  f i s c a l  y e a r  e n d i n g  p r i o r  t o  3 1  D e c e m b e r  
-1985, the fiscal year for wh ich tax is levied, or the 
+(i) in relation to a fiscal year ending prior to 31 December  
+1985, the fiscal year for which tax is levied, or the 
 accounting period (if any) adopted under this Act in lieu of 
 that fiscal year, as the case requires; and 
 (ii) in relation to any subsequent fiscal year, the fiscal year 
 (being a year ended 31 December) for which income tax is 
 levied; 
-“year of tax”  means the financial year for which income tax is levied. 
+**“year of tax”**  means the financial year for which income tax is levied. 
 (2) Unless the contrary intention appears, a reference in this Act to any year of 
 income shall be deemed to include, in relation to a taxpayer who has adopted, or who 
 is deemed to have adopted, under this Act, an accounting period in lieu of that year of income, a reference to that accounting period. 
@@ -1786,7 +1784,7 @@ is deemed to have adopted, under this Act, an accounting period in lieu of that 
 matter as to which a person has exercised a power or performed a function delegated 
 to him by the Commissioner General, be deemed to include a reference to the 
 delegate. 
-(4) Where, in this Act, reference is  m a d e  t o  a n  A c t ,  a n d  t h a t  A c t  i s  
+(4) Where, in this Act, reference is  made to  an Act ,  and  that  Act  is  
 subsequently amended, the reference shall, from the date of the amendment, be 
 deemed to be to the amended Act. 
 (5) For the purposes of this Act, the average rate of tax payable by a company 
@@ -1834,7 +1832,7 @@ exploration or exploitation,
 including purposes– 
 s. 4B.  Income Tax 1959  
  
- – 22 –  (c) in relation to the application of this Act in respect of income or profits 
+#  – 22 –  (c) in relation to the application of this Act in respect of income or profits 
 derived from any such exploration, exploitation or thing; or 
 (d) in respect of dividends paid wholly or partly out of any such profits, 
 the provisions of this Act have effect, subjec t to this section, as if the whole of the 
@@ -1872,7 +1870,7 @@ of trading stock of the taxpayer and the taxpayer opts, under Section 53,
 in respect of all or any of the shares that are articles of trading stock, to 
 Income Tax 1959  s. 4B.
  
- – 23 –  adopt the cost price of those shares as being the value of those articles of 
+ # – 23 –  adopt the cost price of those shares as being the value of those articles of 
 trading stock–the value of those articles of trading stock; and 
 (b) where any of the original shares or any of the bonus shares are not 
 articles of trading stock of the taxpay er–the amount of any profit or loss 
@@ -1911,7 +1909,7 @@ then, for the purpose of making an assessme nt of that company of the relevant y
 of income– 
 s. 4C.  Income Tax 1959  
  
- – 24 –  (e) Subsection (3) shall be taken to have  applied in relation to the amount 
+ # – 24 –  (e) Subsection (3) shall be taken to have  applied in relation to the amount 
 referred to in Paragraph (b) to the extent that that amount is a dividend; and 
 (f) the net income of the taxpayer of the relevant year of income shall be 
 t a k e n  t o  b e  s u c h  a m o u n t  a s  w o u l d  h a v e  b e e n  t h e  n e t  i n c o m e  o f  t h e  
@@ -1929,7 +1927,7 @@ taxpayer under Section 101(3) in respect of the year of income that commenced on
 January 1979 or in respect of a subsequent year of income and for the purpose of 
 ascertaining the amount of any such deductio n, there shall be disregarded so much of 
 the amount of any loss as would not have been deemed, for the purpose of Section 101, to have been incurred by the taxpayer by virtue of the operation of this section. 
-4C. SOURCE OF ROYALTY INCOME DERIVED BY NON-RESIDENT. 
+# 4C. SOURCE OF ROYALTY INCOME DERIVED BY NON-RESIDENT. 
 (1) This section applies to income that is derived on or after 1 January 1980 by 
 a non-resident and consists of royalty that– 
 (a) is paid or credited to the non-resident by the State, by an authority of 
@@ -1944,7 +1942,7 @@ authority, Provincial Government, Loca l-level Government or local level
 government body or that person or those persons in that country; or 
 Income Tax 1959  s. 4C.
  
- – 25 –  (b) is paid or credited to the non-resident by a person who is, or by persons 
+ # – 25 –  (b) is paid or credited to the non-resident by a person who is, or by persons 
 each of whom is, a non-resident and is, or is in part, an outgoing incurred by that person or those persons in carrying on business in Papua New Guinea at or through a permanent establishment of that person or those persons in Papua New Guinea. 
 (2) For the purposes of Part III.5 and 6 but subject to Subsections (4) and (5), 
 income to which this section applies shall be  deemed to be attributable to sources in 
@@ -1978,10 +1976,10 @@ Subsection (3) has effect in relation to so much only of the income as is attrib
 to so much of the royalty as is an outgoing so incurred. 
 (6) In Subsection (7), a reference to a relevant person is a reference to the 
 State, an authority of the State, a public authority constituted by or under an Act, a 
-Provincial Government, Local-level Governme nt or local government body, a local 
+Provincial Government, Local-level Government or local government body, a local 
 s. 4C.  Income Tax 1959  
  
- – 26 –  level government body, by whatever name kn own established by a provincial law, or 
+ – 26 –  level government body, by whatever name known established by a provincial law, or 
 a person who is, or persons at least one of whom is, a resident. 
 (7) For the purposes of Subsections (1)(a) and (4)(b), where– (a) royalty is paid or credited, after the commencement of this subsection, 
 to a non-resident by a relevant person carrying on business in a country 
@@ -2029,8 +2027,8 @@ the payer in carrying on business in Papua New Guinea at or through a permanent 
 5. [ REPEALED .] 
 s. 6. Income Tax 1959  
  
- – 28 –  PART II. – ADMINISTRATION. 
-6. COMMISSIONER GENERAL OF INTERNAL REVENUE. 
+#  – 28 –  PART II. – ADMINISTRATION. 
+# 6. COMMISSIONER GENERAL OF INTERNAL REVENUE. 
 25(1) There shall be a Commissioner General of Internal Revenue who shall– 
 (a) be appointed by the Head of State, acting on advice, by notice in the 
 National Gazette; and 
@@ -2047,7 +2045,7 @@ Commissioner General shall be fixed by the National Parliament following
 consideration of a recommendation by the Salaries and Remuneration Commission in 
 accordance with Section 216A (The Salaries and Remuneration Commission ) of the 
 Constitution . 
-6A. REMOVAL OF COMMISSIONER GENERAL FROM OFFICE. 
+# 6A. REMOVAL OF COMMISSIONER GENERAL FROM OFFICE. 
 26(1) The Commissioner General may be  removed from office only by– 
 (a) the Head of State, acting with or in accordance with the 
 recommendation of an independen t tribunal established under the 
@@ -2123,7 +2121,7 @@ seven years, as the National Executive Council determines; and
 (c) be eligible for re-appointment. 
 (2) The office of Commissioner of Taxation is hereby declared to be an office to 
 and in relation to which Division III.2 ( leadership code ) of the Constitution  applies. 
-7. DELEGATION. 
+# 7. DELEGATION. 
 (1) The Commissioner General may, either generally or in relation to a matter 
 or class of matters and either  in relation to the whole or part of Papua New Guinea, 
 by writing under his hand, delegate all or any of his powers and functions (except 
@@ -2238,10 +2236,10 @@ Penalty:
 30 Section 10 Subsection (2) amended by No. 22 of 2004, s. 3.  
 s. 11.  Income Tax 1959  
  
- – 34 –  PART III. – LIABILITY TO TAXATION. 
+#  – 34 –  PART III. – LIABILITY TO TAXATION. 
 Division 1. 
 General. 
-11. IMPOSITION OF INCOME TAX. 
+# 11. IMPOSITION OF INCOME TAX. 
 (1) Subject to this Act, a tax by the name  of income tax is imposed and shall be 
 levied and paid, at such rates as are declared by Act, for the fiscal year that 
 commenced on 1 July 1975, and for each subsequent fiscal year, on the taxable 
@@ -2267,7 +2265,7 @@ assessments of any of the years of income ending not later than 31 December 1986
 as, in his opinion, are required to ensure that neither a greater nor a lesser amount 
 of income is assessed to that person than would have been assessed had that person 
 used an accounting period ended 31 December at all times. 
-12A. ACCOUNTING PERIODS. 
+# 12A. ACCOUNTING PERIODS. 
 (1) With the leave of the Commissioner General and subject to such conditions 
 as he determines, a person may adopt for the purposes of this Act, in place of a fiscal 
 year, an accounting period that is a period  of 12 months ending on some date other 
@@ -2283,11 +2281,11 @@ is liable to be greater or less than the amount that it otherwise would have bee
 conditions on which the Commissioner General grants leave to him to adopt the accounting period may include a condition that his taxable income of the year of 
 income shall be decreased or increased by an amount to be determined in accordance 
 with the terms of the condition. 
-13. MONEY CREDITED, REINVESTED, ETC., TO BE INCOME. 
+# 13. MONEY CREDITED, REINVESTED, ETC., TO BE INCOME. 
 Inc ome s hall be dee med to hav e been der ived by  a per s on although  it is  not 
 actually paid over to him but is reinvested, accumulated, capitalised, carried to any reserve, sinking fund or insurance fund, ho wever designated, or otherwise dealt with 
 on his behalf or as he directs. 
-14. INCOME TO BE EXPRESSED IN PAPUA NEW GUINEA CURRENCY. 
+# 14. INCOME TO BE EXPRESSED IN PAPUA NEW GUINEA CURRENCY. 
 (1) Subject to Subsections (2), (3) and (4), for the purposes of this Act, income 
 wherever derived and any expenses wherever incurred shall be expressed in terms of 
 Papua New Guinea currency. 
@@ -2302,7 +2300,7 @@ that in which the cancellation is made.
 (5) A notice issued under Subsection (2) does not affect the liability of the 
 person granted consent to pay income tax in Papua New Guinea currency or in any 
 other currency as prescribed by law. 
-15. WHERE CONSIDERATION NOT IN CASH. 
+# 15. WHERE CONSIDERATION NOT IN CASH. 
 31Subject to Section 155P, where, upon any transaction, any consideration is 
 paid or given otherwise than in cash, the money value of that consideration shall, for 
 the purposes of this Act, be deemed to have been paid or given. 
@@ -2310,17 +2308,17 @@ the purposes of this Act, be deemed to have been paid or given.
 31 Section 15 amended in consequence of No 6 of 2000.  
 s. 16.  Income Tax 1959  
  
- – 36 –  16. NON-PROFIT COMPANIES. 
+ – 36 –  # 16. NON-PROFIT COMPANIES. 
 Where the taxable income of a non-profit company does not exceed K6,000.00, 
 the maximum amount of tax payable is 50% of the amount by which taxable income exceeds K4,000.00. 
-17. MINIMUM TAX. 
+# 17. MINIMUM TAX. 
 Where, but for this section, the amount of income tax that a person would be 
 liable to pay under this Act, after deduct ing all rebates to which that person is 
 entitled in his assessment, is less than K1 .00 the income tax payable by that person 
 is K1.00. 
 18
 32. [REPEALED .] 
-19. EXEMPTION OF CERTAI N OFFICIAL SALARIES. 
+# 19. EXEMPTION OF CERTAI N OFFICIAL SALARIES. 
 The official salary of, and the income derived from sources out of the country 
 by, any of the following persons are exempt from income tax or salary or wages tax:– 
 (a) the representative in Papua New Guinea of the government of any 
@@ -2339,7 +2337,7 @@ purposes;
 temporarily in Papua New Guinea to render service on behalf of that country or the State in accordance with an arrangement between the government of that country and the State, if the salaries of officers of 
 the State in that country for similar purposes in accordance with a 
 similar arrangement are exempted fr om income tax by that country. 
-19A. EXEMPTION OF PRESCRIBED PERSONNEL. 
+# 19A. EXEMPTION OF PRESCRIBED PERSONNEL. 
 The– 
 (a) official emoluments; and 
                                          
@@ -2360,7 +2358,7 @@ outside Papua New Guinea by an officer of, or  citizen of the United States of A
 employed by, Peace Corps and who is temporarily in Papua New Guinea to render 
 services under the Peace Corp s Understanding is exempt from income tax or salary 
 or wages tax. 
-19C. EXEMPTION OF NON PAPUA NEW GUINEA INCOME. 
+# 19C. EXEMPTION OF NON PAPUA NEW GUINEA INCOME. 
 The income derived from a source or sources outside Papua New Guinea by a 
 person who– 
 (a) is in Papua New Guinea solely to render assistance to a prescribed aid 
@@ -2368,12 +2366,12 @@ organisation; and
 (b) derives no remuneration for rendering that service; and 
 (c) derives no income from a source in Papua New Guinea, 
 is exempt from income tax. 
-20. EXEMPTION OF REMUNERATION PAID TO NON-RESIDENT 
+# 20. EXEMPTION OF REMUNERATION PAID TO NON-RESIDENT 
 MEMBER OF COMMISSION OF INQUIRY. 
 The remuneration paid by the State to a non-resident as a Commissioner 
 under the Commissions of Inquiry Act 1951  is exempt from income tax or salary and 
 wages tax. 
-21. EXEMPTION OF INCOME OF R EPRESENTATIVES OF CLUBS, ETC. 
+# 21. EXEMPTION OF INCOME OF R EPRESENTATIVES OF CLUBS, ETC. 
 Income derived– 
 (a) in the capacity of representative of an association or club established in 
 any country for the control of any out-d oor athletic sport or game in that 
@@ -2395,7 +2393,7 @@ person visiting Papua New Guinea in that capacity for the purpose of attending i
 Guinea, by any person visiting Papua New Guinea in that capacity for 
 the purpose of reporting the proceedings relating to any matters referred to in the preceding pa ragraphs of this section, 
 is exempt from income tax or salary or wages tax. 
-22. EXEMPTION OF INCOME OF PERSONS UNDER TECHNICAL CO-
+# 22. EXEMPTION OF INCOME OF PERSONS UNDER TECHNICAL CO-
 OPERATION AGREEMENT. 
 (1) Income derived by a person from an occupation carried on by him, or by a 
 company from business carried on by it, in Papua New Guinea is exempt from income 
@@ -2410,7 +2408,7 @@ prescribed technical assistance agreement.
 (2) For the purposes of this section, where the Commissioner General is 
 satisfied in accordance with Subsection (1), the provisions of Part III.14A relating to 
 Overseas Construction Contractors shall not apply. 
-22A. EXEMPTION OF INSTITUTIONS. 
+# 22A. EXEMPTION OF INSTITUTIONS. 
 With effect on and from 1 January 1997, the income of– 
 (a) Kula Fund Limited, a company incorporated in Vanuatu; and 
 (b) Pacific Capital Partners (PNG) Pty Ltd, a company incorporated under 
@@ -2425,7 +2423,7 @@ non-citizen staff in the course of and arising out of, the construction of the
 Disciplined Forces Institutional Housing Project shall be exempt from any taxes 
 imposed under this Act, to the extent the Commissioner General is satisfied that the 
 State has agreed that such income shall be exempted in the Articles of Agreement signed by the representatives of Syarikat Pembenaan Yeoh Tiong Lay Sdn Bhd and the Independent State of Papua New Guinea on 15 December 1993. 
-24. EXEMPTION OF PUBLIC  AUTHORITIES, ETC. 
+# 24. EXEMPTION OF PUBLIC  AUTHORITIES, ETC. 
 (1) The revenue of a public authority co nstituted by or under an Act (other 
 than a public authority referred to in Subsec tion (2) or prescribed in the Regulations 
 as being taxable) is exempt from income tax. 
@@ -2463,14 +2461,14 @@ derived from 1 January 1991; and
 (l) Motor Vehicles Insurance Fund, 
 prescribed in the Regulations as being taxable, income tax is payable on income 
 derived from 1 January 1997. 
-25. EXEMPTION OF RELIGIOUS IN STITUTIONS, HOSPITALS, ETC. 
+# 25. EXEMPTION OF RELIGIOUS IN STITUTIONS, HOSPITALS, ETC. 
 The income of– (a) a religious, scientific or public educational institution; or 
 (b) a public hospital or a hospital that is carried on by a society or 
 association otherwise than for the purposes of profit or gain to the 
 individual members of that society or association, 
 (c) [ Repealed .] 
 is exempt from income tax. 
-25A. EXEMPTION OF CHARITABLE BODIES. 
+# 25A. EXEMPTION OF CHARITABLE BODIES. 
 35(1) In this section, “charitable purpose”  means relief of the poor, education 
 and medical relief or any other object of general public utility not involving an 
 activity for profit. 
@@ -2497,11 +2495,11 @@ from time to time for further periods of  not more than five years at a time.
 (7) The exemption granted to an already prescribed institution or body shall 
 cease to have effect on expiry of five years from the date of exemption or on 31 December 2000 whichever is later, except where the institution has applied for the 
 extension of exemption before the expiry of five years or before the specified date. 
-26. EXEMPTION OF TRADE UNIONS, ETC. 
+# 26. EXEMPTION OF TRADE UNIONS, ETC. 
 The income of a trade union, or of an association of employers or employees 
 registered under any Act relating to the sett lement of industrial disputes is exempt 
 from income tax. 
-27. EXEMPTION OF CERTAIN NON-PROFIT BODIES. 
+# 27. EXEMPTION OF CERTAIN NON-PROFIT BODIES. 
 The income of a society, association or club that is not carried on for the 
 purposes of profit or gain to its individual members and is– 
 (a) a society, association or club established for musical purposes, or for the 
@@ -2514,12 +2512,12 @@ the development of aviation or of the agricultural, pastoral,
 horticultural, viticultural, manuf acturing, human or industrial 
 resources of Papua New Guinea, 
 is exempt from income tax. 
-28. EXEMPTION OF CERTAIN FUNDS. 
+# 28. EXEMPTION OF CERTAIN FUNDS. 
 The income of a fund established for the purpose of enabling scientific research 
 to be conducted by or in conjunction with a public university or public hospital is 
 exempted from income tax if the fund is being applied for the purpose for which it 
 was established. 
-29. EXEMPTION OF PENSION, ETC. 
+# 29. EXEMPTION OF PENSION, ETC. 
 (1) The following pensions, allowances and other payments are exempt from 
 income tax or salary or wages tax:– 
 (a) pensions and attendants’ allowances paid, and payments of a like 
@@ -2553,21 +2551,21 @@ agreement or by compulsion of law;
 (j)  p e n s i o n s  p a i d  f r o m  1  J u l y  1 9 7 4  t o  a  p e r s o n  r e s i d e n t  i n  A u s t r a l i a  a n d  
 who is not a resident of Papua New Guinea; 
 (k)
-36 [Repealed .] 
+# 36 [Repealed .] 
 (l) allowances or expenses paid to meet  the annual fees imposed by a school 
 or college for the purpose of educating a student child of an employee but not including expenses  of tertiary studies; 
 (m) pensions, benefits and lump sum payments paid under the 
 Parliamentary Members’ Re tirement Benefits Act 1997 ; 
 (n)
-37 [Repealed .] 
+# 37 [Repealed .] 
 (o) distributions by a unit trust or property unit trust; 
 (p) benefits paid in cash as a substitu te for benefits otherwise provided in 
 kind (being benefits that, had they been provided in kind would not 
 have been convertible into cash) pursuant to a determination of the 
 Parliamentary Salaries and Remuneration Commission but not including, where there is a value prescribed for such benefit provided in 
                                          
-36 Section 29(1)(k) repealed by No 34 of 1992, s7(a).  
-37 Section 29(1)(n) repealed by No 34 of 1992, s7(a).  
+# 36 Section 29(1)(k) repealed by No 34 of 1992, s7(a).  
+# 37 Section 29(1)(n) repealed by No 34 of 1992, s7(a).  
 Income Tax 1959  s. 30.
  
  – 43 –  kind or as an allowance for the purp oses of Section 65E, the value so 
@@ -2590,14 +2588,14 @@ savings account.
 (2) The exemptions provided for in Subsecti on (1)(a) to (i), inclusive, apply only 
 if such income is exempt from income tax, under the income tax laws of the country 
 making the payment, when paid to a resident of that country. 
-30. ALIMONY EXEMPT IN CERTAIN CASES. 
+# 30. ALIMONY EXEMPT IN CERTAIN CASES. 
 Income received by way of periodical payments in the nature of alimony or 
 maintenance by a woman from her husband or former husband is exempt from 
 income tax or salary or wages tax if, for the purpose of making the payments, the 
 husband or former husband, as the case may be, has not divested himself of any 
 income-producing assets or diverted from himself income upon which he would 
 otherwise have been liable to tax. 
-31. EXEMPTION OF INTERNATIONAL TRADE FINANCIAL 
+# 31. EXEMPTION OF INTERNATIONAL TRADE FINANCIAL 
 INSTITUTIONS. 
 The income of the following international trade financial institutions are 
 exempt:– 
@@ -2612,17 +2610,17 @@ exempt:–
 32 - 34  Income Tax 1959  
  
  – 44 –  32 - 3442.  [REPEALED .] 
-35. EXEMPTION OF CERTAIN INTEREST INCOME. 
+# 35. EXEMPTION OF CERTAIN INTEREST INCOME. 
 (1)43 In this section– 
 4445“financial institution”  means the Bank of Papua New Guinea  and a bank 
 or financial institution licensed under the Banks and Financial 
 Institutions Act 2000 ; 
-46“long term bond”  means a fixed interest security approved by the Central 
+46**“long term bond”**  means a fixed interest security approved by the Central 
 Bank issued by the State or a resident corporation or society with a maturity date not less than five years from the date of issue. 
 (2) Interest income credited to a person shall be exempt from income tax to the 
 following extent:– 
 (a)
-47 interest income derived by any person from a long term bond issued on 
+# 47 interest income derived by any person from a long term bond issued on 
 or before 16 November 2004; 
 (b)48 [Repealed .] 
 (c) interest income derived by any person from a foreign currency deposit 
@@ -2632,7 +2630,7 @@ Central Banking (Foreign Exchange and Gold) Regulation 1973
 for the placing of that deposit in a foreign currency with a 
 financial institution appointed as an authorized dealer under Section 2(1) of that Regulation; and 
 (ii)
-49 [Repealed .] 
+# 49 [Repealed .] 
 (d) interest derived by the New Ireland Trust Fund from Mineral Resources 
 Development Corporation Pty Limited pursuant to a European 
 Investment Bank Loan Agreement dated 28 December 1995; 
@@ -2661,7 +2659,7 @@ by the Bank of Papua New Guinea.
 legal disability where the amount deposited wa s paid pursuant to an order of a court 
 and the interest is not paid over to the person by reason of the person remaining 
 under a legal disability is exempt from income tax. 
-35A. EXEMPTION OF CERTAIN INCO ME FROM FISHING OPERATIONS. 
+# 35A. EXEMPTION OF CERTAIN INCO ME FROM FISHING OPERATIONS. 
 (1) Subject to Subsection (2), income de rived by a non-resident company or its 
 employees from fishing operations in territ orial waters or from other activities in 
 relation to such fishing operations is exempt  from income tax or salary or wages tax. 
@@ -2675,7 +2673,7 @@ United States of America.
 from the charter of vessels to another person where the charterer is a person exempt 
 under Subsections (1) and (2) and the Agreement referred to in Subsection (2) makes 
 provision for such charter. 
-36. EXEMPTION OF INCOME DERIVED BY NON-RESIDENT OUT OF 
+# 36. EXEMPTION OF INCOME DERIVED BY NON-RESIDENT OUT OF 
 PAPUA NEW GUINEA. 
 Income derived by a non-resident from sources wholly out of Papua New 
 Guinea is exempt from income tax or salary or wages tax. 
@@ -2684,7 +2682,7 @@ Guinea is exempt from income tax or salary or wages tax.
 MORESBY STOCK EXCHANGE. 
 52Income derived from the sale of shares on the Port Moresby Stock Exchange 
 by a non-resident beneficial shareholder is exempt from income tax. 
-37. EXEMPTION OF CERTAIN PAY AND ALLOWANCES OF MEMBERS 
+# 37. EXEMPTION OF CERTAIN PAY AND ALLOWANCES OF MEMBERS 
 OF DEFENCE FORCE, ETC. 
 The pay and allowances earned in Papua New Guinea by a person enlisted in 
 or appointed to the naval, military or air forces of the government of a country outside Papua New Guinea as a member of those forces are exempt from income tax 
@@ -2696,20 +2694,20 @@ s. 38.  Income Tax 1959
  – 46 –  or salary or wages tax if the pay and allowances are not paid, given or granted by 
 Papua New Guinea or by Australia. 
 (2) . . . [Omitted] (3) . . . [Omitted] 
-38. EXEMPTION OF INCOME OF PER SONS ASSISTING IN DEFENCE OF 
+# 38. EXEMPTION OF INCOME OF PER SONS ASSISTING IN DEFENCE OF 
 AUSTRALIA OR PAPUA NEW GUINEA. 
 Income derived by a person visiting Papua New Guinea from an occupation 
 carried on by him while in Papua New Guinea is exempt from income tax or salary or 
 wages tax if, in the opinion of the Minist er, the visit and occupation are primarily 
 and principally directed to assisting the government in the defence of Papua New 
 Guinea and the Commissioner General is satisfied that the income is not exempt from income tax in the country where the person is ordinarily resident. 
-39. EXEMPTION OF INTERNATIONAL ORGANIZATIONS, ETC. 
+# 39. EXEMPTION OF INTERNATIONAL ORGANIZATIONS, ETC. 
 (1) The income of a prescribed organization of which Papua New Guinea and 
 one or more other countries are members is exempt from income tax or salary or wages tax. 
 (2) The official salary and emoluments of an official of a prescribed 
 organisation of which Papua New Guinea and one or more other countries are members are, to the prescribed extent and subject to the prescribed conditions, 
 exempt from income tax or salary or wages tax. 
-40. EXEMPTION OF SCHOLARSHIPS, ETC. 
+# 40. EXEMPTION OF SCHOLARSHIPS, ETC. 
 (1) Income derived by way of a scholarship, bursary or other educational 
 allowance by a student receiving full-time education at a school, college or university, 
 other than an amount received by the student from a person or authority upon 
@@ -2732,7 +2730,7 @@ Income Tax 1959  s. 40AA.
 a country outside Papua New Guinea a course of study or training, and who is in that 
 country substantially for the purpose of purs uing that course, is exempt from income 
 tax or salary or wages tax. 
-40AA. EXEMPTION OF CE RTAIN TRAVEL BENEFITS. 
+# 40AA. EXEMPTION OF CE RTAIN TRAVEL BENEFITS. 
 53Income or any benefit assessable under this Act, derived by an employee by 
 way of– 
 (a)   
@@ -2753,11 +2751,11 @@ value not exceeding the total value of the benefit allowable under
 Paragraph (a), 
 is exempt from income tax or salary an d wages tax provided that the income or 
 benefit is applied exclusively for the purpos es referred to in Paragraph (a) or (b). 
-40A. EXEMPTION OF SAVINGS AND LOAN SOCIETIES. 
+# 40A. EXEMPTION OF SAVINGS AND LOAN SOCIETIES. 
 The income of Savings and Loan Societies is exempt from income tax. 
 40B - 41
 54.  [REPEALED .] 
-42. EXEMPTION OF CERTAIN DIVIDENDS. 
+# 42. EXEMPTION OF CERTAIN DIVIDENDS. 
 (1) The assessable income of a shareholder does not include dividends paid 
 wholly and exclusively out of profits arising from the sale or revaluation of assets not acquired for the purpose of resale at a profit, if the dividends paid from those profits 
 are satisfied by the issue of shares (oth er than redeemable shares) of the company 
@@ -2781,7 +2779,7 @@ dividends paid directly or indirectly out of income that was assessable income f
 (4)
 55 [Repealed .] 
 4356. [REPEALED .] 
-43A. REDEMPTION OF PREMIUM SECURITIES REDEEMABLE AT A 
+# 43A. REDEMPTION OF PREMIUM SECURITIES REDEEMABLE AT A 
 PREMIUM. 
 (1) Subject to Subsection (2), no part of the amount received by a person upon 
 the redemption of a Territory Premium Security, other than a part of that amount 
@@ -2803,30 +2801,29 @@ Premium Security for the purposes of this section.
 56 Section 43 repealed by No 22 of 1980.  
 Income Tax 1959  s. 44.
  
- – 49 –  44. LIMITATION OF EXEMPTION. 
+ – 49 –  # 44. LIMITATION OF EXEMPTION. 
 Where any income is exempt from income tax or salary or wages tax, the 
 exemption is limited to the specified or orig inal recipient of the income and does not 
 extend to persons receiving payments from  that recipient, although the payments 
 may be made wholly or in part out of that income. 
-45. LIABILITY TO FURNISH RETURNS NOT AFFECTED BY 
-EXEMPTION. 
+# 45. LIABILITY TO FURNISH RETURNS NOT AFFECTED BY EXEMPTION. 
 The exemption of any income from income tax or salary or wages tax does not 
 exempt a person from furnishing a return or information that is required by the 
 Commissioner General or from including in his return such information as is 
 prescribed or as is required by the Commissioner General. 
 Division 1A. 
 Export Incentives. 
-45A. INTERPRETATION. 
+# 45A. INTERPRETATION. 
 (1) In this Division, unless the contrary intention appears– 
-“allowable deductions”  means all deductions that would be allowable under 
+**“allowable deductions”**  means all deductions that would be allowable under 
 this Act if no part of the income of the taxpayer was exempted from tax 
 by the operation of this Division; 
 “average export sales”  means an amount equal to the export sales of the 
 base period divided by three; 
-“base period”  means the three years of inco me immediately preceding the 
+**“base period”**  means the three years of inco me immediately preceding the 
 year of income in respect of which an exemption under this Division is 
 claimed; 
-“consideration receivable” , in relation to a sale or other disposal of export 
+**“consideration receivable”** , in relation to a sale or other disposal of export 
 goods, means– 
 (a) in the case of a sale or disposal other than one to which 
 Paragraph (b) applies–the amount or value of the consideration 
@@ -2845,9 +2842,9 @@ s. 45A.  Income Tax 1959
  
  – 50 –  placing of the goods upon a ship or aircraft for export from Papua New 
 Guinea; 
-“declared year of income”  means the year in respect of which the taxpayer 
+**“declared year of income”**  means the year in respect of which the taxpayer 
 became entitled to the exemption offered under Section 45B; 
-“export goods”  means goods exported from Papua New Guinea by the 
+**“export goods”**  means goods exported from Papua New Guinea by the 
 taxpayer, being goods– 
 (a) which were manufactured by the taxpayer in Papua New Guinea; 
 and 
@@ -2856,7 +2853,7 @@ and
 disposal; and 
 (d) which are not non-qualifying goods; and 
 (e) which are qualifying goods; 
-“export sales”  means the consideration received by the taxpayer in relation 
+**“export sales”**  means the consideration received by the taxpayer in relation 
 to the sale or other disposal of export goods; 
 “new manufactured product”  has the meaning ascribed to it in Section 1 of 
 the Industrial Development (Wage Subsidy) Act 1984 ; 
@@ -2871,7 +2868,7 @@ New Guinea; and
 purposes of this Division; and 
 (e) goods (except new manufactured products) not prescribed as 
 qualifying goods; 
-“qualifying goods” , in relation to export goods, means such goods, or goods 
+**“qualifying goods”** , in relation to export goods, means such goods, or goods 
 included in such classes of goods, as are prescribed for the purposes of this Division, or new manufactured products. 
 (2) For the purposes of calculating the average export sales of a taxpayer, 
 where during a year of income the taxpayer acquired, by purchase or otherwise, an 
@@ -2881,7 +2878,7 @@ during the base period and the export sales derived by each other person who own
 that business during that period. 
 Income Tax 1959  s. 45B.
  
- – 51 –  45B. EXEMPTION RELATED TO EXPORT SALES. 
+ – 51 –  # 45B. EXEMPTION RELATED TO EXPORT SALES. 
 (1) Subject to Subsection (3) and Section 45C, where a taxpayer first derives 
 income from export sales after 1 September 1984– 
 (a) 100% of the amount of the export sales made prior to the last day of the 
@@ -2909,14 +2906,13 @@ subsequent year exceeds the average export sales,
 shall be exempt income. 
 (3) The provisions of Subsections (1) and (2) shall apply to income derived from 
 export sales during each of the seven years commencing with the declared year of income. 
-45C. EXEMPTION IN RESPECT OF RESTRICTED PERIOD. 
+# 45C. EXEMPTION IN RESPECT OF RESTRICTED PERIOD. 
 Where, during a year of income, a taxpayer acquired, by purchase or 
 otherwise, or disposed of, an existing business, the exempt income of the taxpayer under Section 45B in relation to that business shall be no greater than that which 
 would have accrued to the previous owner had the business not been disposed of. 
 s. 45D.  Income Tax 1959  
  
- – 52 –  45D. CALCULATION WHERE GOODS QUALIFY FOR PART PERIOD 
-ONLY. 
+ – 52 –  # 45D. CALCULATION WHERE GOODS QUALIFY FOR PART PERIOD ONLY. 
 (1) Where, during a year of income, goods in respect of which this Division 
 would otherwise apply became non-qualifying  goods, the calculation of the export 
 sales for the base period shall be adjusted by excluding those goods, for the purposes 
@@ -2924,7 +2920,7 @@ of calculating any increase in export sa les in accordance with this Division.
 (2) Where, during a year of income, goods that were not qualifying goods 
 became qualifying goods, calculation of export sales for the base period shall be adjusted by including those goods, for the purpose of calculating any increase in 
 export sales in accordance with this Division. 
-45E. ARRANGEMENTS TO INCREASE EXEMPTIONS. 
+# 45E. ARRANGEMENTS TO INCREASE EXEMPTIONS. 
 Notwithstanding anything in this Divi sion, where the Commissioner General 
 is of the opinion that arrangements have been made between a taxpayer and any 
 other person with a view to the affairs of the taxpayer being so conducted to have the 
@@ -2933,7 +2929,7 @@ he would not, but for that arrangement, have otherwise obtained, the amount of
 exempt income calculated under this Divisi on in respect of that taxpayer shall not 
 exceed the amount that, in the opinion of the Commissioner General, would have 
 been calculated if that ar rangement had not been made. 
-45F. MODIFICATION OF TAX INFORMATION. 
+# 45F. MODIFICATION OF TAX INFORMATION. 
 (1) Subject to Subsection (2), where, after considering the information 
 furnished or otherwise available to him as to  the amount of export sales of a taxpayer 
 for a year of income or for the base period, the Commissioner General is not satisfied as to the accuracy of that information, he is not required to determine the appropriate amount or the amount of income of the taxpayer that, but for this section, would have been exempt income under this Division. 
@@ -2953,7 +2949,7 @@ Income Tax 1959  s. 45G.
  
  – 53 –  for the purposes of this Division, make such adjustments in respect of the amount of 
 those export sales as he thinks fit. 
-45G. DEDUCTIONS IN CALCULATING EXEMPTION. 
+# 45G. DEDUCTIONS IN CALCULATING EXEMPTION. 
 (1) Subject to Subsection (2), where, in a year of income a taxpayer derives any 
 income which is exempt under this Division, the amount to be excluded from his 
 allowable deductions for the year of income shall be the amount of the allowable 
@@ -2965,7 +2961,7 @@ ratio as the exempt income under this Division bears to the total income arising
 (2) The amount to be excluded unde r Subsection (1) from a taxpayer’s 
 allowable deductions shall not exceed the amount of exempt income referred to in 
 that subsection. 
-45H. GAINING IMPROPER ADVANTAGES, ETC. 
+# 45H. GAINING IMPROPER ADVANTAGES, ETC. 
 (1) A taxpayer, or where the taxpayer is a company, the company, or a public 
 officer or a director, servant or agent of the company, who or which, by any act, 
 default or neglect, or by any fraud or cont rivance whatever, gains or attempts to gain 
@@ -2980,7 +2976,7 @@ satisfied that the commission of an offence against this section was counselled 
 other person, for the payment of the additional tax under Subsection (2). 
 Division 1B. 
 Rural Development Incentive. 
-45I. INTERPRETATION. 
+# 45I. INTERPRETATION. 
 (1) In this Division, unless the contrary intention appears– 
 “existing business”  means a business or enterprise which, in the opinion of 
 the Commissioner General, was carried on by the taxpayer or any other 
@@ -2990,14 +2986,14 @@ s. 45J.  Income Tax 1959
  
  – 54 –  person at any time prior to 1 January 1988 and includes a business or 
 enterprise which formed part of an existing business; 
-“rural development area”  means a prescribed rural area but not including 
+**“rural development area”**  means a prescribed rural area but not including 
 any such area in which is situat ed a Petroleum Development Licence 
 issued under the Oil and Gas Act 1998  or a Special Mining Lease issued 
 under the Mining Act 1992 ; 
-“rural development income”  means the income, as defined in Section 45J, 
+**“rural development income”**  means the income, as defined in Section 45J, 
 derived from carrying on a rural development industry in a rural 
 development area; 
-“rural development industry”  means a prescribed industry, which may 
+**“rural development industry”**  means a prescribed industry, which may 
 include a service, primary or other industry but shall not include– 
 (a) an industry engaged in the exploitation, extraction, processing or 
 transportation of the non-renew able natural resources of Papua 
@@ -3013,7 +3009,7 @@ of–
 Licence in the prescribed rural area, 
 this Division shall apply to the taxpayer as if the Special Mining Lease or Petroleum 
 Development Licence had not been issued. 
-45J. RURAL DEVELOPMENT INCOME. 
+# 45J. RURAL DEVELOPMENT INCOME. 
 (1) The rural development income derived by a taxpayer is, subject to 
 Subsection (2), the amount remaining after deducting from the assessable income derived from the assessable income derive d from carrying on a rural development 
 industry in a rural development area all allowable deductions relating to that income. 
@@ -3041,7 +3037,7 @@ and the Commissioner General may, for the purposes of this Act, make such
 adjustments to any rural development income or taxable income declared, or which 
 should have been declared, by any taxpayer as, in his view, are necessary to give 
 effect to that correction. 
-45K. GAINING IMPROPER ADVANTAGE, ETC. 
+# 45K. GAINING IMPROPER ADVANTAGE, ETC. 
 (1) A taxpayer, or where the taxpayer is a company, the company, or a public 
 officer or a director, servant or agent of the company, who or which, by any act, default or neglect, or by any fraud or cont rivance whatever, gains or attempts to gain 
 an improper advantage or an exemption to which he or it or his company would not 
@@ -3056,7 +3052,7 @@ avoided or attempted to be avoided.
 satisfied that the commission of an offence against this section was counselled or 
 assisted in any way by another person (whe ther in a professional or other capacity) 
 the Court may order that person to be liable, or jointly and severally liable with any other person, for payment of the additional tax under Subsection (2). 
-45L. TAX EXEMPTION PERIOD. 
+# 45L. TAX EXEMPTION PERIOD. 
 (1) The rural development income of the rural development industry other 
 than the income of an existing business is  exempt from income tax from the period 
 commencing on the date on which the operations of that rural development industry 
@@ -3069,7 +3065,7 @@ s. 45M.  Income Tax 1959
  – 56 –  (2) Where a business qualifying for exemption under this Division is sold, the 
 period of exemption available to the purchaser  of that business shall be limited to the 
 unexpired period of exemption available to the previous owner. 
-45M. LOSSES INCURRED DURING THE TAX EXEMPTION PERIOD. 
+# 45M. LOSSES INCURRED DURING THE TAX EXEMPTION PERIOD. 
 If, in any year, the deductions which would have been allowable deductions 
 but for rural development income being exempt income, exceed the amount of 
 assessable income referred to in Section 45J(1), resulting in a loss, the loss shall be 
@@ -3077,7 +3073,7 @@ deemed to be a loss incurred in deriving assessable income and shall be deductib
 accordance with the provisions of Section 101 or Section 101A, as appropriate. 
 Division 1C. 
 Bougainville Incentive. 
-45N. INTERPRETATION. 
+# 45N. INTERPRETATION. 
 In this Division, unless the contrary intention appears– 
 “business enterprise”  means any sole trader, company or other economic 
 entity which, in the opinion of the Commissioner General, is based in 
@@ -3089,16 +3085,16 @@ include salary or wages income;
 “tax”  means tax on income imposed under this Act and includes tax imposed 
 under Part III.14D, but does not include taxes imposed under Parts 
 III.2B, III.13A, III.14, III.14A, III.14B,  III.14C, III.14E, III.17 and VI.2. 
-45O. TAX EXEMPTION PERIOD. 
+# 45O. TAX EXEMPTION PERIOD. 
 The income derived during the period 21 April 1993 to 31 December 2003 from 
 any business enterprise, or where the business enterprise is a partnership the share 
 of the money from that partnership, is exempt from tax. 
-45P. LOSSES INCURRED DURING THE TAX EXEMPTION PERIOD. 
+# 45P. LOSSES INCURRED DURING THE TAX EXEMPTION PERIOD. 
 Where, in any year, the allowable deductions exceed assessable income so that 
 the income referred to in Section 45O is a loss, the loss shall be deemed to be a loss 
 incurred in deriving assessable income and shall be deductible in accordance with the 
 provisions of Section 101 or 101A as appropriate. 
-45Q. GAINING IMPROPER ADVANTAGE. 
+# 45Q. GAINING IMPROPER ADVANTAGE. 
 Where the Commissioner General is of the opinion that arrangements have 
 been made by a taxpayer individually or in conjunction with any other person, with a 
 view to gaining an improper advantage under this Division, the amount of the 
@@ -3106,7 +3102,7 @@ Income Tax 1959  s. 45R.
  
  – 57 –  exempt income calculated under this Divisi on in respect of that taxpayer shall not 
 exceed the amount that, in the opinion of the Commissioner General, would have been calculated if that ar rangement had not been made. 
-45R. OFFENCE. 
+# 45R. OFFENCE. 
 (1) A taxpayer, or where the taxpayer is a company, the company, or a public 
 officer or a director, servant or agent of the company, who or which, by any act, 
 default or neglect, or by any fraud or cont rivance whatever, gains or attempts to gain 
@@ -3125,7 +3121,7 @@ the Court may order that person to be liable, or jointly and severally liable wi
 other person, for the payment of the additional tax under Subsection (2). 
 Division 1D. 
 Volcano Affected Area Incentive. 
-46AA. INTERPRETATION. 
+# 46AA. INTERPRETATION. 
 In this Division, unless the contrary intention appears– 
 “forestry operations”  means any operations, other than subsistence 
 activities, of or pertaining to forestry; 
@@ -3150,25 +3146,25 @@ carried on in a Volcano Affected Area;
 Area net loss”  (as the context requires) means the net assessable 
 income or the net loss (assessable income less allowable deductions) 
 incurred or suffered by a Volcano Affected Area Business Enterprise as if it were a separate taxpayer entity, but in this computation income shall exclude salary or wages income and income that is not substantially sourced in a Volcano Affected Area. 
-46AB. TAX EXEMPTION AND LOSSES. 
+# 46AB. TAX EXEMPTION AND LOSSES. 
 Volcano Affected Area net assessable in come for the period 16 September 1994 
 to 31 December 2000 is exempt from tax, or in the case of a Rabaul net loss, the loss 
 shall be deemed to be a loss incurred in deriving assessable income and shall be 
 deductable in accordance with the provisions of Section 101 or 101A as is 
 appropriate. 
-46AC. SUITABLE BUSINESS AND ACCOUNTING RECORDS. 
+# 46AC. SUITABLE BUSINESS AND ACCOUNTING RECORDS. 
 (1) For the purposes of this Division, the onus is on the person claiming 
 exemption to keep suitable business and accounting records to enable the computation of the person’s Rabaul net assessable income or Rabaul net loss and to establish that the relevant income is substantially sourced in Rabaul. 
 (2) The Commissioner General shall have full and absolute discretion in 
 determining whether the relevant income of a Rabaul Business Enterprise is 
 substantially sourced in Rabaul. 
-46AD. GAINING IMPROPER ADVANTAGE. 
+# 46AD. GAINING IMPROPER ADVANTAGE. 
 Where the Commissioner General is of the opinion that arrangements have 
 been made by a person individually or in conjunction with any other person, with a view to gaining an improper advantage under this Division, the amount of the 
 exempt income calculated under this Divisi on in respect of that person shall not 
 exceed the amount that, in the opinion of the Commissioner General, would have 
 been calculated if that ar rangement had not been made. 
-46AE. OFFENCE. 
+# 46AE. OFFENCE. 
 (1) A person, or where the person is a company, or a public officer or a director, 
 servant or agent of the company, who or whic h, by any act, default or neglect, or by 
 any fraud or contrivance whatsoever, gains or attempts to gain an improper advantage or an exemption to which he or it or his company is not or would not lawfully be entitled under this Division, is guilty of an offence. 
@@ -3182,7 +3178,7 @@ satisfied that the commission of an offence against this section was counselled 
 other person, for the payment of the additional tax under Subsection (2). 
 Division 1E. 
 Lihir Incentive. 
-46BA. INTERPRETATION. 
+# 46BA. INTERPRETATION. 
 In this Division, unless the contrary intention appears– 
 “business enterprise”  means a business carried on by a Lihirian corporation, 
 which in the opinion of the Commissioner General is– 
@@ -3202,19 +3198,19 @@ Incorporation Act 1974 ; or
 (c) a corporation incorporated under the Companies Act 1997 , 
 and which was registered or incorporated after 17 March 1995 and is 
 100% Lihirian. 
-46BB. TAX EXEMPTION PERIOD. 
+# 46BB. TAX EXEMPTION PERIOD. 
 The income derived during the period 26 April 1995 to 26 April 2000 by a 
 business enterprise is exempt from tax. 
                                          
 60 Section 46AE Subsection (1) amended by No. 22 of 2004, s. 10.  
 s. 46BC.  Income Tax 1959  
  
- – 60 –  46BC. LOSSES INCURRED DURING THE EXEMPTION PERIOD. 
+ – 60 –  # 46BC. LOSSES INCURRED DURING THE EXEMPTION PERIOD. 
 Where in any year, the allowable deductions exceeded assessable income so 
 that the income referred to in Section 46BB is a loss shall be deemed to be a loss 
 incurred in deriving assessable income and shall be deductible in accordance with the 
 provisions of Section 101 or 101A as appropriate. 
-46BD. GAINING IMPROPER ADVANTAGE, ETC. 
+# 46BD. GAINING IMPROPER ADVANTAGE, ETC. 
 (1) A taxpayer, or where the taxpayer is a company, the company or a public 
 officer or a director, servant or agent of the company, who or which, by an act, default 
 or neglect, or by any fraud or contrivance whatever, gains or attempts to gain an 
@@ -3233,13 +3229,13 @@ person, for payment of the additional tax under Subsection (2).
 Division 2. 
 Income. 
 Subdivision A. – Assessable income generally. 
-46A. NON-APPLICATION OF SUBDIVISION. 
+# 46A. NON-APPLICATION OF SUBDIVISION. 
 This subdivision does not apply to or in relation to assessable income that is– 
 (a)62 [Repealed .] 
 (b) a gratuity, as defined in Section 65A and Section 65CB; or 
 (c) subject to Sections 46B and 46C salary or wages in respect of which 
 salary or wages tax has been deducted. 
-46B. CAPITAL AMOUNT OF ALLOWANC E, ETC, DEEMED SALARY OR 
+# 46B. CAPITAL AMOUNT OF ALLOWANC E, ETC, DEEMED SALARY OR 
 WAGES. 
 (1) Subject to Sections 47(1)(d), 47(1)(e ), 65E(1)(b) and 65F for the purpose of 
 Section 46A, the capital amount of any allowances, gratuity, compensation or 
@@ -3296,13 +3292,13 @@ a period of 26 fortnights preceding th e date on which the payment was made.
 (4) Income referred to in Subsections (1 ), (2) and (3) to the extent that it 
 relates to a payment accrued from 1 January 1993 shall be deemed to be salary or wages paid in respect of a period of 26 fortnights preceding the date on which the 
 payment was made. 
-46C. INCOME OTHER THAN SALARY OR WAGES TAXABLE. 
+# 46C. INCOME OTHER THAN SALARY OR WAGES TAXABLE. 
 Subject to Sections 65F and 145, where the assessable income of a taxpayer 
 includes, in addition to salary or wages, any income other than salary or wages, or 
 includes income other than salary or wages so deemed or otherwise includes income 
 other than salary or wages, tax shall be payable at the rate declared by the Income 
 Tax, Dividend (Withholding) Tax and In terest (Withholding) Tax Rates Act 1984 . 
-46. ASSESSABLE INCOME. 
+# 46. ASSESSABLE INCOME. 
 (1) The assessable income of a taxpayer shall include– 
 (a) where the taxpayer is a resident–the gross income derived directly or 
 indirectly from all sources whether in or out of Papua New Guinea; and 
@@ -3313,7 +3309,7 @@ but shall not include exempt income.
 on debentures issued outside Papua New Guinea by a company) upon money secured by mortgage of any property in Papua New Guinea shall be deemed to be derived from a source in Papua New Guinea. 
 (3 - 4)
 67 [Repealed .] 
-47. CERTAIN ITEMS OF ASSESSABLE INCOME. 
+# 47. CERTAIN ITEMS OF ASSESSABLE INCOME. 
 (1) The assessable income of a taxpayer shall include– 
 (a) profit arising from the sale by the taxpayer of any property acquired by 
 him for the purpose of profit-making by  sale, or from the carrying on or 
@@ -3414,7 +3410,7 @@ by the parties before or at the time the gr ant or assignment was made, or befor
 later time as the Commissioner General de termines, a statement to the effect that 
 the purpose of the grant or assignment is to  enable the person to whom the grant or 
 assignment is made to carry on mining operations upon the land. 
-47B. ASSESSABLE INCOMES–SUPERANNUATION FUND 
+# 47B. ASSESSABLE INCOMES–SUPERANNUATION FUND 
 CONTRIBUTIONS. 
 (1)
 71 In this section– 
@@ -3429,7 +3425,7 @@ payable within the year of income by th e employer, such contributions shall be
 deemed to be assessable income of the superannuation fund to the extent that those 
 contributions exceed the amount for which a deduction under Part III.3A is allowable 
 to the employer. 
-47C. ASSESSABLE INCOME–DEDUCTI ON OF PAYMENTS UNDER LEASE. 
+# 47C. ASSESSABLE INCOME–DEDUCTI ON OF PAYMENTS UNDER LEASE. 
 (1) Where– 
 (a) a taxpayer leased, rented, or hired any asset, being any plant or 
 machinery (including a motor vehicle)  or other equipment or temporary 
@@ -3469,7 +3465,7 @@ that asset at the date of the sale or other disposition, that asset shall be
 deemed to have been sold at or to ha ve realised that market price or, if 
 there is no market price, shall be deemed to have been sold and have 
 realised such price as the Commissioner General determined. 
-47D. ASSESSABLE INCOME–ACCOUNTING FOR VALUE ADDED TAX. 
+# 47D. ASSESSABLE INCOME–ACCOUNTING FOR VALUE ADDED TAX. 
 74(1) The income of a person registered under the Value Added Tax Act 1998  
 shall not include– 
 (a) any amount of value added tax, including additional tax and further 
@@ -3599,7 +3595,7 @@ s. 49.  Income Tax 1959
 credit of an amount in respect of the income tax that the company deducted or was authorized to deduct, 
 his assessable income of the year of income shall include that amount, and that 
 amount shall, for all purposes of this Act, be deemed to be a dividend. 
-49. ASSESSABLE INCOME–ANNUITIES. 
+# 49. ASSESSABLE INCOME–ANNUITIES. 
 (1) The assessable income of a taxpayer shall include the amount of any 
 annuity, excluding, in the case of an annu ity that has been purchased, that part of 
 the amount of the annuity that represents the undeducted purchase price. 
@@ -3620,7 +3616,7 @@ proportion as the amount so derived bears to the amount payable for a whole year
 relation to an annuity, means so much of the purchase price of the annuity paid by the taxpayer as has not been allowed and is not allowable as a deduction under this Act and has not been allowed as a deductio n, and in respect of which a rebate of 
 income tax has not been allowed, in assessments for income tax under an Act 
 relating to income tax. 
-50. INSURANCE RECOVERIES ON LOSSES OF LIVESTOCK AND 
+# 50. INSURANCE RECOVERIES ON LOSSES OF LIVESTOCK AND 
 TREES. 
 (1) This section applies to an amount (in this section referred to as an 
 insurance recovery) received, by a taxpayer  or a partnership carrying on in Papua 
@@ -3668,7 +3664,7 @@ s. 51.  Income Tax 1959
 in the assessable income of a taxpayer of any year shall, for all purposes of this Act, be deemed to be assessable income derived by  him during that year from the carrying 
 on by him in Papua New Guinea, during that year, of a business of primary production. 
 Subdivision B. – Trading Stock. 
-51. TRADING STOCK TO BE TAKEN INTO ACCOUNT. 
+# 51. TRADING STOCK TO BE TAKEN INTO ACCOUNT. 
 (1) Where a taxpayer carries on any bu siness, the value, ascertained under 
 this Subdivision, of all trading stock on hand at the beginning of the year of income, 
 and of all trading stock on hand at the end of  that year, shall be taken into account in 
@@ -3679,7 +3675,7 @@ the assessable income of the taxpayer shall include the amount of the excess.
 (3) Where the value of all trading stock on  hand at the beginning of the year of 
 income exceeds the value of all trading stock on hand at the end of that year, the 
 amount of the excess is an allowable deduction. 
-52. VALUE AT BEGINNING OF YEAR OF INCOME. 
+# 52. VALUE AT BEGINNING OF YEAR OF INCOME. 
 (1) Subject to Subsection (2), the value of  livestock and of each article of other 
 trading stock to be taken into account at th e beginning of the year of income shall be 
 its value as ascertained under this Act at the end of the year immediately preceding 
@@ -3691,7 +3687,7 @@ first year of income to which this Act applies shall be–
 article or such other value as is approved by the Commissioner General in a particular case. 
 (3) The regulations may prescribe the ma nner in which the cost price of an 
 article shall be determined for the purposes of this section. 
-53. VALUE OF TRADING STOCK AT END OF YEAR OF INCOME. 
+# 53. VALUE OF TRADING STOCK AT END OF YEAR OF INCOME. 
 (1) The value of each article of trading stock (not being livestock) to be taken 
 into account at the end of the year of income shall be, subject to Subsection (4), at the 
 option of the taxpayer, its cost price, its ma rket selling price or the price at which it 
@@ -3734,7 +3730,7 @@ General on or before the last day for the fu rnishing of the return of income of
 taxpayer for the year of income, or within such further time as the Commissioner 
 General allows, the taxpayer notifies the Co mmissioner General that he wishes that 
 subsection to apply. 
-53A. PURCHASE OF TRADING STOCK NOT AT ARM’S LENGTH. 
+# 53A. PURCHASE OF TRADING STOCK NOT AT ARM’S LENGTH. 
 (1) Where– 
 s. 53A.  Income Tax 1959  
  
@@ -3801,7 +3797,7 @@ directly attributable to purchasing or obtaining delivery of the article.
 (5) This section applies in relation to the purchase of an article of trading stock 
 notwithstanding that the purchase was in  t h e  c o u r s e  o f  o r d i n a r y  f a m i l y  o r  
 commercial dealing. 
-54. VALUE OF LIVESTOCK AT END OF YEAR OF INCOME. 
+# 54. VALUE OF LIVESTOCK AT END OF YEAR OF INCOME. 
 (1) Subject to this section, the value of livestock to be taken into account at the 
 end of the year of income shall be, at the op tion of the taxpayer, its cost price or its 
 market selling value, or, where a taxpayer does not exercise his option within the time and in the manner prescribed, the value so to be taken into account shall be the cost price. 
@@ -3818,12 +3814,12 @@ s. 55.  Income Tax 1959
  – 76 –  (3) Where a taxpayer satisfies the Co mmissioner General that there are 
 circumstances that justify the adoption by him of a value other than cost price or market selling value for the whole or part of  his livestock, he may, with the leave of 
 the Commissioner General, adopt that other value. 
-55. CHANGES IN BASIS OF VALUATION OF LIVESTOCK. 
+# 55. CHANGES IN BASIS OF VALUATION OF LIVESTOCK. 
 A taxpayer shall not, except with the leave of the Commissioner General, 
 adopt a basis of valuation of his livestock ta ken into account at the end of the year of 
 income different from the basis on which the valuation of his livestock was made 
 when it was last taken into account at the end of a previous year. 
-56. COST PRICE OF NATURAL INCREASE. 
+# 56. COST PRICE OF NATURAL INCREASE. 
 (1) The cost price per head of natural increase of any class of livestock of a 
 taxpayer shall be– 
 (a) where the cost price of natural increase of that class has been previously 
@@ -3836,7 +3832,7 @@ price selected by him, not being less than the minimum cost price
 prescribed in respect of livestock of that class. 
 (2) Where a taxpayer does not so select within the time and in the manner 
 prescribed, he shall be deemed to have selected, as the cost price, the prescribed minimum cost price. 
-57. DISPOSAL OF TRADING STOCK. 
+# 57. DISPOSAL OF TRADING STOCK. 
 (1) Subject to this section, where– (a) a taxpayer disposes, by sale, gift, or otherwise, of property being trading 
 stock, standing or growing crops, crop-stools, or trees that have been 
 planted and tended for the purpose of sale; and 
@@ -3978,7 +3974,7 @@ transaction, operation, undertakin g, scheme or arrangement; and
 (g) any other matters that the Commis sioner General considers relevant. 
 (12) A reference in Subsection (11) to property shall be read as a reference to 
 property being trading stock, standing or growing crops, crop-stools or trees which have been planted and tended for the purposes of sale. 
-57A. COMPENSATION FOR DEATH OR COMPULSORY DESTRUCTION 
+# 57A. COMPENSATION FOR DEATH OR COMPULSORY DESTRUCTION 
 OF LIVESTOCK. 
 (1) Where– 
 (a) livestock being assets of a business of primary production carried on by 
@@ -4087,7 +4083,7 @@ of that livestock; and
 (ii) in the case of livestock acquired otherwise than by purchase, but 
 not including natural increase bred during that year of income by 
 the person who owned the livestock at the time of its death or destruction–the amount that, under this Act, is deemed to be the purchase price of that livestock 
-58. DISPOSAL OF CHANGE OF OWNERSHIP OR INTERESTS. 
+# 58. DISPOSAL OF CHANGE OF OWNERSHIP OR INTERESTS. 
 (1) Where, for any reasons, including– (a) the formation or dissolution of a partnership; or 
 (b) a variation in the constitution of a partnership, or in the interests of the 
 partners, 
@@ -4168,7 +4164,7 @@ the deceased taxpayer if he had not died and an assessment had been made in
 respect of the income derived by him up to that date. 
 Subdivision C. – Business Carried on Partly in and Partly out of Papua New 
 Guinea. 
-60. SALES BY MANUFACTURERS. 
+# 60. SALES BY MANUFACTURERS. 
 Where goods manufactured out of Papua New Guinea are imported into Papua 
 New Guinea and the goods are, either before or after importation, sold in Papua New 
 Guinea by the manufacturer of the goods, the profit deemed to be derived in Papua 
@@ -4176,20 +4172,20 @@ New Guinea from the sale shall be ascertaine d by deducting from the sale price 
 goods the amount for which, at the date the goods were shipped to Papua New Guinea, goods of the same nature and quality could be purchased by a wholesale 
 buyer in the country of manufacture and the expenses incurred in transporting them 
 to and selling them in Papua New Guinea. 
-61. SALES BY MERCHANTS. 
+# 61. SALES BY MERCHANTS. 
 Where goods that are imported into Papua New Guinea are, either before or 
 after importation, sold in Papua New Guinea by a person, not being the 
 manufacturer of the goods, the profit deemed to be derived in Papua New Guinea 
 from the sale shall be ascertained by deducting from the sale price of the goods their 
 purchase price and the expenses incurred in transporting them to and selling them 
 in Papua New Guinea. 
-62. DETERMINATION OF PROFIT BY COMMISSIONER GENERAL. 
+# 62. DETERMINATION OF PROFIT BY COMMISSIONER GENERAL. 
 Where the profit cannot be ascertained under either Section 60 or 61 to the 
 satisfaction of the Commissioner General, it  shall be deemed to be such amount as 
 the Commissioner General determines. 
 s. 63.  Income Tax 1959  
  
- – 86 –  63. GOODS DEEMED TO BE SOLD IN PAPUA NEW GUINEA. 
+ – 86 –  # 63. GOODS DEEMED TO BE SOLD IN PAPUA NEW GUINEA. 
 (1) Where– (a) a person sells goods by means of anything done by himself when in 
 Papua New Guinea or by means of an agent or representative in Papua New Guinea; and 
 (b) those goods are in Papua New Guinea  or are to be brought into Papua 
@@ -4198,7 +4194,7 @@ he shall be deemed to have sold them in Papua New Guinea.
 (2) For the purpose of Subsection (1), a sale is deemed to be made by means of 
 a person or of something done when that person or thing done is instrumental in 
 bringing about the sale. 
-64. SOURCE OF PROFITS. 
+# 64. SOURCE OF PROFITS. 
 In any case, not specified in the preceding sections of this Subdivision, where– (a) by reason of the manufacture, production or purchase of goods in one 
 country and their sale in another; or 
 (b) by reason of successive steps of production or manufacture in different 
@@ -4210,7 +4206,7 @@ part, what part) of any profit is derived by a person from sources in Papua New
 Guinea, the question shall be determined in accordance with the regulations, or, if 
 there is no regulation applying to the case, shall be determined by the Commissioner 
 General. 
-65. ASSESSABLE INCOME TO INCLUDE CERTAIN PROFITS. 
+# 65. ASSESSABLE INCOME TO INCLUDE CERTAIN PROFITS. 
 (1) The assessable income of a taxpayer shall include any profit derived by him 
 in the year of income that, under the provisions of this Subdivision, is derived or 
 deemed to be derived in Papua New Guinea, but does not otherwise include the 
@@ -4222,7 +4218,7 @@ Income Tax 1959  s. 65A.
  
  – 87 –  Division 2A. 
 Gratuities and Transitional Payments to Non-Citizen Public Servants. 
-65A. INTERPRETATION. 
+# 65A. INTERPRETATION. 
 In this Division, unless the contrary intention appears– 
 “gratuity”  means a payment of a kind referred to as such in Part III of the 
 document entitled ‘Summary of Te rms and Conditions of Employment 
@@ -4254,8 +4250,8 @@ s. 65B  Income Tax 1959
  
  – 88 –  75Division 2AB. 
 Gratuities and Transitional Paym ents to Contracted Employees. 
-65B76. [REPEALED .] 
-65C. GRATUITY UNDER NEW CONTRACT. 
+# 65B76. [REPEALED .] 
+# 65C. GRATUITY UNDER NEW CONTRACT. 
 (1) Subject to Subsection (2), where a public servant who is a non-citizen 
 enters into a contract of employment in accordance with Section 8 of the Public 
 Employment (Non-Citizens) Act  1978 and that contract includes a condition for the 
@@ -4269,7 +4265,7 @@ in respect of a period of 26 fortnights preceding the date on which the payment 
 made. 
 Division 2AB. 
 Gratuities and Transitional Paym ents to Contracted Employees. 
-65CA. OBJECTS. 
+# 65CA. OBJECTS. 
 (1) The object of this Division is to enable the payment, by one instalment after 
 completion of each three years of continuous service, of gratuities, taxed at the rate declared by Section 1 of the Income Tax (Salary or Wages Tax) (Rates) Act 1979 , 
 provided that this subsection shall not ap ply to gratuities accruing from 1 January 
@@ -4281,7 +4277,7 @@ payment is made prior to a three year period.
 (3) Gratuities accruing from 1 January 1 993 shall be deemed to be salary or 
 wages paid in respect of a period of 26 fortnights preceding the date on which 
 payment was made. 
-65CB. INTERPRETATION. 
+# 65CB. INTERPRETATION. 
 In this Division unless the contrary intention appears– 
 “continuous service”  means service with the current employer or an 
 associate as defined in Section 4(1); 
@@ -4301,7 +4297,7 @@ employment which would, but for the provisions of this Division, have
 been payable on termination of that employment, to the extent that it 
 does not exceed 25% of the fully taxed salary or wages paid or payable; 
 7765CC78. [REPEALED .] 
-65CD. GRATUITY UNDER NEW OR EXISTING CONTRACTS. 
+# 65CD. GRATUITY UNDER NEW OR EXISTING CONTRACTS. 
 (1) Where an eligible employee is employed under a contract of employment, 
 which includes provision for the payment of a gratuity and such gratuity is paid on or 
 after the completion of a three year period commencing from– 
@@ -4317,7 +4313,7 @@ gratuity which exceeds 25% of the fully taxed salary or wages derived during the
 made. 
 Division 2B. 
 Salary or Wages. 
-65D. INTERPRETATION. 
+# 65D. INTERPRETATION. 
 For the purposes of this Division and subject to the provisions of Section 214 
 and the allowance of a rebate– 
 “assessable income”  means the gross amount of salary or wages income 
@@ -4449,7 +4445,7 @@ has ascertained is payable by the employee; and
 (4) The production of a notice served under Subsection (3) or a document under 
 the hand of the Commissioner General purporting to be a copy of such a notice is evidence that the amount of salary or wages tax specified in the notice or document became due and payable by the person on whom the notice was served on the date so 
 specified. 
-65J. INCOME UPON WHICH SALA RY OR WAGES TAX PAID NOT 
+# 65J. INCOME UPON WHICH SALA RY OR WAGES TAX PAID NOT 
 OTHERWISE ASSESSABLE. 
 Subject to Sections 46B, 46C and 65F income upon which salary or wages tax 
 is payable or has been paid is not included in the assessable income of a person for 
@@ -4457,7 +4453,7 @@ the purposes of any other Division of this Act.
 Division 3. 
 Deductions. 
 Subdivision A. – General. 
-66. ALLOWABLE DEDUCTIONS. 
+# 66. ALLOWABLE DEDUCTIONS. 
 In calculating the taxable income of a taxpayer, the total assessable income 
 derived by him during the year of income sh all be taken as a basis and from it there 
 shall be deducted all allowable deductions. 
@@ -4486,13 +4482,13 @@ outside Papua New Guinea, or in the carrying on of a business outside Papua New 
 Guinea, 
 shall not be an allowable deduction from the assessable income derived from sources 
 within Papua New Guinea. 
-67. SUCCESSIVE DEDUCTIONS. 
+# 67. SUCCESSIVE DEDUCTIONS. 
 W h e r e ,  b y  t h i s  A c t ,  i t  i s  p r o v i d e d  that any deduction shall be made 
 successively from two or more classes of income, the deduction shall be set off against 
 the income of the first of those classes and, if it exceeds the income of that class, the 
 excess shall be set off against the income of  the second class, and so on until either 
 the deduction or the income of the last of those classes is exhausted. 
-68. LOSSES AND OUTGOINGS. 
+# 68. LOSSES AND OUTGOINGS. 
 (1)
 80 81Subject to Section 68A and Division II I.10, all losses and outgoings, to 
 the extent to which they are incurred in gaining or producing the assessable income 
@@ -4531,7 +4527,7 @@ an item of plant or capital asset and no t allowed as a deduction by virtue of
 Subsection (5) shall be deemed to form part of the cost of the unit of property for all 
 the purposes of this Act. 
 (7 - 8)
-82 [Repealed .] 
+# 82 [Repealed .] 
 (9) Expenditure incurred by the taxpay er in the year of income for the 
 preparation by a registered tax agent of a return or information required by or under this Act to be furnished to the Commissioner General shall be an allowable 
 deduction. 
@@ -4606,14 +4602,14 @@ entertainment to members of the public who are sick, disabled, poor or otherwise
 (f) the loss or outgoing is incurred by the taxpayer in providing 
 entertainment in ordinary course of his or her business for a purpose or 
 activity prescribed by the Commissioner General from time to time. 
-68A. SPECIAL DEDUCTIONS–SOLAR HEATING. 
+# 68A. SPECIAL DEDUCTIONS–SOLAR HEATING. 
 Where expenditure is incurred for the co st, including installation, of plant or 
 equipment for the use in heating by solar po wer and would, but for the capital nature 
 of such expenditure, be an allowable de duction under Section 68, that expenditure 
 shall be an allowable deduction. 
 68AA
 83. [ REPEALED .] 
-68AB. CLUB FEES AND EXPENDITURE RELATING TO LEISURE 
+# 68AB. CLUB FEES AND EXPENDITURE RELATING TO LEISURE 
 FACILITIES. 
 (1) In this section– 
 “boat”  includes any vessel; 
@@ -4724,7 +4720,7 @@ shall not exceed the value of the benefit derived during that year of income.
 expenditure was not allowed or only partially allowed the amount of expenditure 
 disallowed shall be an allowable deduction in each subsequent year of income to the 
 extent that the benefit of the expenditure is derived in that year. 
-68AD. MANAGEMENT FEES. 
+# 68AD. MANAGEMENT FEES. 
 (1)
 84 [Repealed .] 
 (2) This section applies to a loss or outgoing to the extent to which it is 
@@ -4893,7 +4889,7 @@ AND JUSTICE.
 Gifts of money or property (other than  money) purchased by the taxpayer in 
 the 12 months immediately preceding the ma king of the gift to the Foundation for 
 Law, Order and Justice shall be an allowable deduction. 
-69D. DOUBLE DEDUCTION FOR GIFTS TO CERTAIN WORLD 
+# 69D. DOUBLE DEDUCTION FOR GIFTS TO CERTAIN WORLD 
 EXPOSITIONS. 
 (1) In this section, “tax saving”  means the reduction of tax payable resulting 
 from the allowance of a deduction under this section. 
@@ -4910,7 +4906,7 @@ allowance of the deduction does not exceed 75% of the eligible amount.
 (5) Where an eligible amount (or part thereof) allowed under this section is 
 recouped or recoupable, an amount shall be included in assessable income to the 
 extent that a deduction has been allowed. 
-69E. DEDUCTION FOR GIFTS TO CHARITABLE BODIES. 
+# 69E. DEDUCTION FOR GIFTS TO CHARITABLE BODIES. 
 (1) Subject to Subsection (2), a gift of money or property other than money to a 
 charitable body approved by the Commissioner General shall be an allowable 
 deduction. 
@@ -4966,7 +4962,7 @@ Income Tax 1959  s. 69J.
 recouped or recoupable, an amount shall be included in assessable income to the extent that a deduction has been allowed. 
 (4) This section shall apply to gifts made in the period 1 January 1997 to 31 
 December 2000. 
-69J. DONATIONS TO PNG SPORTS COMMISSION OLYMPIC 2000 
+# 69J. DONATIONS TO PNG SPORTS COMMISSION OLYMPIC 2000 
 PROJECT. 
 (1) An amount by way of gift (the value which is equal to or exceeds K5,000.00) 
 of money, or property (other than money) purchased by a company in the 12 months 
@@ -4979,7 +4975,7 @@ recouped or recoupable, an amount shall be included in assessable income to the
 extent that a deduction has been allowed. 
 (4) This section shall apply to gifts made in the period 1 January 1997 to 31 
 December 2000. 
-69K. DOUBLE DEDUCTION FOR GIFTS TO PNG SPORTS FEDERATION 
+# 69K. DOUBLE DEDUCTION FOR GIFTS TO PNG SPORTS FEDERATION 
 INC. 
 91(1) An amount by way of gift (the value of which is equal to or exceeds 
 K5000.00) of money, or property (other th an money) purchased by a taxpayer in the 
@@ -5001,7 +4997,7 @@ December 2004.
 s. 70  Income Tax 1959  
  
  – 108 –  7092. [REPEALED .] 
-70A. DEDUCTION FOR EDUCATION EXPENSES. 
+# 70A. DEDUCTION FOR EDUCATION EXPENSES. 
 (1) In this section– 
 “dependant child”  means a child or student wholly maintained by the 
 taxpayer; 
@@ -5013,7 +5009,7 @@ received.
 connection with the education of a dependant child is an allowable deduction. 
 (3) The amount allowable under this section is the net education expenses 
 incurred by the taxpayer. 
-71. LOSS ON PROPERTY ACQUIRED FOR PROFIT-MAKING. 
+# 71. LOSS ON PROPERTY ACQUIRED FOR PROFIT-MAKING. 
 (1) Subject to Subsection (2), a loss incurred by the taxpayer in the year of 
 income upon the sale of any property or from the carrying on or carrying out of any undertaking or scheme, being a sale, underta king or scheme any profit from which 
 would have been included in his assessable income, is an allowable deduction. 
@@ -5024,7 +5020,7 @@ not later than the date upon which he lodges his first return under this Act aft
 having acquired the property, notifies the Commissioner General that the property 
 has been acquired by him for the purpose of profit-making by sale or for the carrying 
 on or carrying out of a profit-making undertaking or scheme. 
-71A. CERTAIN AMOUNTS DISREGARDED IN ASCERTAINING TAXABLE 
+# 71A. CERTAIN AMOUNTS DISREGARDED IN ASCERTAINING TAXABLE 
 INCOME. 
 (1) Notwithstanding Section 68, losses or  outgoings consisting of expenditure 
 incurred by a taxpayer in the purchase or acquisition, after the date of coming into 
@@ -5199,7 +5195,7 @@ company in respect of the prescribed property, whether as payment of a premium i
 respect of the prescribed property, as a pa yment of unpaid capital in respect of the 
 prescribed property or otherwise and whethe r on application for an allotment of the 
 prescribed property, to meet calls or otherwise. 
-72. REPAIRS. 
+# 72. REPAIRS. 
 (1) Expenditure incurred by the taxpayer in the year of income for repairs, not 
 being expenditure of a capital nature, to any premises, or part of premises, plant, 
 machinery, implements, utensils, rolling stock or articles held, occupied or used by 
@@ -5214,7 +5210,7 @@ only partly in carrying on a business for that purpose, so much only of the
 expenditure that, but for this Subsection, would be an allowable deduction under 
 Subsection (1) as, in the opinion of the Commissioner General, is reasonable in the 
 circumstances, shall be an allowable deduction. 
-72A. DOUBLE DEDUCTION FOR STAFF TRAINING. 
+# 72A. DOUBLE DEDUCTION FOR STAFF TRAINING. 
 (1) In this section, “tax saving”  means the reduction of tax payable resulting 
 from the allowance of a deduction under this section. 
 (2) Subject to this section, a deductio n is allowable for expenditure incurred– 
@@ -5241,7 +5237,7 @@ that amount shall be included in assessabl e income to the extent that a deducti
 has been allowed. 
 72B
 93. [REPEALED .] 
-72C. DOUBLE DEDUCTION FOR EXPORT MARKET DEVELOPMENT 
+# 72C. DOUBLE DEDUCTION FOR EXPORT MARKET DEVELOPMENT 
 COSTS. 
 (1) In this section, unless the contrary intention appears– 
 “export”  does not include the export of goods by way of gift or the taking or 
@@ -5328,7 +5324,7 @@ but for this section would be or would have been an allowable deduction.
 (6) Where a double deduction is allowable under this section, the amount 
 deductible shall be allowable only to the extent that the tax saving resulting from the 
 allowance of the deduction does not exceed 75% of the expenditure actually incurred. 
-73. DEPRECIATION. 
+# 73. DEPRECIATION. 
 (1) Depreciation during the year of income of any property (other than 
 buildings outside Papua New Guinea) being plant or articles owned by a taxpayer 
 and– 
@@ -5469,7 +5465,7 @@ ancillary equipment fitted to those boats or ships;
 (ii) notwithstanding anything in the Act, for the purposes of 
 Subparagraph (i), property includes used property when first imported for use in PNG. 
 (b)
-94 [Repealed .] 
+# 94 [Repealed .] 
 (c) plants or articles, being boats or ships and ancillary equipment fitted to 
 those boats or ships where– 
 (i) those boats or ships are used solely as dive boats or ships by a 
@@ -5497,7 +5493,7 @@ condition, and the annual depreciation per centum shall be fixed accordingly.
 Income Tax 1959  s. 75.
  
  – 121 –  (2)95 [Repealed .] 
-75. CALCULATION OF DEPRECIATION. 
+# 75. CALCULATION OF DEPRECIATION. 
 (1)96 97Subject to this section and to Section 155J, the depreciation allowable 
 under this Act in respect of a unit of property in relation to a year of income is– 
 (a) one and one-half times the percentage fixed by or under Section 74 of 
@@ -5538,7 +5534,7 @@ s. 76.  Income Tax 1959
  
  – 122 –  that unit which has been relinquished by the taxpayer pursuant to an election under 
 Section 97A. 
-76. EXERCISE OF OPTION. 
+# 76. EXERCISE OF OPTION. 
 (1) The option referred to in Section 75(1) is exercisable by a taxpayer in 
 relation to either– 
 (a) all units of property in respect of which depreciation is or will be 
@@ -5556,13 +5552,13 @@ income specified in the notice and has effect accordingly; and
 (c) shall be lodged with the Commissioner General on or before the date of 
 lodgment of the return of income of the taxpayer for the year of income 
 referred to in the last preceding paragraph or within such further time as the Commissioner General allows. 
-77. ALTERATION OF METHOD OF CALCULATION. 
+# 77. ALTERATION OF METHOD OF CALCULATION. 
 Where depreciation has been allowed to a taxpayer in respect of a year before 
 the year of income, the method of calculatin g the depreciation to be allowed to him in 
 respect of the year of income is, unless al tered with the leave of the Commissioner 
 General or in the exercise of the option referred to in Section 75, the same as that 
 applied in the last preceding calculation. 
-78. DISPOSAL, LOSS OR DESTRUCTION OF DEPRECIATED 
+# 78. DISPOSAL, LOSS OR DESTRUCTION OF DEPRECIATED 
 PROPERTY. 
 (1) Where any property of a taxpayer in respect of which depreciation has been 
 allowed or is allowable under this Act is disp osed of, lost or destroyed at any time in 
@@ -5693,7 +5689,7 @@ shall be deemed to be the later of–
 (i) 1 January 1986; or (ii) the date on which the relevant rights were transferred. 
 (7)
 100 [Repealed .] 
-79. DISPOSAL OF DEPRECIATED PROPERTY ON CHANGE OF 
+# 79. DISPOSAL OF DEPRECIATED PROPERTY ON CHANGE OF 
 OWNERSHIP OR INTEREST. 
 Where– 
 (a) for any reason (including the formation or dissolution of a partnership 
@@ -5713,7 +5709,7 @@ of the property for the purposes of that agreement, or, if there is not such an
 agreement or an amount is not so specified or the Commissioner General is not 
 satisfied that the amount so specified is a fair and reasonable value of the property, 
 an amount determined by the Commissioner General. 
-80. NOTIONAL INCOME WHERE ASSESSABLE INCOME INCLUDES 
+# 80. NOTIONAL INCOME WHERE ASSESSABLE INCOME INCLUDES 
 CONSIDERATION RECEIVABLE ON DISPOSAL, LOSS OR DESTRUCTION OF DEPR ECIATED PROPERTY. 
 (1) This section applies to a taxpayer where– 
 (a) assets of a business carried on by– 
@@ -5781,7 +5777,7 @@ determined an amount equal to two- thirds of the abnormal income; or
 of those provisions does not exceed the abnormal income of the 
 taxpayer–an amount equal to one-third of the notional income so 
 determined. 
-81. ACQUISITION OF DEPRECIATED PROPERTY. 
+# 81. ACQUISITION OF DEPRECIATED PROPERTY. 
 (1) Where a person acquires any property in respect of which depreciation has 
 been allowed or is allowable under this Act, he is not, except as provided by Subsection (2), entitled to any greater deduction for depreciation than that which would have been allowed to the person from whom the property was acquired if that person had retained it. 
 (2) Where under Section 78 an amount is  included in the assessable income of 
@@ -5806,7 +5802,7 @@ Commissioner General is proper is an allowable deduction; and
 income of the taxpayer under Section 78 in respect of that property as in 
 the opinion of the Commissioner General is proper shall be included in 
 the assessable income. 
-83. DEFINITION OF DEPRECIATED VALUE. 
+# 83. DEFINITION OF DEPRECIATED VALUE. 
 (1)101 102In this Division “depreciated value”  of a unit of property, being 
 plant and equipment, at anytime means, subject to Division III.10– 
 (a) in the case of a unit of property acquired by a person before the date on 
@@ -5850,7 +5846,7 @@ property.
 (4) For the purposes of the calculatio n of depreciated value of a unit of 
 property under Subsection (1), that amount of the cost of that unit which has been 
 relinquished by the taxpayer pursuant to an election under Section 97A shall be deemed to be depreciation allowed or allowable to the taxpayer under this Act. 
-84. NOTIONAL COST IN CERTAIN CIRCUMSTANCES. 
+# 84. NOTIONAL COST IN CERTAIN CIRCUMSTANCES. 
 (1) For the purposes of Section 75(1)(b) and 83, in any case in which Section 81 
 applied or applies in relation to a unit of property, the person who acquired or 
 acquires the unit shall be deemed to have acqu ired or to acquire it at a cost equal to 
@@ -5883,10 +5879,10 @@ General, the amount that will be received on account of the debt will be less th
 (3) Where in the year of income a taxpayer receives an amount in respect of a 
 debt for which a deduction has been allowed to him under this Act, his assessable 
 income shall include that amount. 
-86. COMMISSION. 
+# 86. COMMISSION. 
 Expenditure incurred by the taxpayer in the year of income by way of 
 commission for collecting his assessable income is an allowable deduction. 
-87. PAYMENTS TO RELATIVES. 
+# 87. PAYMENTS TO RELATIVES. 
 (1) Subject to this section, payments becoming due in the year of income by a 
 taxpayer to a relative are allowable deductio n s  o n l y  t o  t h e  e x t e n t  t o  w h i c h ,  i n  t h e  
 opinion of the Commissioner General, they are reasonable in amount and bona fide  
@@ -5896,7 +5892,7 @@ year of income in or for the maintenance of the spouse of the taxpayer or of any
 member of the family of the taxpayer under the age of 16 years, are not, whether or 
 not the expenditure was incurred in the production of assessable income, allowable 
 deductions. 
-88. CONTRIBUTIONS TO FUND FOR BENEFIT OF EMPLOYEES OF 
+# 88. CONTRIBUTIONS TO FUND FOR BENEFIT OF EMPLOYEES OF 
 TAXPAYER. 
 (1)
 104 105Where a taxpayer sets apart or pays in the year of income a sum to an 
@@ -5990,11 +5986,11 @@ which the money was borrowed shall be deemed to be the period for which the mone
 (3) Where the deduction allowable under Subsection (1) in a year of income 
 would, but for this subsection, be less than K100.00, the deduction allowable is 
 K100.00 or so much of the expenditure referred to in Subsection (1) as has not been allowed as a deduction in a previous year of income, whichever is the less. 
-90. EXPENSES OF PREPARING LEASE. 
+# 90. EXPENSES OF PREPARING LEASE. 
 Expenditure incurred by the taxpayer in the year of income for the 
 preparation, registration and stamping of a lease of property to be held by him for 
 the purpose of producing assessable income is an allowable deduction. 
-91. EXPENSES RELATING TO GRANT OF PATENTS, ETC. 
+# 91. EXPENSES RELATING TO GRANT OF PATENTS, ETC. 
 Expenditure incurred by the taxpayer (whether by payment of fees or 
 otherwise) in the year of income in obtaining, or seeking to obtain for the purpose of producing assessable income– 
 (a) the grant, or the extension of the term, of a patent for an invention; or 
@@ -6002,14 +5998,14 @@ otherwise) in the year of income in obtaining, or seeking to obtain for the purp
 design; or 
 (c) the registration of a copyright, 
 is an allowable deduction. 
-92. LOSSES BY EMBEZZLEMENT, ETC. 
+# 92. LOSSES BY EMBEZZLEMENT, ETC. 
 Where a loss incurred by the taxpayer through the embezzlement, fraudulent 
 misappropriation or larceny, by a person employed in the taxpayer’s business, of 
 money that is or has been included in the assessable income of the taxpayer, is 
 ascertained in the year of income, that loss is an allowable deduction. 
 93
 109. [REPEALED .] 
-94. SUBSCRIPTIONS TO ASSOCIATIONS. 
+# 94. SUBSCRIPTIONS TO ASSOCIATIONS. 
 (1) Where the carrying on of a business from which assessable income is 
 derived by the taxpayer is conditional upon membership of an association, a 
 periodical subscription paid by him in the year of income in respect of that 
@@ -6113,7 +6109,7 @@ under Subsection (9) at a rate equal to 150%  of the amount incurred shall be re
 by the amount (if any) of th e expenditure that the taxpayer has been recouped or is 
 entitled to recoup from the Government, an authority of the Government or any 
 other person. 
-96. ELECTION EXPENSES OF CANDIDATES IN NATIONAL ELECTIONS. 
+# 96. ELECTION EXPENSES OF CANDIDATES IN NATIONAL ELECTIONS. 
 (1) Expenditure incurred in the year of income by the taxpayer in being elected 
 as a member, or in contesting an election for membership, of the National Parliament 
 of Papua New Guinea is an allowable deduction. 
@@ -6122,7 +6118,7 @@ respect of any expenditure and that expenditure or any part of it is reimbursed 
 taxpayer or paid for him by any other person or by any organisation, the assessable 
 income of the taxpayer of the year in which the amount is so reimbursed or paid shall 
 include that amount. 
-97. CERTAIN EXPENDITURE ON LAND USED FOR PRIMARY 
+# 97. CERTAIN EXPENDITURE ON LAND USED FOR PRIMARY 
 PRODUCTION. 
 (1) Expenditure incurred in the year of income by a taxpayer engaged in 
 primary production on any land in Papua New Guinea in– 
@@ -6249,7 +6245,7 @@ Income Tax 1959  s. 97B.
 Commissioner General may inform the primary production company, by notice in writing, that he is not so satisfied and, upon the company being so informed, the declaration shall be deemed not to have specified the moneys as to which the Commissioner General is not satisfied. 
 (7) Notwithstanding any other provision of this Act, when the Commissioner 
 General has issued a notice under the provisions of Subsection (6) he may at any time amend any assessment to give effect to that notice. 
-97B. DEDUCTION FOR THE PROVISION OF AGRICULTURAL 
+# 97B. DEDUCTION FOR THE PROVISION OF AGRICULTURAL 
 EXTENSION SERVICES. 
 114(1) Where a taxpayer enga ged in primary production in Papua New Guinea 
 provides, in the year of income, to smallh older primary producers, extension services 
@@ -6260,7 +6256,7 @@ Subsection (1) at a rate equal to 150% of the amount incurred shall be reduced b
 amount (if any) of the expenditure that the taxpayer has been recouped or is entitled 
 to recoup from the Government, an authority of the Government, an authority of the 
 Government or any other person. 
-98. LOSS IN DERIVING EXEMPT INCOME. 
+# 98. LOSS IN DERIVING EXEMPT INCOME. 
 (1) Where a loss is incurred in the year of income by a taxpayer in carrying on 
 in Papua New Guinea a business the income from which, if any, would be exempt 
 income (which business is, in this section, called “the exempt business” ) that loss 
@@ -6632,7 +6628,7 @@ holding company carrying rights of those kinds.
 Section 101E(3) to (8), inclusive, apply in  relation to the holding company and in 
 relation to every company that was at any relevant time interposed between the 
 holding company and the subsidiary company as if references in those subsections to the company were references to the holding company or to the interposed company, as the case may be. 
-101G. LOSSES OF PREVIOUS YEARS MAY BE TAKEN INTO ACCOUNT 
+# 101G. LOSSES OF PREVIOUS YEARS MAY BE TAKEN INTO ACCOUNT 
 WHERE COMPANY CARRIES ON SAME BUSINESS. 
 (1) Subject to Subsection (2), where– 
 (a) the whole or part of a loss incurred by a taxpayer, being a company, in a 
@@ -6660,8 +6656,8 @@ previously entered into; and
 s. 101H.  Income Tax 1959  
  
  – 152 –  (b) the company commenced to carry on that business or entered into that 
-transaction for the purpose, or for purposes that included the purpose, of enabling the company to take into account for the purposes of Section 101 or 101A a loss that the company had incurred in a year before the first-mentioned year or might incur in the first-mentioned year. 
-101H. AMENDMENT OF ASSESSMENTS. 
+transaction for the purpose, or for purposes that included the purpose, of enabling the company to take into account for the purposes of Section 101 or # # 101A a loss that the company had incurred in a year before the first-mentioned year or might incur in the first-mentioned year. 
+# 101H. AMENDMENT OF ASSESSMENTS. 
 Notwithstanding anything in any ot her provision of this Act, the 
 Commissioner General may amend an assessment for the purpose of giving effect to 
 the provisions of Section 101E(5), (6), (7) or  (8) (including those provisions as applied 
@@ -6669,7 +6665,7 @@ by Section 101F(2)) if the amendment is ma de within six years after the date up
 which the tax became due and payable under the assessment. 
 102
 125. [ REPEALED .] 
-103. DOUBLE DEDUCTIONS. 
+# 103. DOUBLE DEDUCTIONS. 
 (1) Where, in respect of any amount, a deduction would but for this section be 
 allowable under more than one provision of this Act, and whether it would be so 
 allowable from the assessable income of the same or different years, the deduction is 
@@ -6706,7 +6702,7 @@ Division 4.129
 116 - 122130.  [Repealed. ] 
 Division 5. 
 Partnership. 
-123. DEFINITIONS. 
+# 123. DEFINITIONS. 
 In this Division– 
 “net income” , in relation to a partnership, means the assessable income of 
 the partnership, calculated as if the partnership were a taxpayer, less 
@@ -6716,7 +6712,7 @@ all allowable deductions except the deductions allowable under Section
 except the deductions allowable under Section 101 or 101A in respect of 
 losses of previous years, over the assessable income of a partnership, 
 calculated as if the partnership were a taxpayer. 
-124. PARTNERSHIPS. 
+# 124. PARTNERSHIPS. 
 A partnership shall furnish a return of the income of the partnership, but is 
 not, except as provided in this Division, liable to pay tax on that income. 
                                          
@@ -6732,7 +6728,7 @@ by No 64 of 1986, s21;  Section 117 repealed by No 64 of 1986, s21;  Section 118
 No 64 of 1986, s21;  Section 122 repealed by No 64 of 1986, s21. 
 s. 125.  Income Tax 1959  
  
- – 154 –  125. INCOME OF PARTNER. 
+ – 154 –  # 125. INCOME OF PARTNER. 
 (1) The assessable income of a partner shall include his individual interest in 
 the net income of the partnership of the year of income, and his individual interest in a partnership loss incurred in the year of income is an allowable deduction. 
 (2) The exempt income of a partner shall include his individual interest in the 
@@ -6750,7 +6746,7 @@ member does not–
 exercised by him under this Act; or 
 (b) confer upon him any right to alter such an option or value without the 
 leave of the Commissioner General. 
-127. PARTNER NOT IN RECEIPT AND CONTROL OF SHARE. 
+# 127. PARTNER NOT IN RECEIPT AND CONTROL OF SHARE. 
 (1) Where a partnership is so constituted or controlled, or its operations are so 
 conducted, that a partner has not the real and effective control and disposal of his 
 share of the net income of the partnershi p, the Commissioner General may assess 
@@ -6773,7 +6769,7 @@ Income Tax 1959  s. 128.
 any other partner. 
 Division 6. 
 Trusts and Trustees. 
-128. INTERPRETATION. 
+# 128. INTERPRETATION. 
 In this Division– 
 “foreign trust estate”  means a trust estate other than a Papua New Guinea 
 trust estate; 
@@ -6788,7 +6784,7 @@ in respect of that income, less all allowable deductions;
 been at any time, resident in the country; 
 “tax”  for the purpose of calculating the average rate of tax payable by a 
 taxpayer under Section 133 includes salary or wages tax. 
-129. INCORPORATION OF TRUST ESTATE. 
+# 129. INCORPORATION OF TRUST ESTATE. 
 (1) A trust estate is, for the purposes of this Division, a corporation (distinct 
 from the persons who may from time to time be the trustees). 
 (2) A trust estate shall be deemed to be resident in the country unless 
@@ -6806,18 +6802,18 @@ ordinarily resident in the country; and
 was derived from sources outside the country. 
 s. 130.  Income Tax 1959  
  
- – 156 –  130. TRUSTEES. 
+ – 156 –  # 130. TRUSTEES. 
 (1) A trustee is liable to pay income tax upon the net income of the trust estate 
 at such rates as are provided by Act and the trustee may deduct and retain for his own use so much of the net income of the trust estate as is necessary to pay the tax imposed by this section. 
 (2) For the purposes of this Division, neither the trustee nor the trust estate 
 shall be entitled to any concessional rebate under Division 18A 
-131. ASSESSABLE INCOME OF BENEFICIARIES. 
+# 131. ASSESSABLE INCOME OF BENEFICIARIES. 
 The assessable income of a person who is a resident shall include the net 
 income of a trust estate (less the amount of any taxes paid by the trustee on that 
 income) derived by him directly or indirectly from a resident trust estate whatever the source of income, notwithstanding that the trustee may have paid or may be 
 liable to pay tax under this Division upon the income of the trust estate or estates 
 from which such income was derived. 
-132. ASSESSABLE INCOME TO INCLUDE ENTITLEMENTS TO INCOME. 
+# 132. ASSESSABLE INCOME TO INCLUDE ENTITLEMENTS TO INCOME. 
 (1) Where a person who is a resident– 
 (a) is presently entitled to an undistributed share of the net income of a 
 trust estate; or 
@@ -6831,7 +6827,7 @@ pay tax under this Division upon the income of that trust estate.
 include his individual interest in the exempt  income of the trust estate, except to the 
 extent to which that exempt income is taken into account in calculating the net 
 income of the trust estate. 
-133. CREDITS. 
+# 133. CREDITS. 
 (1) Where the assessable income of a taxpayer includes income assessed under 
 Section 132, the taxpayer is, subject to this  Division, entitled to a credit ascertained 
 in accordance with this section. 
@@ -6846,12 +6842,12 @@ whichever is the less.
 (3) A credit shall only be allowed under  this section where the Commissioner 
 General is satisfied that the tax payable by the trustee under Section 130 has been or 
 will be paid. 
-134. EXERCISE OF DISCRETION BY TRUSTEE. 
+# 134. EXERCISE OF DISCRETION BY TRUSTEE. 
 For the purposes of this Division, where a trustee has a discretion to pay or 
 apply income of a trust estate to or for the benefit of specified persons, a person in 
 whose favour the trustee exercises his discretion shall be deemed to have derived the amount paid to him or applied for his benefit by the trustee in the exercise of that 
 discretion. 
-135. NON-RESIDENT BENEFICIARIES. 
+# 135. NON-RESIDENT BENEFICIARIES. 
 (1) Where the trustee of a Papua New Guinea trust estate distributes income 
 of the trust estate to a person who is not a resident of the country, the trustee is 
 liable to pay, in addition to the income tax imposed upon the trustee by Section 130, 
@@ -6873,7 +6869,7 @@ shall not be included in the assessable income of the beneficiary.
 becomes presently entitled to a share in th e net income of the trust estate, or to 
 whom at any time a distribution of any part  of the net income of the trust estate is 
 made. 
-136. ASSESSMENT OF INCOME OF DECEASED PERSONS. 
+# 136. ASSESSMENT OF INCOME OF DECEASED PERSONS. 
 Where in the year of inco me the trustee of the estate of a deceased person 
 receives an amount that would have been  assessable income in the hands of the 
 s. 136A.  Income Tax 1959  
@@ -6882,7 +6878,7 @@ s. 136A.  Income Tax 1959
 be included in the assessable income of that year of the trust estate. 
 Division 6A. 
 Unit Trusts. 
-136A. INTERPRETATION. 
+# 136A. INTERPRETATION. 
 In this Division and in Section 29, “unit trust”  means unit trust or property 
 unit trust as defined in Section 4. 
 136B. UNIT TRUST DEEMED TO BE A COMPANY. 
@@ -6896,7 +6892,7 @@ reference to a unit trust; and
 distribution by a unit trust or any unit trust dividend, 
 for the purpose of Part III, Division 1 (other than Sections 42 and 48), 2, 6, 13, 19 
 (other than Section 216) and 20; and Part VI, Divisions 1A, 3 and 3A. 
-136C. TAXATION OF UNIT TRUST. 
+# 136C. TAXATION OF UNIT TRUST. 
 A unit trust shall pay tax on its assessable income at the rate provided by the 
 Act. 
 Division 6B. 
@@ -6917,7 +6913,7 @@ Income Tax 1959  s. 138.
 New Guinea. 
 (2) The Minister may by regulation de clare a trust to which this section 
 applies to be a landowner resources trust. 
-138. DECLARATION OF PROJECTS AS LANDOWNER RESOURCES 
+# 138. DECLARATION OF PROJECTS AS LANDOWNER RESOURCES 
 PROJECTS. 
 (1) For the purpose of this Division– 
 (a) designated gas projects, mining projects and petroleum projects; and 
@@ -6927,7 +6923,7 @@ are landowner resources projects.
 (2) The Minister may by regulation declare a natural resources project in 
 Papua New Guinea other than a designated gas project, mining project or petroleum 
 project to be a landowner resources project for the purpose of this Division. 
-139. LANDOWNER RESOURCES TRUSTS TO BE TAXED AS RESOURCE 
+# 139. LANDOWNER RESOURCES TRUSTS TO BE TAXED AS RESOURCE 
 COMPANY. 
 (1) In this section, a reference to a landowner resources trust includes a 
 reference to the trustee of a landowner re sources trust acting in that capacity. 
@@ -6962,7 +6958,7 @@ allowed only against assessable income that is derived from the landowner resour
 resources trust derives royalties from a related landowner resources project which 
 have already been subject to prescribed royalty payments withholding tax under Subdivision VI.2, the net royalty shall be exempt income of the landowner resources 
 trust. 
-140. LANDOWNER RESOURCES TRUS TS DERIVING DIVIDENDS FROM 
+# 140. LANDOWNER RESOURCES TRUS TS DERIVING DIVIDENDS FROM 
 LANDOWNER RESOURCES TRUST. 
 (1) Notwithstanding any other provision of this Act, where– 
 (a) a landowner resources trust owns all of the issued shares of a company; 
@@ -6973,7 +6969,7 @@ income are exempt from income tax in th e hands of the landowner resources trust
 (2) This section shall not operate to prevent the company referred to in 
 Subsection (1) from being liable in respect of any tax on its income or dividend 
 withholding obligation imposed under this or any other Act. 
-141. DERIVATION OF OTHER INCOME BY LANDOWNER RESOURCES 
+# 141. DERIVATION OF OTHER INCOME BY LANDOWNER RESOURCES 
 TRUST. 
 (1) Where a landowner resources trust derives any assessable income other 
 than assessable income referred to in Se ctions 139 or 140, that assessable income 
@@ -6982,7 +6978,7 @@ resources trust was a company.
 (2) The provisions of this Act other than this Division shall apply to the 
 assessment of all income of a landowner resources trust other than income referred 
 to in Sections 139 and 140. 
-142. DISTRIBUTIONS FROM LA NDOWNER RESOURCES TRUSTS. 
+# 142. DISTRIBUTIONS FROM LA NDOWNER RESOURCES TRUSTS. 
 All distributions of income and capital by a landowner resources trust to its 
 beneficiaries shall be exempt from income tax in the hands of the beneficiaries. 
 Income Tax 1959  s. 143
@@ -6993,7 +6989,7 @@ Subdivision A.135 – .  .  .  .  .  .  .  .
  
 143136.  [Repealed. ] 
 Subdivision B. – Payments an d Loans to Certain Persons. 
-144. INTERPRETATION. 
+# 144. INTERPRETATION. 
 (1)137 In this Subdivision, unless the contrary intention appears– 
 138“gift”  includes a donation, settlement, a gift absolute and a disposition of 
 property for (in the opinion of the Commissioner General) inadequate 
@@ -7051,7 +7047,7 @@ persons;
 Section 128, and any person, where that  person and any trustee, setttlor 
 or beneficiary of the Papua New Guinea or foreign trust estate are, in 
 accordance with this definition, associated persons. 
-144A. DEEMED DIVIDENDS. 
+# 144A. DEEMED DIVIDENDS. 
 (1) Subject to Sections 144B and 144C, where amounts are paid or assets 
 distributed by a private company to any of it s shareholders by way of loans or gifts, 
 or payments are made or expenditure is incurred by the company on behalf or for the 
@@ -7107,7 +7103,7 @@ action.
 (5) Where, pursuant to this section, more than one shareholder is deemed to 
 derive the same dividend, the dividend shall be deemed to be apportioned rateably among those shareholders in proportion to the paid-up value of the interest of each in 
 the share capital of the company. 
-144B. REPAYMENT OF LOANS. 
+# 144B. REPAYMENT OF LOANS. 
 Where an amount (other th an the amount of a gift) that, pursuant to Section 
 144A (1), is deemed to be a dividend is subsequently repaid to the company and it is 
 established to the satisfaction of the Co mmissioner General that the repayment is 
@@ -7120,7 +7116,7 @@ and to the extent he considers fit, reduce the deemed dividend by the amount of 
 repayment and, notwithstanding anything in  this Act, may amend in such manner as 
 he considers necessary the assessment made in respect of income derived by a 
 shareholder during the year of income in which the dividend was included. 
-144C. LOANS TO ASSOCIATED PERSONS AND SHAREHOLDER 
+# 144C. LOANS TO ASSOCIATED PERSONS AND SHAREHOLDER 
 COMPANIES. 
 Section 144A does not apply to or in relation to amounts paid or assets 
 distributed by way of loans by a private company to a resident of Papua New Guinea– 
@@ -7142,7 +7138,7 @@ Income Tax 1959  s. 144E.
  
  – 165 –  associated person, the Commissioner Genera l may disregard the person or entity so 
 interposed. 
-144E. NOMINEE SHAREHOLDERS. 
+# 144E. NOMINEE SHAREHOLDERS. 
 For the purposes of this Subdivision, where a nominee of any person holds any 
 shares, nominal capital, paid-up capital, or voting power in a company, or has by any 
 other means any power of control in a company, or is entitled to a share of profits 
@@ -7150,13 +7146,13 @@ distributed by a company, those shares or that capital or that voting power or t
 power of control or that entitlement to profit s, as the case may be, shall be deemed to 
 be held by that person, and in every such case that person and his nominees shall be 
 deemed to be one person. 
-144F. DIVIDEND AS SATISFACTION FOR LOAN, ETC. 
+# 144F. DIVIDEND AS SATISFACTION FOR LOAN, ETC. 
 Where an amount or value (o ther than the amount or va lue of a gift) is deemed 
 by virtue of this Subdivision to be a dividend paid by a company to a shareholder, 
 and the company subsequently sets off the whole or a part of a dividend distributed by it in satisfaction, in whole or in part, of that amount or  value, that dividend shall, 
 to the extent to which it is so set off, be deemed not to be a dividend for the purposes 
 of this Act. 
-145. PAYMENTS TO SHAREHOLDERS AND DIRECTORS. 
+# 145. PAYMENTS TO SHAREHOLDERS AND DIRECTORS. 
 (1) So much of a sum paid or credited by a private company to a person who is 
 or has been a shareholder or director of th e company or a relative of a shareholder or 
 director, being, or purporting to be– 
@@ -7185,7 +7181,7 @@ or wages, under Section 46C, shall not be included as income other than salary o
 borne salary or wages tax by virtue of Section 46B, Section 232(1A)(d) shall apply and liability to tax shall be assessed in accordance with Section 46C as though that dividend so deemed was income other than salary or wages. 
 Division 7A. 
 Amalgamation of Companies. 
-145A. INTERPRETATION. 
+# 145A. INTERPRETATION. 
 In this Division, unless the contrary intention appears– 
 140“accrual expenditure”  means expenditure incurred by an amalgamating 
 company prior to the amalgamation some or all of which would, but for the amalgamation, be an allowable deduction of the amalgamating 
@@ -7224,17 +7220,17 @@ expenditure incurred by an amalgamating company prior to the date of
 amalgamation less the amount of that expenditure which has been or 
 will be allowed as a deduction to the amalgamating company prior to the date of amalgamation and without limiting the generality of this term includes residual exploration expenditure and residual capital 
 expenditure. 
-145B. NOTICE OF AMALGAMATION. 
+# 145B. NOTICE OF AMALGAMATION. 
 The amalgamated company shall give notice of amalgamation to the 
 Commissioner General before the expiration of 30 days of the date of filing of the 
 application for registration of amalgama tion with Registrar of Companies as 
 prescribed under Section 236 of the Companies Act 1997  enclosing therewith a copy 
 of application with all accompanying documents. 
-145C. TAX CONSEQUENCES SPECIFIED. 
+# 145C. TAX CONSEQUENCES SPECIFIED. 
 Notwithstanding anything to the contrary contained in any other law for the 
 time being in force, the tax consequences of  the amalgamation of companies shall be 
 governed by the express provisions of this Division. 
-145D. CANCELLATION OF SHARES HELD BY AMALGAMATING COMPANY 
+# 145D. CANCELLATION OF SHARES HELD BY AMALGAMATING COMPANY 
 ON AMALGAMATION. 
 Where shares in any amalgamating company are held by another 
 amalgamating company or by the amalgamated company in a qualifying 
@@ -7261,7 +7257,7 @@ done or not done by the amalgamating company; and
 amalgamating company but for the amalgamation, 
 the amount shall be allowed as a deduction to the amalgamated company for the 
 period. 
-145F. AMALGAMATED COMPANY TO ASSUME UNEXPIRED ACCRUAL 
+# 145F. AMALGAMATED COMPANY TO ASSUME UNEXPIRED ACCRUAL 
 EXPENDITURE AND INCOME OF AMALGAMATING COMPANY ON 
 QUALIFYING AMALGAMATION. 
 Where the amalgamated company assume s the unexpired accrual expenditure 
@@ -7270,7 +7266,7 @@ or income of the amalgamating company–
 amalgamating company for the income year shall be deemed to be the unexpired portion of an amount of accrual expenditure of the amalgamated company for the income year; and 
 (b) any amount derived by the amalgamated company at any time after the 
 amalgamation which would have been income of the amalgamating company but for the amalgamation, shall be income of the amalgamated company. 
-145G. TRANSFER OF PROPERTY OR OBLIGATION. 
+# 145G. TRANSFER OF PROPERTY OR OBLIGATION. 
 (1) Where an amalgamated company, on a qualifying amalgamation acquires– 
 (a) trading stock, the amalgamating company shall be deemed to have 
 disposed of and the amalgamated company shall be deemed to have 
@@ -7289,7 +7285,7 @@ amount of depreciation allowed to the amalgamating company.
 amalgamating company shall be treated as having disposed of the property or relieved itself of the obligation and the amalgamated company shall be treated as 
 having acquired the property or assumed the obligations on the date of 
 amalgamation for a consideration equal to the market value of the property, or market price for assuming such obligation. 
-145H. TRANSFER OF FINANCIAL ARRANGEMENT ON QUALIFYING 
+# 145H. TRANSFER OF FINANCIAL ARRANGEMENT ON QUALIFYING 
 AMALGAMATION. 
 (1) Where– (a) the amalgamated company uses the same method of calculating income 
 and expenditure under the financial arrangement as the amalgamating 
@@ -7313,7 +7309,7 @@ different methods of calculating income  and expenditure under the financial
 arrangement and other conditions specified in Subsection (1) are not satisfied, the 
 transfer of a financial arrangement by the amalgamating company to the 
 amalgamated company shall be deemed to have been made at the market price. 
-145I. LOSSES OF PREVIOUS YEAR S OF AMALGAMATING COMPANY ON 
+# 145I. LOSSES OF PREVIOUS YEAR S OF AMALGAMATING COMPANY ON 
 QUALIFYING AMALGAMATION. 
 Where an amalgamating company has incurred a loss, so much of the loss 
 incurred in any of the seven years immediately preceding the year of amalgamation and during the year of amalgamation up to the date of amalgamation, as has not 
@@ -7331,17 +7327,17 @@ the date of amalgamation;
 (c) for the amalgamated company to offset the loss against its income, 50% 
 shareholder continuity test must be met from the beginning of the year 
 in which loss was incurred until the date of deduction. 
-145J. TRANSFER OF RETAINED PROFITS TO AMALGAMATED 
+# 145J. TRANSFER OF RETAINED PROFITS TO AMALGAMATED 
 COMPANY. 
 Where retained profits of the amalgama ting company are transferred to the 
 amalgamated company under a qualifying amalgamation, the transfer shall not be treated as distribution of dividend. 
-145K. AMALGAMATED COMPANY TO ASSUME RIGHTS AND 
+# 145K. AMALGAMATED COMPANY TO ASSUME RIGHTS AND 
 OBLIGATIONS OF AMALGAMATING COMPANY. 
 Subject to the provisions of this Division, the amalgamated company shall 
 comply with all obligations of and meet all lia bilities of, and be entitled to all rights, 
 powers and privileges of, the amalgamating company under the laws pertaining to taxation with respect to the income year in which the amalgamation occurs and all 
 preceding income years. 
-145L. TRANSFER OF INFRASTRUCTURE TAX CREDITS. 
+# 145L. TRANSFER OF INFRASTRUCTURE TAX CREDITS. 
 142Where at the time of amalgation an amalgamating company is entitled to 
 carry forward expenditure or credits in accordance with the provisions of Section 
 219C, the amalgamating company shall be entitled to that expenditure or credit in 
@@ -7355,7 +7351,7 @@ Income Tax 1959  s. 146.
  
  – 171 –  Division 8. 
 Life Assurance Companies. 
-146. DEFINITIONS. 
+# 146. DEFINITIONS. 
 In this Division– 
 “future premiums”  means such premiums as, according to the rate of 
 interest and the rate of mortality assumed in the company’s actuarial 
@@ -7370,10 +7366,10 @@ with the future premiums payable, if accumulated at the rate of interest
 stated as assumed in the company’s actuarial valuation, would provide the amount required to pay in full on the respective dates of their 
 maturity, according to the rates of mortality assumed in the valuation, 
 the liabilities under policies in force on the date in respect of which the valuation is made. 
-147. PREMIUMS, ETC., NOT ASSESSABLE INCOME. 
+# 147. PREMIUMS, ETC., NOT ASSESSABLE INCOME. 
 The assessable income of a life assurance company shall not include premiums 
 received in respect of policies of life assurance or considerations received in respect of annuities granted. 
-148. DEDUCTIONS. 
+# 148. DEDUCTIONS. 
 (1) Expenditure incurred by a life assurance company exclusively in gaining 
 premiums or considerations referred to in Section 147 is not an allowable deduction. 
 (2) So much only of the expenditure in curred in the year of income in the 
@@ -7387,7 +7383,7 @@ general management of the business of the life assurance company; and
 and considerations referred to in Subsection (2). 
 s. 149.  Income Tax 1959  
  
- – 172 –  149. CALCULATED LIABILITIES. 
+ – 172 –  # 149. CALCULATED LIABILITIES. 
 (1) Where an actuarial valuation of liabilities is made as at the end of the year 
 of income, the “calculated liabilities”  at that date shall be– 
 (a) where the basis of the valuation is compound interest at the rate of 4% 
@@ -7413,7 +7409,7 @@ income tax in respect of the income derived in that year from the business of li
 assurance. 
 Division 9. 
 Co-operative and Mutual Companies. 
-150. CO-OPERATIVE COMPANIES. 
+# 150. CO-OPERATIVE COMPANIES. 
 In this Division, “co-operative company”  means a company the rules of 
 which limit the number of shares that may be held by, or by and on behalf of, any one 
 shareholder, and prohibit the quotation of the shares for sale or purchase at any 
@@ -7432,7 +7428,7 @@ shareholders;
 (e) the obtaining of funds from its shar eholders for the purpose of making 
 loans to its shareholders to enable them to acquire land or buildings to 
 be used for the purpose of residence or of residence and business. 
-151. COMPANY NOT CO-OPERATIVE IF  LESS THAN 90% OF BUSINESS 
+# 151. COMPANY NOT CO-OPERATIVE IF  LESS THAN 90% OF BUSINESS 
 WITH MEMBERS. 
 If, in the ordinary course of business of a company in the year of income, the 
 value of commodities and animals disposed of to, or acquired from, its shareholders 
@@ -7442,7 +7438,7 @@ to them, or the amount lent by it to them, is less respectively than 90% of the 
 receipts from the storage, marketing, packin g and processing of commodities, or from 
 the rendering of services, or of the total amount lent by it, that company shall in 
 respect of that year be deemed no t to be a co-operative company. 
-152. SUMS RECEIVED TO BE TAXED. 
+# 152. SUMS RECEIVED TO BE TAXED. 
 The assessable income of a co-operative company shall include all sums 
 received by it, whether from shareholders or from other persons, for the storage, 
 marketing, packing or processing of commodities, or for the rendering of services, or 
@@ -7466,7 +7462,7 @@ requires for the purposes of its business.
 (3) A rebate or bonus based on purchases made by a shareholder from the 
 company shall not be included in his assessable income except where the price of those purchases is allowable as a deduction in ascertaining his taxable income of any 
 year. 
-154. MUTUAL INSURANCE ASSOCIATIONS. 
+# 154. MUTUAL INSURANCE ASSOCIATIONS. 
 An association of persons formed for the purpose of insuring those persons 
 against loss, damage or risk of any kind in respect of property shall, for the purposes 
 of this Act, be deemed to be a company carr ying on the business of insurance, and the 
@@ -7475,7 +7471,7 @@ company, whether from its shareholders or not, other than premiums received in r
 granted. 
 Division 9A. 
 Incentive to Certain Corporations. 
-154A. INTERPRETATION. 
+# 154A. INTERPRETATION. 
 In this Division, unless the context otherwise requires or some other meaning 
 is clearly intended– 
 “benefit under Section 40B or 40C”  means any reduction of income tax 
@@ -7504,7 +7500,7 @@ Constitution ; or
 instrumentality of the State; 
 “share” , in relation to a corporation, includes the proprietory rights of a 
 member of the corporation. 
-154B. APPLICATION OF SECTION 154C. 
+# 154B. APPLICATION OF SECTION 154C. 
 (1) Subject to Subsection (2), Section 154C only applies to a qualifying 
 corporation where the Commissioner General is satisfied that– 
 (a) at all times during the year of income or, where a corporation is a 
@@ -8012,9475 +8008,4 @@ accommodation or facilities; and
 (g) expenditure of a capital nature incurred by the taxpayer on plant or 
 articles for which a deduction for depreciation is allowable under 
                                                                                                                                    
-177 Section 155D Subsection (2) amended by No. 22 of 2004, s. 28; Subsection (2) amended by No. 22 of 2004, s. 28.  
-178 Section 155D Subsection (2) amended by No. 22 of 2004, s. 28; Subsection (2) amended by No. 22 of 2004, s. 28.  
-s. 155D.  Income Tax 1959  
- 
- – 188 –  Section 73 and which is used by the taxpayer in the resource operations; 
-and 
-(h) expenditure of a capital nature in curred by the taxpayer on works, 
-including dredging, carried out in connection with the establishment, operation or use of a port or other facilities for ships or barges being a 
-port or facility that is for use in connection with the transport of 
-resources obtained from the carrying out of the resource project; and 
-(i) general administration and management expenditure that relates 
-primarily and principally to resource operations carried on by the 
-taxpayer incurred after the issue of the relevant resource lease 
-pursuant to which the resource proj ect is conducted and prior to the 
-date on which the taxpayer first derives assessable income from resource operations from that resource project, 
-but does not include expenditure incurred in relation to– 
-(j) a ship for use in the transport of resources obtained from resource 
-operations from a port or other terminal facility other than a ship used primarily and principally in connection with the carrying on of resource operations; or 
-(k) expenditure on an office building that is not situated at or adjacent to 
-the site of the resource operations carried on by the taxpayer. 
-(4) Where a taxpayer commences to use pr operty owned by that taxpayer for a 
-purpose for which allowable capital expenditure would be incurred for a resource project, and ceases to use that property for any other purpose– 
-(a) if no deduction has been allowed or is allowable under this Act against 
-any income of the taxpayer in respect of the expenditure of the taxpayer 
-on that property, an amount equal to the full value of that property as 
-at that date shall be deemed to be allowable capital expenditure by the 
-taxpayer on that date in respect of the resource project; and 
-(b) if such a deduction has been allowed or is allowable under this Division, 
-an amount equal to the residual value of that property as at that date, 
-plus any amount included in the assessable income from resource operations of the taxpayer in respect of the resource project as a consequence of the commencement of use, shall be deemed to be allowable capital expenditure incurred by the taxpayer on that date in 
-respect of the resource project; and 
-(c) if such a deduction has been allowed or is allowable under Division 3, 
-including a deduction in relation to expenditure in respect of which an election has been made under Section 155F, no amount shall be 
-included in the allowable capital expenditure of the taxpayer in respect 
-of the resource project but the provis ions of Division 3 will continue to 
-apply to such property. 
-Income Tax 1959  s. 155E.
- 
- – 189 –  (5) If a taxpayer commences to use property partly as specified in Subsection 
-(3) and commences or continues to use that property partly for another purpose, including for use in another resource project, the use shall be apportioned in accordance with Section 155 between the resource project and the other use, or the two resource projects as the case may be, and Subsection (3) shall apply in respect of 
-the amount of allowable capital expendit ure thereby apportioned to the resource 
-project or projects. 
-(6)
-179 180Interest income, other than exempt income, derived by the taxpayer 
-prior to the date of commencement of commercial operations and not already applied 
-to reduce allowable exploration expenditure of the taxpayer pursuant to Section 
-155A(6), shall be applied in reduction of allowable capital expenditure, and shall, to 
-the extent it reduces allowable capital expenditure, be deemed not to be assessable 
-income. 
-155E. DEDUCTION FOR ALLOWABLE CAPITAL EXPENDITURE. 
-(1)181 182Subject to Sections 155F and 155I, the deduction for allowable capital 
-expenditure of a taxpayer in respect of a resource project shall be – 
-(a) subject to Subsection (4)(a), for allowable capital expenditure with an 
-estimate effective life as at the date the expenditure was incurred of ten 
-years or more, 1/10th of the amount of the allowable capital expenditure 
-incurred during the year, commencing in the year that allowable capital 
-expenditure was incurred and ending in the year when that expenditure 
-has been fully deducted; and 
-(b) for allowable capital expenditure with an estimated effective life as at 
-the date the expenditure was incurred of less than ten years, there shall 
-be established a pool of expenditure, to which shall be added allowable 
-capital expenditure on such assets each year and from which shall be 
-deducted – 
-(i) the amount of any deductions allowed against the amount of the 
-pool for that year; and 
-(ii) the receipts, if any, from the sale or disposal of any assets 
-forming part of the amount of the pool during the year, 
-and the deduction allowable each year shall be 25% of the amount of the pool at the 
-end of that year. 
-(2) Where in a year of income– (a) a taxpayer disposes of property in respect of which allowable capital 
-expenditure has been incurred (including property in respect of which a 
-notice is given under Section 155G) or the property is lost or destroyed 
-                                         
-179 Section 155D Subsection (6) substituted by No. 22 of 2004, s. 28.  
-180 Section 155D Subsection (6) substituted by No. 22 of 2004, s. 28.  
-181 Section 155E Subsection (1) substituted by No. 22 of 2004, s. 29.  
-182 Section 155E Subsection (1) substituted by No. 22 of 2004, s. 29.  
-s. 155E.  Income Tax 1959  
- 
- – 190 –  or its use by the taxpayer for the purposes of carrying on resource 
-operations is otherwise terminated; or 
-(b) a taxpayer otherwise recoups allowable capital expenditure, the lesser 
-of– 
-(i) the amount recovered by the taxp ayer in respect of the allowable 
-capital expenditure, other than amounts included in the 
-assessable income of the taxpayer; or 
-(ii) the amount of the allowable capital expenditure to which the 
-recoupment relates; or 
-(iii) the amount of the residual capital expenditure attributable to 
-that property, 
-shall be deducted from the amount available for calculation of the allowable 
-deduction under Subsection (1). 
-(3) Where a taxpayer commences to use property in respect of which an 
-amount of expenditure has been allowed or is allowable as a deduction under this 
-section partly for a purpose other than the resource operations in question, the use 
-shall be apportioned in accordance with Se ction 155 between the resource project and 
-the other use, and– 
-(a) Subsection (2) shall apply in respect of the amount of allowable capital 
-expenditure thereby apportioned to the other use; and 
-(b) Section 155G shall apply in respect of the amount of allowable capital 
-expenditure thereby apportioned to the other use as though it was a 
-termination of use of an item of property of that value. 
-(4) Subject to Subsection (5) where, at the end of a year of income– 
-(a)183 the estimated remaining life of production of a resource project is less 
-than ten years, the deduction calculated under Subsection (1)(a), both 
-for expenditure incurred in that year of income and for expenditure incurred in earlier years of income shall be calculated by using such 
-lesser divider than ten as would result in the undeducted balance of the 
-allowable capital expenditure being deducted over the remaining life of 
-the resource project; and 
-(b) the estimated remaining life of a resource project is less than four years, 
-the deduction calculated under Subsection (1)(b) shall be calculated by using such lesser divider than one quarter as represents the remaining 
-life of the resource project in years; and 
-(5) Where, having regard to the information in his possession, the 
-Commissioner General is not satisfied that the estimate made by the taxpayer of the 
-life of production from a particular resou rce project is a reasonable estimate, the 
-estimated life shall, for the purposes of Subsec tion (4), be taken to be such period as 
-                                         
-183 Section 155E Subsection (4) amended by No. 22 of 2004, s. 29.  
-Income Tax 1959  s. 155F.
- 
- – 191 –  the Commissioner General thinks reasonable, but not exceeding the divisors set out 
-in Subsection (1). 
-(6)184 185The amount of the deduction allowable under this section shall not 
-exceed an amount equal to so much of the assessable income from resource operations derived by the taxpayer from the resource project in the year of income as 
-remains after deducting from that income all allowable deductions relating to the 
-project, other than any deductions allowable under this section. 
-155F. ELECTION THAT THIS DIVISION DOES NOT APPLY TO CERTAIN 
-PLANT. 
-(1) Where any plant or article necessary for carrying on resource operations 
-has an estimated effective life of less than 10 years as determined by the Commissioner General under Section 74, a person may elect that this section shall apply in respect of expenditure on it, or on any part of it referred to in the election, 
-incurred in the year of income specified in the election and any further expenditure 
-on that unit of plant incurred in a subsequent year. 
-(2) Where an election under Subsection (1) has been made, expenditure to 
-which the election applies shall be deemed not to be allowable capital expenditure or 
-allowable exploration expenditure, as the case may be, and the provisions of Section 
-73(1) and Sections 74, 75, 76, 77, 78, 79, 81, 82, 83 and 84 shall apply to such plant or 
-article with such modifications as are necessary to give effect to those provisions. 
-(3) The year of income specified in an election under this section shall be the 
-first year of income in which the taxpayer incurs, in relation to the unit of plant or 
-article specified in the election, expenditure that, but for the election, would be 
-allowable capital expenditure or allowable exploration expenditure. 
-(4) An election under this section shall be made in writing signed by or on 
-behalf of the taxpayer, and shall be delivered to the Commissioner General on or 
-before the last day for the furnishing of th e taxpayer’s return of income for the year 
-of income specified in the election, or with in such further time as the Commissioner 
-General allows. 
-155G. DEDUCTION OR INCOME IN RESPECT OF DISPOSAL OR LOSS OF 
-PROPERTY. 
-(1) This section applies where deductions have been allowed or are allowable 
-under Section 155E in respect of allowable capital expenditure of the taxpayer– 
-(a) in respect of property that, in the year of income, has been disposed of, 
-lost or destroyed, or the use of which by the taxpayer for purposes of 
-c a r r y i n g  o n  r e s o u r c e  o p e r a t i o n s  h a s ,  i n  t h e  y e a r  o f  i n c o m e ,  b e e n  
-otherwise terminated in relation to that resource project; or 
-(b) which has otherwise been recouped by the taxpayer. 
-                                         
-184 Section 155E Subsection (6) inserted by No. 22 of 2004, s. 29.  
-185 Section 155E Subsection (6) inserted by No. 22 of 2004, s. 29.  
-s. 155H.  Income Tax 1959  
- 
- – 192 –  (2) Where the aggregate of– 
-(a) the sum of the deductions referred to in Subsection (1); and 
-(b) the amount recovered by the taxpayer in respect of the allowable capital 
-expenditure, other than amounts otherwise included in the assessable 
-income of the taxpayer, 
-exceeds the total allowable capital expenditure of the taxpayer to which the 
-recoupment relates, the assessable income from resource operations of the taxpayer in the year of income includes so much of the amount of the excess as does not exceed 
-the sum of those deductions. 
-(3) Where the total allowable capital expenditure referred to in Subsection (2) 
-exceeds the aggregate referred to in th at subsection, the excess is, subject to 
-Subsection (4), an allowable deduction from the assessable income from resource 
-operations of the taxpayer in the year of income in relation to the resource project. 
-(4)
-186 187Where a taxpayer derives a benefit or  consideration of a capital nature 
-in return for the use by any other person of property, expenditure in respect of which 
-is allowable capital expenditure of taxpayer in  relation to a resource project, but does 
-not thereby dispose of an interest in that property, and the value of the benefit or 
-consideration received exceeds the underducted balance of allowable capital 
-expenditure attributable to that property, an amount equal to the lesser of– 
-(a) the amount of that excess; and 
-(b) the sum of the amounts for which deductions have been allowed in 
-respect of that property under Section 155E, 
-shall be assessable income from resource operations of the taxpayer. 
-155H. RESTRICTION ON INTEREST DEDUCTION. 
-(1) Where– 
-(a) a taxpayer carrying out a resource project has borrowed money for the 
-purposes of carrying on the resource operations from a person who is in 
-the opinion of the Commissioner General at arm’s length; and 
-(b) the taxpayer has notified the Central Bank in writing of  the terms of the 
-borrowing including the interest rate  and other fees and charges related 
-to the borrowing; and 
-(c) the Central Bank has given its authority for the borrowing under the 
-Foreign Exchange Regulations, 
-the amount of interest and other fees and charges incurred in each year of income on 
-the money borrowed by the taxpayer shall, subject to Subsection (3), be an allowable 
-deduction under Section 68 from the taxpayer’s assessable income from resource 
-operations in relation to that project. 
-                                         
-186 Section 155G Subsection (4) amended by No. 22 of 2004, s. 30; Subsection (4) amended by No. 22 of 2004, s. 30.  
-187 Section 155G Subsection (4) amended by No. 22 of 2004, s. 30; Subsection (4) amended by No. 22 of 2004, s. 30.  
-Income Tax 1959  s. 155H.
- 
- – 193 –  (2) Where a taxpayer carrying out a resource project has borrowed money for 
-the purpose of carrying on the resource operations from a person who is, in the opinion of the Commissioner General, not at arm’s length– 
-(a) the Commissioner General shall determine, after consultation with the 
-Bank of Papua New Guinea– 
-(i) the market rate of interest; and 
-(ii) the fees and charges that in his opinion are reasonable, 
-on a borrowing at the time of the same amount, for the same period and in the same 
-currency as the borrowing by the taxpayer; and 
-(b) any amount– 
-(i) of interest incurred on the money borrowed by the taxpayer in 
-excess of the market rate of interest determined under Paragraph 
-(a); or 
-(ii) of expenditure incurred on the borrowing in excess of the fees and 
-charges determined under Paragraph (a), 
-shall not be an allowable deduction under Sections 68 or 89, as the case may be. 
-(3) Notwithstanding any other provisions of this Act– 
-(a) where at any time during a year of in come, debt in relation to a resource 
-project of a taxpayer and all relate d corporations of that taxpayer 
-having an interest in the resource project exceeds 300% of equity in 
-relation to that resource project of those persons, the deduction 
-allowable to the taxpayer for interest incurred during that period shall be limited to an amount ascertained in accordance with the following formula:– 
-s. 155H.  Income Tax 1959  
- 
- – 194 –  
- 
-where– 
-Income Tax 1959  s. 155I.
- 
- – 195 –  “TI”  =  total interest incurred by the taxpayer during the year of income 
-in relation to the project; and 
-“D” =  debt of the taxpayer and those related corporations in relation to 
-the project; and 
-“E” =  equity of the taxpayer and those related corporations in relation 
-to the project; and 
-(b) no deduction shall be allowabl e for interest incurred prior to– 
-(i) the date of issue of the first resource development licence 
-included in the resource project; or 
-(ii) the date upon which the taxpayer first obtained an interest in the 
-resource project or a resource right held by the taxpayer first 
-became part of the resource project, as the case may be, 
-whichever last occurs; and 
-(c) the amount of the total interest of the taxpayer in the formula set out in 
-Paragraph (a) shall not include any interest payable pursuant to a co-
-ordinated development agreement as a result of a redetermination, and 
-this subsection shall not operate to prevent any such interest being a deduction from the assessable income from resource operations of the taxpayer who is the payer of such interest. 
-155I. IMMEDIATE DEDUCTION FOR CERTAIN CAPITAL ITEMS. 
-(1)
-188 189Where capital items with a cost not exceeding K1,000.00 per item are 
-acquired in relation to a resource project, a deduction is allowable in the year of 
-income for the full cost of those items. 
-(2) If an item for which a deduction has been claimed under Subsection (1) is 
-sold, the price received for the item shall be treated as assessable income of the 
-resource project in the year of sale. 
-155J. DOUBLE DEDUCTIONS. 
-(1) Subject to Section 155F, where the whole or a part of any expenditure of a 
-capital nature incurred by a taxpayer has been allowed or is allowable as a deduction 
-under this Subdivision, no part of the expenditure is an allowable deduction, or may 
-be taken into account in ascertaining the amount of an allowable deduction, under 
-any provision of this Act other than this Subdivision, from the assessable income of 
-the taxpayer of any year of income. 
-(2) Subsection (1) does not prevent a deduction being allowed to a taxpayer in 
-relation to assessable income other than assessable income from resource operations under a provision of this Act, other than this Division, in respect of a unit of property 
-                                         
-188 Section 155I Subsection (1) substituted by No. 22 of 2004, s. 31.  
-189 Section 155I Subsection (1) substituted by No. 22 of 2004, s. 31.  
-s. 155K.  Income Tax 1959  
- 
- – 196 –  the use of which by the taxpayer in carrying on resource operations, or in exploring 
-for resources, has been terminated. 
-155K. TRANSACTIONS NOT AT ARMS LENGTH. 
-(1) In this section– 
-“goodwill”  means a company’s commercial reputation and good standing in 
-public opinion; 
-“know-how”  means rights in relation to invention, and scientific or 
-technological knowledge or information, in relation to resource 
-operation or exploration; 
-“management skills”  means skills exercisable in the management of a 
-company or a group of companies and includes the services of persons 
-holding management positions within a company or a group of 
-companies. 
-(2) Subject to Subsection (3), where– (a) (i) a person has purchased from another person property (other than 
-the right to exploit a resource) or services in respect of which deductions 
-are or have been allowed or are allowable under this Division; or 
-(ii) a taxpayer who carried on resource operations has incurred 
-expenditure in a year of income in acquiring know-how or 
-management skills from an associated company or the benefit of 
-an associated company’s goodwill; and 
-(b) the Commissioner General is satisfied that, having regard to any 
-connection between the vendor and the purchaser, or the taxpayer and 
-the associated company, or to any other relevant circumstances, the 
-persons were not dealing with each other at arm’s length; and 
-(c) the purchase price or the expenditure incurred on know-how or 
-management skills or the benefit of goodwill is greater or less than the 
-amount that, in the opinion of the Commissioner General, was 
-reasonable in all the circumstances, 
-the purchase price or the expenditure incurred shall, for all purposes of this Act, be 
-deemed to be such amount as is determined by the Commissioner General to be 
-equivalent to an arm’s length price. 
-(3) Where– (a) a taxpayer who is carrying out a resource project has incurred 
-expenditure in a year of income in acquiring know-how or management skills from an associated company or the benefit of an associated 
-company’s goodwill by virtue of a written agreement between the 
-taxpayer and the associated company; and 
-(b) the written agreement has been approved by the Commissioner General 
-in whole or in part, 
-Income Tax 1959  s. 155L.
- 
- – 197 –  the expenditure incurred shall, to the extent approved by the Commissioner General, 
-be deemed for all purposes of this Act, to be an outgoing incurred in gaining or producing the assessable income of the taxpayer in relation to that resource project. 
-155L. ADJUSTMENT OF DEDUCTIONS ON DISPOSAL OF RIGHT OR 
-INFORMATION. 
-(1) Subject to this section, where at any time before the end of a year of 
-income– 
-(a)
-190 a person (in this section called “the vendor” ) has incurred allowable 
-exploration expenditure or allowable capital expenditure in relation to a 
-resource project or resource right; and 
-(b)191 the vendor disposes of an interest in all or part of that resource project 
-or a resource right or resource information which relates to that 
-resource project or resource right, 
-the vendor and the person acquiring that interest, right or, information (in this 
-section called “the purchaser” ) may jointly give to the Commissioner General a 
-notice under this section. 
-(2) A notice referred to in Subsection (1) shall not have any effect unless the 
-notice is signed by them or on their behalf and forwarded to the Commissioner General not later than two months after the end of the year of income in which the 
-interest in the resource project, resource right or resource information was acquired, 
-or within such further period as the Co mmissioner General allows, and specifies the 
-matters required by this section. 
-(3) A notice given under Subsection (1) shall state– (a) to the extent the consideration payable by the purchaser for the 
-acquisition constitutes allowable exploration expenditure of the 
-purchaser– 
-(i) the amount of such consideration; and 
-(ii) the resource right or rights of the purchaser to which the 
-allowable exploration expenditure relates, and if more than one 
-the allocation of that allowabl e exploration expenditure between 
-them; and 
-(iii) the subject matter of the acquisition; and 
-(iv) the extent to which expenditure by the vendor on the subject 
-matter of the acquisition was a llowable exploration expenditure 
-or allowable capital expenditure of the vendor; and 
-(b) to the extent the consideration payable by the purchaser for the 
-acquisition constitutes allowable exploration expenditure or allowable 
-capital expenditure of the purchaser– 
-                                         
-190 Section 155L Subsection (1) amended by No. 22 of 2004, s. 32.  
-191 Section 155L Subsection (1) amended by No. 22 of 2004, s. 32.  
-s. 155L.  Income Tax 1959  
- 
- – 198 –  (i) the amount of such consideration, allocated between those 
-categories if applicable; and 
-(ii) the subject matter of the acquisition, allocated between those 
-categories if applicable; and 
-(iii)192 the resource project or projects or  resource right or rights of the 
-purchaser for which the consideration constitutes allowable 
-exploration expenditure or allowable capital expenditure; and 
-(iv) subject to Subsection (5), the extent to which, for each of the 
-purchaser and the vendor, the expenditure by them on that 
-subject matter constituted allowa ble exploration expenditure or 
-allowable capital expenditure; and 
-(v) if the allocation between allowable exploration expenditure and 
-allowable capital expenditure referred to in Subparagraph (iv) is different for the purchaser and the vendor, the reason for the 
-difference. 
-(4) In a notice given under Subsection (1) amounts stipulated under Subsection 
-(3)(a)(iv) and (b)(iv) as– 
-(a) allowable capital expenditure of the vendor shall not exceed the sum of– 
-(i) the amount which is or has been included in the assessable 
-income of the vendor as a result of the disposal of the resource 
-right, resource information or interest in the resource project as a 
-consequence of recoupment of allowable capital expenditure; and 
-(ii) the undeducted amounts of allo wable capital expenditure of the 
-vendor attributable to the resource right, resource information or 
-interest disposed of, immediately before the disposal; or 
-(b) allowable exploration expenditure of the vendor shall not exceed the 
-sum of– 
-(i) the amount which is or has been included in the assessable 
-income of the vendor as a result of the disposal of the resource right, resource information or interest in the resource project as a 
-consequence of recoupment of allowable exploration expenditure; 
-and 
-(ii) the residual exploration expend iture of the vendor attributable to 
-the resource right, resource information or interest disposed of, immediately before the disposal. 
-(5) Subject to Subsection (10), the sum of the amounts stipulated in a notice 
-given under Subsection (1) as constituting allowable exploration expenditure and allowable capital expenditure of the purch aser shall not exceed the sum of the 
-amounts of allowable exploration expendit ure and allowable capital expenditure of 
-                                         
-192 Section 155L Subsection (3) amended by No. 22 of 2004, s. 32.  
-Income Tax 1959  s. 155M.
- 
- – 199 –  the vendor to which the subject matter of the purchaser’s allowable exploration 
-expenditure or allowable ca pital expenditure relates. 
-(6) Subject to any amendment made under Subsection (9), where a notice is 
-given under Subsection (1) the purchaser shall be deemed, for the purposes of this Division, to have incurred– 
-(a) on the date of the acquisition the amount (if any) of allowable 
-exploration expenditure and allowable capital expenditure specified in the notice; and 
-(b) on the date on which it was actually incurred or deemed incurred by the 
-vendor and in relation to the area of the resource right or rights 
-nominated in the notice, the eligible exploration expenditure specified in the notice. 
-(7) This section does not apply to expenditure on plant or articles in respect of 
-which the taxpayer made an election under Section 155F. 
-(8) The extent to which an amount specified in a notice under Subsection (1) is 
-attributable to– 
-(a) particular expenditure; or 
-(b) expenditure of a particular class; or 
-(c) expenditure incurred at a particular time or during a particular period; 
-or 
-(d) expenditure incurred in relation to a particular resource project, 
-resource project or resource right, 
-may be determined by the Commissioner General. 
-(9) Where the Commissioner General determines that an amount specified in a 
-notice under Subsection (1) is attributable, in whole or part, to another class of 
-expenditure or to another resource projec t or resource right, he shall amend the 
-notice accordingly. 
-(10) Subsection (5) does not apply where the Commissioner General is of the 
-opinion that the circumstances are such that allowable exploration expenditure or 
-allowable capital expenditure based on the ac tual consideration should be allowed to 
-the purchaser. 
-155M. LIMITATION ON DEDUCTION OF MANAGEMENT FEES. 
-(1)
-193 [Repealed .] 
-(2) This section applies to a loss or outgoing to the extent to which it is 
-incurred by a resource project in the paym ent of management fees but does not apply 
-where the Commissioner General is satisfied that– 
-(a) the payment was not made to an associate; or 
-                                         
-193 Section 155M Subsection (1) omitted by No. 22 of 2004, s. 33.  
-s. 155N.  Income Tax 1959  
- 
- – 200 –  (b) if the payment was made to an associate– 
-(i) the payment did not have the purpose or effect of avoiding tax or 
-of altering the total tax which would otherwise be payable in Papua New Guinea by the two parties concerned; or 
-(ii) the payment was made to reimburse the associate for expenditure 
-incurred and paid on behalf of the taxpayer, such expenditure 
-being solely and absolutely for the taxpayer’s benefit and account and not by way of cost allocation or apportionment against the taxpayer (regardless of whether such cost allocation or 
-apportionment might have a commercial or accounting basis or 
-otherwise). 
-(3) Notwithstanding anything in any othe r provision of this Act, the deduction 
-allowable under Section 68 in respect of management fees incurred after 1 January 2001 shall not exceed 2% of the operatin g expenses, other than management fees, 
-incurred by a resource project in carrying on resource operations. 
-(4) Notwithstanding the provisions of Section 155B, to the extent management 
-fees exceed 2% of allowable exploration expenditure, other than management fees, incurred during the year, they shall not be allowable exploration expenses. 
-(5) Notwithstanding the provisions of Section 155D, to the extent management 
-fees exceed 2% of allowable capital expenditure, other than management fees, 
-incurred during the year, they shal l not be allowable capital expenses. 
-155N. ADDITIONAL DEDUCTION FOR EXPLORATION EXPENDITURE 
-INCURRED OUTSIDE THE RESOURCE PROJECT. 
-(1) Notwithstanding anything in this Division, an amount determined in 
-accordance with this section is an additi onal allowable deduction to the taxpayer in 
-respect of a year of income. 
-(2) A taxpayer involved in resource operations may elect, at the end of each 
-year of income, to add allowable exploration expenses incurred by the taxpayer or by a related corporation during that year of income, to an exploration pool, from which 
-deductions may be claimed in accordance with this section. 
-(3) The amount allowable as a deduction under this section in respect of 
-resource operations carried on by the taxpayer shall be the lesser of– 
-(a) 25% of the total undeducted balance of expenditure in the exploration 
-pool; or 
-(b) such amount as reduces the income tax (other than additional profits 
-tax) which would, but for this section, be payable by the taxpayer and 
-its related corporations in respect of those resource operations for that year of income, by 10%. 
-Income Tax 1959  s. 155O.
- 
- – 201 –  (4)194 195Where a taxpayer elects to add exploration expenditure incurred 
-within an exploration licence area to the pool established under this Section, he may subsequently elect to re-transfer that exploration expenditure to any resource development licence drawn from that e xploration licence area, subject to the 
-following conditions – 
-(a) an election to re-transfer expenditure from the exploration pool to any 
-one resource development licence may only be made once in respect of that resource development licence; and 
-(b) the election shall be made on or prior to the date of lodgement of the 
-first tax return in relation to that resource development licence; and 
-(c) the amount re-transferred may not exceed the lesser of – 
-(i) the amount or amounts originally added to the exploration pool 
-from that exploration licence, less any deductions, calculated on a 
-proportionate basis, allowed in respect of that amount or amounts 
-under Subsection (3); or 
-(ii) the remaining amount of exploration expenditure in that pool. 
-(5)
-196 197The pool of expenditure available for deduction under this Section 
-shall be reduced by the amount of any expenditure re-transferred under Subsection 
-(4). 
-155O. JOINT VENTURE FINANCIAL STATEMENT. 
-(1) Where a resource project operates as a joint venture, the operator of that 
-project shall, within two months of the end of each year of income, furnish a 
-consolidated financial statement in resp ect of that resource project to the 
-Commissioner General and to each of the parties to that joint venture.  That statement shall show full details of operating expenditure, allowable exploration 
-expenditure, allowable capital expenditur e and any other expenditure incurred by 
-the operator on behalf of the project during the relevant year of income. 
-(2) When lodging their tax returns for a year of income, each party in that joint 
-venture shall furnish with that return a reconciliation between their individual tax 
-return and the consolidated financial st atement referred to in Subsection (1). 
-155P. RESOURCE OPERATIONS BY CONTRACTORS PROFIT SHARING 
-ARRANGEMENTS, ETC. 
-(1) For the purposes of this Division, where a taxpayer or a resource project 
-has, for a consideration provided or to be provided by it, not being– 
-(a) a payment of a share of the assessable income from resource operations 
-derived by the taxpayer or resource project; or 
-                                         
-194 Section 155N Subsection (4) substituted by No. 22 of 2004, s. 34.  
-195 Section 155N Subsection (4) substituted by No. 22 of 2004, s. 34.  
-196 Section 155N Subsection (5) inserted by No. 22 of 2004, s. 34.  
-197 Section 155N Subsection (5) inserted by No. 22 of 2004, s. 34.  
-s. 155Q.  Income Tax 1959  
- 
- – 202 –  (b) a consideration by way of an assignment or sub-lease of a resource right 
-or a resource development licence, 
-procured the performance of work that, ha d it been performed by it, would have 
-constituted resource operations– 
-(c) the work shall be deemed to constitute resource operations carried on by 
-the taxpayer or resource project and not by the person by whom the 
-work was performed; and 
-(d) so much of that consideration as in the opinion of the Commissioner 
-General is reasonable shall be deemed to be expenditure incurred by 
-him in the carrying on of resource operations. 
-(2) Where a person, who derives assessabl e income from resource operations 
-from an area the subject of a resource development licence, pays to another person a 
-share of the income so derived under an agreement under which– 
-(a) the other person has carried on resource operations in the area, or has 
-engaged in the area in exploration; or 
-(b) the first-mentioned person has acquired, or has agreed or has an option 
-to acquire, from the other person, a resource right or resource 
-information in relation to the area, 
-the amount so paid to the other person shall, for the purposes of this Division– 
-(c) be deemed to be assessable income from  resource operations derived by 
-him from the carrying on of resource operations in the area; and 
-(d) be deemed not to be expenditure of a kind in respect of which deductions 
-are or have been allowable under th is Division, incurred by the first-
-mentioned person. 
-(3) Notwithstanding Section 15, where a person has assigned or sub-let a 
-mining right in respect of an area to another person under an agreement under 
-which the other person– 
-(a) has carried on, or is carrying on, in the area or in another area in 
-respect of which the first-mentioned person holds or has held a resource 
-right; or 
-(b) has engaged, or is engaging, in the area in exploration, 
-the first-mentioned person shall, for the purposes of this Division, be deemed not to 
-have incurred, by virtue of the assignment or sub-lease, expenditure of a kind in respect of which deductions are or have been allowable under this Division. 
-155Q. CHANGE OF INTERESTS IN PROPERTY. 
-(1) Subject to Subsection (2), where more than one taxpayer has an interest in 
-property in respect of which a deduction ha s been allowed or is allowable under this 
-Subdivision, the interest of each taxpayer in the property shall be treated as a 
-separate asset and the disposal by one taxpayer of all or part of its interest in that 
-Income Tax 1959  s. 155R.
- 
- – 203 –  property shall not of itself cause all or any part of the interest of another taxpayer in 
-that property to be deemed to have been disposed of. 
-(2) Where upon the formation or dissolution of a partnership or a variation in 
-the constitution of a partnership or in the interests of the partners– 
-(a) a change has occurred in the ownership of, or in the interests of persons 
-in, property in respect of which deductions have been allowed or are 
-allowable under this Subdivision; and 
-(b) the person, or one or more of the persons, who owned the property 
-before the change has or have an interest in the property after the 
-change, 
-this Division applies as if the person or  persons who owned the property before the 
-change had, on the day on which the change occurred, sold the whole of the property 
-to the person, or all the persons, by whom the property is owned after the change. 
-155R. TAXATION ARRANGEMENTS FOR INTEREST PAID BY RESOURCE 
-PROJECTS. 
-Notwithstanding the provisions of the Income Tax and Dividend (Withholding) 
-Tax Rates Act , where an entity carrying on business in Papua New Guinea derives 
-interest income from another taxpayer carrying on a resource project who, in the opinion of the Commissioner General, is an associate, the rate of tax applicable to 
-that income is the rate of tax that would be applicable if that assessable income had 
-been derived by that resource project. 
-155S. PARTNERSHIPS. 
-198Where all or part of a resource project is constituted by a partnership, for 
-the purposes of this Act that partnership may elect to be deemed to be an 
-unincorporated joint venture. Where it makes that election, it will not be required to 
-prepare and lodge partnership returns, but will be required to prepare and lodge the 
-joint venture financial statemen ts required by Section 155O. 
-Subdivision B. – Specific Prov isions Applicable To Mining. 
-156. APPLICATION. 
-(1)199 200This Subdivision applies to a taxpayer who carries out mining 
-operations or exploration or derives assessab le income from mining  operations, as the 
-case may be, pursuant to an exploration li cence, or a mining development licence. 
-(2) Insofar as this subdivision does not duplicate items or matters dealt with in 
-Subdivision A, it is to be read in addition to Subdivision A. 
-                                         
-198 Section 155S Inserted by No. 60 of 2006, s. 1.  
-199 Section 156 Subsection (1) amended by No. 22 of 2004, s. 35.  
-200 Section 156 Subsection (1) amended by No. 22 of 2004, s. 35.  
-s. 156A.  Income Tax 1959  
- 
- – 204 –  156A. PROJECT BASIS OF ASSESSMENT. 
-(1) Notwithstanding any other provision of this Act, each person shall be 
-assessed in relation to each mining project (whether carried out by that person or another person) as if the assessable income  from mining operations attributable to 
-the project was the only assessable income derived by the person and the person 
-carried on no other business, and without li miting, by implication, the generality of 
-the foregoing– 
-(a) all deductions that are allowable under this Act shall be deductible 
-against income from the project only to the extent that the deductions 
-are, or are deemed to be, attr ibutable to the project; and 
-(b) all deductions that are allowable under this Act and which are or are 
-deemed to be attributable to the project shall be allowed only against income that is attributable to the mining operations comprising the project. 
-(2) For the purposes of Subsection (1), where a person– 
-(a) incurs expenditure for which a deduction is allowable under this Act 
-and the expenditure does not relate exclusively to the carrying out of the 
-project; or 
-(b) derives income that does not relate exclusively to the carrying out of the 
-project, 
-so much of that deduction or income as the Commissioner General considers is 
-reasonable shall be taken to be attributable to the project. 
-156B. ADDITIONAL ALLOWABLE CAPITAL EXPENDITURE. 
-(1) For the purpose of the calculation required by Section 155E and generally 
-for the purposes of this Subdivision, the ad ditional allowable capital expenditure of a 
-taxpayer in relation to a year of income in relation to a mining project is the 
-expenditure of a capital nature incurred by him before the end of that year in 
-carrying on the mining operations comprising the project including– 
-(a) expenditure of a capital nature incurred by the taxpayer on the 
-acquisition of– 
-(i) the site of mineral deposits; or (ii) rights over the site or over the deposits; and 
-(b) expenditure of a capital nature incurred by the taxpayer on testing 
-deposits of minerals or in winning access to the deposits; and 
-(c) expenditure on the study of– 
-(i) the feasibility of the development of smelting and refining and 
-related facilities in and in rela tion to the mining project or 
-proposed mining project; or 
-Income Tax 1959  s. 156C.
- 
- – 205 –  (ii) the environmental impact of the mining operations proposed to be 
-carried on by the taxpayer. 
-156C. ADDITIONAL ALLOWABLE EXPLORATION EXPENDITURE. 
-201Where at a particular time a taxpayer ceases to have an interest in mining 
-project consequent upon – 
-(a) the surrender, cancellation or expiry of a mining development licence; or 
-(b) the disposal or abandonment by the taxpayer of the whole of its interest 
-in a mining project, 
-and immediately before such cessation, disposal or abandonment a taxpayer had 
-residual exploration expenditure in relation  to that mining project, the Commissioner 
-General may at any time, in his absolute discretion, allocate that residual 
-exploration expenditure (other than any amount transferred by the taxpayer to 
-another person pursua nt to Section 155L) – 
-(c) if the taxpayer or a related corporation has a beneficial interest in any 
-other mining project from which the taxpayer of the related corporation is deriving assessable income from mining, to that mining project or 
-those mining projects, as the case may be, in such proportions as the 
-Commissioner General considers reasonable; or 
-(d) in any other case, to any mining project carried on by the taxpayer or by 
-a related corporation pursuant  to any mining development licence 
-issued within 20 years from the date of such cessation or abandonment, 
-and following the allocation that amount of residual exploration expenditure shall 
-become allowable exploration expenditure of the taxpayer or the related corporation, 
-as the case may be, in relation to the mining project to which they were allocated 
-(other than for the purposes of Subdivision E), with effect from the date of allocation. 
-156D. ADDITIONAL DEDUCTION FOR EXPLORATION EXPENDITURE 
-INCURRED OUTSIDE THE MINING PROJECT. 
-202Notwithstanding the limitation in Section 155N(3)(b) for taxpayers carrying 
-on mining operations and exploring for minerals, the limitation in that subsection shall be such amount as reduces the income tax which would, but for this section, be payable by the taxpayer in respect of those mining operations for that year of income, 
-by 25%. 
-156E. DOUBLE DEDUCTION OF EXPLORATION EXPENDITURE. 
-203Notwithstanding the provisions of Sections 155A(6)(d) and 155N(6), 
-exploration expenditure that has been incu rred on or after 1 January 2003 and has 
-been deducted, or remains deductible, under the provisions of Section 155N, shall be 
-                                         
-201 Section 156C Inserted by No. 60 of 2006, s. 2.  
-202 Section 156D Inserted by No. 60 of 2006, s. 2.  
-203 Section 156E Inserted by No. 60 of 2006, s. 2.  
-s. 156F.  Income Tax 1959  
- 
- – 206 –  allowable exploration expenditure to the extent it was incurred pursuant to an 
-exploration licence issued under Mining Act 1992 , from which a mining development 
-licence was drawn on or after 1 January 2003. 
-156F. ADDITIONAL PROVISIONS FOR DEDUCTION OF ALLOWABLE 
-CAPITAL EXPENDITURE. 
-204(1) This section applies to taxpayers carrying on mining operations pursuant 
-to a mining lease or special mining lease issued under the Mining Act 1992 , on or 
-after 1 January 2003. 
-(2) For taxpayers qualifying under this section, Paragraphs (a) and (b) of 
-Section 155E(1) shall be disregarded and allowable capital expenditure shall be 
-deducted in the manner set out in Subsection (3). 
-(3) For all allowable capital expenditure there shall be established a pool of 
-expenditure, to which shall be added allowable capital expenditure on such assets 
-each year and from which shall be deducted – 
-(a) the amount of any deductions allowed against the amount of the pool for 
-that year; and 
-(b) the receipts, if any, from the sale or  disposal of any assets forming part 
-of the amount of the pool during the year, 
-and the deduction allowable each year shall be 25% of the value of the pool at the end 
-of that year. 
-(4) All provisions of Section 155E, other than Subsection (1)(a) and (b), shall be 
-applicable to the taxpayer in an unchanged manner. 
-156G. MODIFICATION OF THE AC T IN RELATION TO PORGERA 
-PARTIES. 
-205The provisions of this Act are modified by the provisions of the Porgera 
-Acquisition Agreements, insofar as they govern or affect the imposition of taxation under this Act on the Sellers, the Shareholders and the Other Shareholders 
-mentioned in the Agreements. 
-Subdivision C. – Specific Provis ions Applicable To Petroleum. 
-157. APPLICATION. 
-(1) This Subdivision applies to a taxpayer who carries out petroleum 
-operations or exploration or derives assess able income from those operations, as the 
-case may be, pursuant to a petroleum prospecting, retention, development or 
-processing facility licence, or a pipeline licence, in each case issued under the 
-provisions of the Oil and Gas Act 1998 . 
-                                         
-204 Section 156F Inserted by No. 60 of 2006, s. 2.  
-205 Section 156G Inserted by No. 60 of 2006, s. 2.  
-Income Tax 1959  s. 157A.
- 
- – 207 –  (2) Insofar as this subdivision does not duplicate items or matters dealt with in 
-Subdivision A, it is to be read in addition to Subdivision A. 
-157A. PROJECT BASIS OF ASSESSMENT. 
-(1) Subject to this section, in this Act “petroleum project”  means– 
-(a) where a Regulation so prescribes– 
-(i) those petroleum operations or fa cilities or particular use thereof 
-and the allowable exploration expenditure, allowable capital 
-expenditure, losses and outgoings and income which are 
-prescribed; or 
-(ii) those which are attributable to  petroleum operations or facilities 
-which are prescribed to constitute a petroleum project; 
-but 
-(iii) excludes any particular operations or facilities or use thereof or 
-allowable exploration expenditure, allowable capital expenditure, losses and outgoings or income, which are prescribed to be excluded from that petroleum project; and 
-(b) in cases to which Paragraph (a) does not apply, petroleum operations 
-conducted pursuant to a development licence or a pipeline licence, as the 
-case may be, and shall include the allowable exploration expenditure, 
-allowable capital expenditure, losses and outgoings and income 
-attributable to those petroleum operations. 
-(2) A petroleum project to which Subsection (1)(a) applies may include 
-petroleum operations pursuant to any number of development licences or pipeline 
-licences or both. 
-(3) A petroleum project to which Subsecti on (1)(b) applies shall only include 
-those operations which are attributable to a single development licence or licences or 
-pipeline licence or licences as the case may be. 
-(4) A Regulation made under Subsection (1)(a) or an amendment thereto shall 
-only be made with the consent of the licens ees of the development licence or pipeline 
-licence to which the Regulation pertains. 
-(5) Each person shall be assessed in relation to each petroleum project 
-(whether carried out by that person or another person) as if the assessable income 
-from petroleum operations derived by the person from the petroleum project was the 
-only income derived by the person and the person carried on no other business and without limiting, by implication, the generality of the foregoing– 
-(a) all deductions that are allowable under this Act shall be deductible 
-against assessable income from the pe troleum project only to the extent 
-that the deductions are or are de emed to be attributable to the 
-petroleum project; and 
-s. 157B.  Income Tax 1959  
- 
- – 208 –  (b) all deductions that are allowable under this Act and which are or are 
-deemed to be attributable to the petroleum project shall be allowed only against income that is assessable income from petroleum operations derived from the petroleum project. 
-(6) The provisions of this Act other than this Division apply to the assessment 
-of a taxpayer in relation to a petroleum project except to the extent inconsistent with 
-this Division. 
-(7) For the purposes of Subsection (5), where a person– (a) incurs expenditure in relation to a petroleum project for which a 
-deduction is allowable under this Act and the expenditure does not 
-relate exclusively to the carrying out of that petroleum project; or 
-(b) derives income that does not relate exclusively to the carrying out of 
-that petroleum project; and 
-the manner of apportionment of deductions and income between the petroleum 
-project and one or more designated gas projects is specified in a gas agreement, 
-(c) income and deductions shall be attr ibuted to the petroleum project in 
-accordance with the gas agreement; 
-and in any other case 
-(d) so much of that deduction or income as the Commissioner General 
-considers is reasonably incurred shall be taken to be derived from the 
-petroleum project. 
-157B. ADDITIONAL PROVISIONS, ALLOWABLE EXPLORATION 
-EXPENDITURE. 
-(1A)
-206 207The allowable exploration expenditure of a taxpayer in relation to a 
-petroleum exploration license shall include – 
-(a) expenditure by the taxpayer for exploration activities, wherever carried 
-out, which are certified (and to the extent to which they are so certified) 
-by the Departmental Head of the Department responsible for petroleum 
-exploration to be for the purpose of delineating a petroleum deposit within a petroleum exploration lice nce referred to Section 155A(2)(i) and 
-155A(2)(ii) in relation to that petroleum project, but excluding 
-expenditure incurred in acquiring an interest in a petroleum right; and 
-(b) expenditure which is incurred by the taxpayer for exploration activities 
-in the area of a petroleum exploration licence or development licence adjacent to a petroleum exploration licence referred to in Section 155A(2)(i) and 155A(2)(ii) in relati on to that petroleum project where 
-the exploration activities are certified (and to the extent to which they 
-are so certified) by the Departmental Head of the Department 
-                                         
-206 Section 157B Subsection (1A) inserted by No. 22 of 2004, s. 36.  
-207 Section 157B Subsection (1A) inserted by No. 22 of 2004, s. 36.  
-Income Tax 1959  s. 157B.
- 
- – 209 –  responsible for petroleum exploration to be for the purpose of proving or 
-disproving the existence or extent of a commercially exploitable petroleum pool which might be develo ped in a co-ordinated development 
-with petroleum pool or pools wholly or partly underlying such petroleum exploration licence, but excluding expenditure incurred in acquiring an 
-interest in a petroleum right. 
-(1)
-208 209A taxpayer may elect at any time on or prior to the date of lodgement 
-of the first tax return of the taxpayer in relation to a petroleum project, by notice in writing to the Commissioner General, that all or any amount of the allowable 
-exploration expenditure which in accordance with Section 155A may be allowable 
-exploration expenditure of that petroleum project, will not be allowable exploration 
-expenditure of that project. 
-(2) Where a taxpayer makes an election  under Subsection (1), the allowable 
-exploration expenditure in respect of wh ich the election is made shall not be 
-allowable exploration expenditure of that petroleum project but shall remain as 
-allowable exploration expenditure of a subs equent petroleum project or designated 
-gas project for which it qualifies to be allowable exploration expenditure. 
-(3) Where a taxpayer has made an election under Subsection (1) in respect of 
-allowable exploration expenditure that taxpayer may, at any time prior to that 
-expenditure becoming allowable explorat ion expenditure of another petroleum 
-project or designated gas project, further elect by notice in writing to the Commissioner General that that allowable exploration expenditure should become allowable exploration expenditure of the or iginal petroleum project, and upon such 
-further election being made that expend iture shall become allowable exploration 
-expenditure of that project with effect from the time of that further election. 
-(4) Allowable exploration expenditure in respect of which an election is made 
-under Subsection (3) shall not be included in the project deductions of the taxpayer 
-(as defined in Subdivision E) in respect of that petroleum project. 
-(5) Where, at a particular time– 
-(a) a taxpayer or a related corpor ation has allowable exploration 
-expenditure in relation to the area of a petroleum prospecting licence or a retention licence; and 
-(b) the petroleum prospecting licence or retention licence is surrendered or 
-cancelled or expires, 
-the Commissioner General may at any time, in his absolute discretion, allocate so 
-much of that allowable exploration expenditure as was incurred within 20 years 
-before the time of allocation (including , for the avoidance of doubt, expenditure 
-incurred before the commencement of this section) as the Commissioner General 
-considers is reasonable to any petroleum project in which the taxpayer has a 
-beneficial interest at the time of allocati on, and upon such allocation that allowable 
-                                         
-208 Section 157B Subsection (1) amended by No. 22 of 2004, s. 36.  
-209 Section 157B Subsection (1) amended by No. 22 of 2004, s. 36.  
-s. 157B.  Income Tax 1959  
- 
- – 210 –  exploration expenditure shall become al lowable exploration expenditure of the 
-taxpayer (other than for the purposes of Subdivision E) in relation to that petroleum project. 
-(6) Where at a particular time a taxpayer ceases to have an interest in a 
-petroleum project consequent upon– 
-(a) the surrender, cancellation or ex piry of a development licence or a 
-pipeline licence; or 
-(b) the disposal by the taxpayer of the whole of its interest in the petroleum 
-project, 
-and immediately before such cessation, disposal or abandonment a taxpayer had 
-residual exploration expenditure in rela tion to that petroleum project, the 
-Commissioner General may at any time, in his absolute discretion, allocate that 
-residual exploration expenditure (other than any amount transferred by the taxpayer 
-to another person pursuant to Section 155L)– 
-(c) if the taxpayer or a related corporation has a beneficial interest in any 
-other petroleum project or design ated gas project from which the 
-taxpayer or the related corporation is deriving assessable income from 
-petroleum operations or assessable income from gas operations, to that 
-petroleum project or designated gas project or those petroleum projects 
-or designated gas projects, as the ca se may be, in such proportions as 
-the Commissioner General considers reasonable, 
-and following the allocation that amount of residual exploration expenditure shall 
-become allowable exploration expenditure of the taxpayer or the related corporation, 
-as the case may be, in relation to the petroleum project or projects or designated gas 
-project or projects to which they were allocated (other than for the purposes of 
-Subdivision E), with effect from the date of allocation. 
-(7) Where in a year of income a taxpayer derives income from the sale of 
-petroleum from operations conducted purs uant to a petroleum prospecting licence, 
-the allowable exploration expenditure of the taxpayer in relation to that petroleum prospecting licence shall be reduced by that income to the following extent and the 
-excess, if any, shall be deemed to be asse ssable income from petroleum operations of 
-the taxpayer:– 
-(a) the income is first applied to reduce any allowable exploration 
-expenditure incurred by the taxpayer in relation to that petroleum 
-prospecting licence in the year of  income in which the income was 
-derived; and 
-(b) any income in excess of any amount applied to reduce allowable 
-exploration expenditure pursuant to Paragraph (a) is applied to reduce allowable exploration expenditure incurred by the taxpayer in relation 
-to that petroleum prospecting licence, or any other petroleum 
-prospecting licence over the same area in previous years of income, 
-firstly against the earliest incurred allowable exploration expenditure 
-within 20 years prior to the year of income that was derived. 
-Income Tax 1959  s. 157C.
- 
- – 211 –  (8) Where income described in Subsection (7) exceeds the total accumulated 
-residual exploration expenditure incurred wi thin the 20 years of exploration prior to 
-the year of income in which that income was derived, the amount of the excess is assessable income from petroleum operations of the taxpayer. 
-(9) Where a taxpayer incurs allowable exploration expenditure on a well which 
-is subsequently converted to a production well, any conversion costs are allowable 
-capital expenditure and are not allowable exploration expenditure. 
-157C. ADDITIONAL ALLOWABLE CAPITAL EXPENDITURE. 
-(1)
-210 211For the purpose of the calculation required by Section 155E and 
-generally for the purposes of this Subdivision, the allowable capital expenditure of a 
-taxpayer in relation to a year of income in  relation to a petroleum project includes 
-the expenditure of a capital nature incurred by him before the end of that year in 
-carrying on the petroleum operations comprising the project including– 
-(a) expenditure of a capital nature on plant necessary for carrying on those 
-petroleum operations that is used by the taxpayer in such operations for 
-the purpose of purification and stab ilisation of petroleum in order to 
-facilitate transport of the petroleum recovered from that project by the 
-taxpayer to a port or other terminal; and 
-(b) expenditure of a capital nature incurred by the taxpayer in providing, or 
-by way of contribution to the cost of providing– 
-(i) pipe-lines or any other transport facility constructed for the 
-transport of petroleum, that has not been treated at a refinery, 
-obtained from the petroleum operations; or 
-(ii) plant (including pumping apparatus, storage tanks, port facilities 
-and other terminal facilities) for use primarily, principally and 
-directly in connection with the operations of such pipe-line or 
-other transport facility; and 
-(c) expenditure by the taxpayer for exploration activities, wherever carried 
-out, which are certified (and to the extent to which they are so certified) by the Departmental Head of the Department responsible for petroleum 
-exploration to be for the purpose of delineating a petroleum deposit 
-within a development licence includ ed in the petroleum project, but 
-excluding expenditure incurred in acquiring an interest in a petroleum right; and 
-(d)
-212 expenditure which is incurred by the taxpayer for exploration activities 
-in the area of a petroleum exploration licence or development licence 
-adjacent to a development licence included in the petroleum project 
-where the exploration activities are ce rtified (and to the extent to which 
-                                         
-210 Section 157C Subsection (1) amended by No. 22 of 2004, s. 37; Subsection (1) amended by No. 22 of 2004, s. 37.  
-211 Section 157C Subsection (1) amended by No. 22 of 2004, s. 37; Subsection (1) amended by No. 22 of 2004, s. 37.  
-212 Section 157C Subsection (1) amended by No. 22 of 2004, s. 37.  
-s. 157C.  Income Tax 1959  
- 
- – 212 –  they are so certified) by the Departmental Head of the Department 
-responsible for petroleum exploration to be for the purpose of proving or disproving the existence or extent of a commercially exploitable petroleum pool which might be developed in a co-ordinated development with a petroleum pool or pools wholly or partly underlying such 
-development licence, but excluding expenditure incurred in acquiring an 
-interest in a petroleum right; and 
-(e) subject to Subsection (2), expenditure on the study of– 
-(i) the feasibility of developing facilities for use in relation to the 
-petroleum project; or 
-(ii) the environmental impact of the petroleum operations proposed 
-to be carried on by the taxpayer; and 
-but does not include expenditure incurred in relation to– 
-(f) plant for use in the refining of petroleum or the products of petroleum, 
-other than plant used in the refining of petroleum or petroleum 
-products where such refining is solely for the purpose of or incidental to 
-petroleum operations or the construction of facilities used in those 
-operations or where the Commissioner General considers the refining is 
-required in order for the taxpayer to be able to conduct those operations, 
-or in the liquefaction of natural gas; or 
-(2) Where the studies referred to in Subsection (1)(e) do not result in the 
-carrying on of the proposed petroleum operations, the expenditure shall be deemed to 
-be exploration expenditure. 
-(3) Where, at a particular time– 
-(a) a taxpayer ceases to have an intere st in a petroleum project consequent 
-upon– 
-(i)
-213 the surrender, cancellation or expiry of a petroleum development 
-licence; or 
-(ii) the disposal by the taxpayer of the whole of its interest in the 
-petroleum project; or 
-(b) abandonment of a petroleum project occurs, 
-and immediately before such cessation, disposal or abandonment a taxpayer was 
-entitled to the benefit of residual capital expenditure in relation to that petroleum 
-project, the Commissioner General may at any time allocate that residual capital 
-expenditure (other than any amount transferred by the taxpayer to another person 
-pursuant to Section 155L)– 
-(c) if the taxpayer or a related corporation has a beneficial interest in any 
-other petroleum project from which the taxpayer is deriving assessable 
-income from petroleum operations, to that petroleum project or those 
-                                         
-213 Section 157C Subsection (3) amended by No. 22 of 2004, s. 37.  
-Income Tax 1959  s. 157D.
- 
- – 213 –  petroleum projects, as the case ma y be, in such proportions as the 
-Commissioner General considers reasonable; or 
-(d) if the taxpayer or a related corporation has no beneficial interest in 
-another petroleum project but has a beneficial interest in any other designated gas project from which the taxpayer or the related 
-corporation, as the case may be, is deriving assessable income from gas 
-operations, to that designated gas project or those designated gas projects, as the case may be, in such proportions as the Commissioner General considers reasonable; or 
-(e) in any other case, to any petroleum project or if no petroleum project 
-becomes available to any designated gas project carried on by the taxpayer or by a related corporation pursuant to any development licence issued within 20 years from the date of such cessation or abandonment, 
-and following the allocation that residual capital expenditure shall become allowable 
-capital expenditure of the taxpayer or of the related corporation, as the case may be, in relation to the petroleum project or projects or designated gas project or projects to which it was allocated (other than for the pu rposes of Subdivision E), with effect from 
-the date of allocation. 
-157D. PETROLEUM USED IN  PETROLEUM OPERATIONS. 
-(1) This section applies where a taxpayer uses petroleum obtained from a 
-petroleum project carried on by the taxpaye r in Papua New Guinea in the course of 
-the petroleum operations comprising the petroleum project. 
-(2) For the purpose of this section, in a case to which this section applies a 
-value for the petroleum so used shall be ascertained by reference to the norm price 
-for that petroleum as at the time when the petroleum is so used. 
-(3) The value ascertained in accordance with Subsection (2)– (a) shall be taken into account for the purposes of this Act as if it were the 
-cost to the taxpayer of the petroleum so used; and 
-(b) shall, for the purposes of this Subdivision, be deemed to be assessable 
-income from petroleum operations deri ved by the taxpayer in relation to 
-the petroleum project during the year of income in which the petroleum was so used. 
-(4) This section shall not apply to petr oleum obtained and used prior to the 
-date of commencement of commercial operation of the petroleum project. 
-157E. ADJUSTMENTS PURSUANT TO REDETERMINATIONS. 
-(1)
-214 215Notwithstanding the provisions of this Division and Division 3, where, 
-pursuant to a redetermination applying to a petroleum project or a petroleum 
-                                         
-214 Section 157E Subsection (1) substituted by No. 22 of 2004, s. 38.  
-s. 157E.  Income Tax 1959  
- 
- – 214 –  exploration licence, a holder of a petr oleum right (in this Section called the 
-“compensatee”) is entitled to receive compen sation (whether in cash or kind or by 
-way of change in lifting entitlements or by any other method) from one or more holders of other petroleum rights (in this Section called the “compensator”) due to the compensate having incurred more allowable exploration expenditure which would 
-have been allowable capital expenditure bu t for an election under Section 155F or 
-operating expenses of that petroleum proj ect or petroleum exploration licence or 
-having derived less petroleum or income than the compensate should have according 
-to the results of the redetermination – 
-(a) where the compensation is made otherwise than by way of adjustment 
-to lifting entitlements, to the extent– 
-(i) that it is compensation for allowable exploration expenditure-the 
-allowable exploration expenditure and residual exploration 
-expenditure of the compensator shall be increased by the amount 
-of the compensation and the allowable exploration expenditure 
-and residual exploration expenditure of the compensatee shall be reduced by the amount of the compensation, and to the extent that the amount of the compensation exceeds the residual exploration expenditure of the compensatee–the amount of such 
-excess shall be assessable income from petroleum operations of 
-the compensatee; and 
-(ii) that it is compensation for allowable capital expenditure or 
-expenditure which would have been allowable capital expenditure 
-but for an election under Section 155F and to the extent– 
-(A) that the compensation relates to plant or articles in respect 
-of expenditure on which the compensator has made a prior election under Section 155F– 
-(1) the cost and depreciate d value of such plant and 
-articles of the compensator shall be increased 
-accordingly; and 
-(2) the cost and depreciate d value of such plant and 
-articles of the compensatee shall be reduced 
-accordingly, and to the extent that the amount of 
-that compensation exceeds the depreciated value of such plant and articles–the amount of such excess shall be assessable income from petroleum operations of the compensatee; and 
-(B) that it does not so relate– 
-(1) the allowable capital expenditure and residual 
-capital expenditure of the compensator shall be 
-increased accordingly; and 
-                                                                                                                                   
-215 Section 157E Subsection (1) substituted by No. 22 of 2004, s. 38.  
-Income Tax 1959  s. 157E.
- 
- – 215 –  (2) the allowable capital expenditure and residual 
-capital expenditure of the compensatee shall be reduced by the amount of the compensation, and to the extent that the amount of that compensation exceeds the undeducted balance of allowable capital 
-expenditure of the compensatee–the amount of such 
-excess shall be assessable income from petroleum 
-operations of the compensatee; and 
-(iii) that it is compensation for op erating expenses–the amount of the 
-compensation shall be assess able income from petroleum 
-operations of the compensatee an d shall be a deduction from the 
-assessable income from petroleum operations of the compensator; 
-and 
-(iv) that it is compensation for petroleum or income derived by the 
-compensatee–the amount of the compensation shall be assessable 
-income from petroleum operations of the compensatee and shall be a deduction from the assessable income from petroleum operations of the compensator; and 
-(v) that it represents interest–the  amount of the compensation shall 
-be assessable income from petroleum operations of the 
-compensatee and shall be a deduction from the assessable income from petroleum operations of the compensator; and 
-(b) where the compensation is by way of adjustment to lifting entitlements– 
-(i) then to the extent that it is compensation for allowable 
-exploration expenditure or allowable capital expenditure or 
-expenditure which would have been allowable capital expenditure 
-but for an election under Section 155F–the provisions of 
-Subparagraphs (i) and (ii) of Paragraph (a) shall apply as though 
-the value of the compensation is a payment, and in addition that 
-value shall be assessable income fr om petroleum operations of the 
-compensator and a deduction from assessable income from petroleum operations of the compensatee; and 
-(ii) to any other extent Paragraph (a) shall not apply. 
-(2) Where compensation referred to in  Subsection (1)(a) is made by way of 
-delivery of petroleum, the compensator shall be deemed to have sold and the compensatee shall be deemed to have purchased the petroleum so delivered. 
-(3)
-216 217A taxpayer who gives or receives compensation as described in 
-Subsection (1) shall give notice thereof to the Commissioner General. 
-                                         
-216 Section 157E Subsection (3) amended by No. 22 of 2004, s. 38.  
-217 Section 157E Subsection (3) amended by No. 22 of 2004, s. 38.  
-s. 157F.  Income Tax 1959  
- 
- – 216 –  (4) Where the compensation is by way of adjustment to lifting entitlements, all 
-parties to the redetermination may by wri tten notice to the Commissioner General 
-signed by each of them elect that Subsection (1)(b) shall not apply. 
-(5) A notice under Subsection (3) or (4 ) shall be given to the Commissioner 
-General not later than two months after the end of the year of income in which such 
-payment of adjustment first has effect, or within such further period as the 
-Commissioner General may otherwise allow. 
-(6) Where Subsection (1)(a) or (b)(i) a pply, the compensation shall be deemed 
-to be given and received on the date on which the amount thereof is determined. 
-(7) A redetermination shall be deemed not to give rise to disposal of property 
-for the purposes of this Act. 
-157F. EFFECT OF CONVERSION OF A PETROLEUM PROJECT TO A 
-DESIGNATED GAS PROJECT. 
-218(1) Where a petroleum project is conver ted to a designated gas project or 
-part of a designated gas project pursuant to Section 158B, the petroleum project shall 
-cease on its conversion date. 
-(2) Where a conversion date of a petrol eum project occurs during a year of 
-income the deductions of a taxpayer in respect of residual exploration expenditure 
-pursuant to Section 155C and allowable ca pital expenditure pursuant to Section 
-155E in relation to that petroleum project fo r that year of income shall be ascertained 
-in accordance with the following formula: – 
-D = M/12 X AD 
-Where – 
-“D” = the allowable deduction under Sectio n 155C or 155E of the taxpayer for 
-that year of income in respect of such residual exploration expenditure 
-or allowable capital expenditure; 
-“M” = the number of months from the start of that year of income to the 
-conversion date; 
-“AD”  = the allowable deduction that would have been available to the 
-taxpayer under Section 155C or 155E for that year of income in relation 
-to that petroleum project in the absence of this Subsection. 
-Subdivision D. – Specific Provisions A pplicable To Designated Gas Projects. 
-158. APPLICATION. 
-(1) This Subdivision applies to a taxpayer who carries out gas operations or 
-derives assessable income from those operations, as the case may be, pursuant to a 
-gas agreement entered into under the pr ovisions of the Oil and Gas Act 1998. 
-                                         
-218 Section 157F Inserted by No. 60 of 2006, s. 3.  
-Income Tax 1959  s. 158A.
- 
- – 217 –  (2) Insofar as this subdivision does not duplicate items or matters dealt with in 
-Subdivision A, it is to be read in addition to Subdivision A. 
-158A. PROJECT BASIS OF ASSESSMENT. 
-(1) In this Act, a “designated gas project”  means such one or more gas 
-projects as are defined to be a gas projec t under a gas agreement made pursuant to 
-the Oil and Gas Act 1998 . 
-(2) Each person shall be assessed in relation to each designated gas project 
-(whether carried out by that person or another person) as if the assessable income 
-from gas operations derived by the person from the designated gas project was the 
-only income derived by the person and the person carried on no other business and 
-without limiting, by implication, the generality of the foregoing– 
-(a) all deductions that are allowable under this Act shall be deductible 
-against assessable income from the de signated gas project only to the 
-extent that the deductions are or are deemed to be attributable to the designated gas project; and 
-(b) all deductions that are allowable under this Act and which are or are 
-deemed to be attributable to the designated gas project shall be allowed 
-only against income that is assessable income from gas operations derived from the designated gas project. 
-(3) The provisions of this Act other than this Division apply to the assessment 
-of a taxpayer in relation to a petroleum project except to the extent inconsistent with 
-this Division. 
-(4) For the purposes of Subsection (1), where a person– 
-(a) incurs expenditure in relation to a designated gas project for which a 
-deduction is allowable under this Act and the expenditure does not 
-relate exclusively to the carrying out of the designated gas project; or 
-(b) derives income that does not relate exclusively to the carrying out of the 
-designated gas project, 
-where the manner of apportionment of deductions and income between the 
-designated gas project and other designated gas projects or petroleum projects is 
-specified in a gas agreement, 
-(c) income and deductions shall be attributed to the designated gas project 
-in accordance with the gas agreement; 
-and in any other case 
-(d) so much of that deduction or income as the Commissioner General 
-considers is reasonable shall be taken to be derived from the designated 
-gas project. 
-s. 158B.  Income Tax 1959  
- 
- – 218 –  158B. CONVERSION OF PETROLEUM PROJECT TO DESIGNATED GAS 
-PROJECT. 
-219(1) A field that is part of a petroleum project shall, for all purposes of this 
-Act, become and be treated as a designated gas project or part of a designated gas project on the conversion date in respect of that field. 
-(2) The residual exploration expenditure and the undeducted balance of 
-allowable capital expenditure of a taxpayer in relation to a field that is converted to a designated gas project pursuant to Subsection (1) shall become allowable exploration expenditure and allowable capital expenditur e of the taxpayer in relation to that 
-designated gas project and shall be deduct ible in accordance with this Section. 
-(3) Subject to Subsection (4), in each ye ar of income, the deduction available to 
-a taxpayer in respect of residual exploration expenditure or allowable capital expenditure that becomes residual explorat ion or allowable capital expenditure in 
-relation to a designated gas project pursuant  to Subsection (2) shall be calculated on 
-the same basis as the deduction would have been calculated had the field in respect 
-of which the expenditure was originally incurred continued to be part of the petroleum project referred to in Subsection (1). 
-(4) In  the year  of in c ome in whic h th e conversion date occurs, the deduction 
-available to a taxpayer in respect of residual exploration expenditure or allowable 
-capital expenditure that becomes residual exploration expenditure or allowable 
-capital expenditure in relation to a designat ed gas project pursuant to Subsection (2) 
-shall be ascertained in accordance with the following formula: – 
-D = M/12 x AD 
-Where – 
-“D” = the allowable deduction available to  the taxpayer under this Section in 
-relation to the designated project for that year of income in respect of 
-such residual exploration expenditure or allowable capital expenditure; 
-“M” = the number of months from the conversion date to the end of the year of 
-income; 
-“AD”  = the allowable deduction that would have been available to the 
-taxpayer under this Section for that year of income in relation to such 
-residual exploration expenditure or allowable capital expenditure in the absence of this Subsection. 
-158C. ADDITIONAL PROVISIONS, ALLOWABLE EXPLORATION 
-EXPENDITURE. 
-(1)
-220 221The allowable exploration expenditure of a taxpayer in relation to a 
-designated gas project shall include – 
-                                         
-219 Section 158B Substituted by No. 22 of 2004, s. 39.  
-220 Section 158C Subsection (1) substituted by No. 22 of 2004, s. 40.  
-221 Section 158C Subsection (1) substituted by No. 22 of 2004, s. 40.  
-Income Tax 1959  s. 158C.
- 
- – 219 –  (a) expenditure by the taxpayer for exploration activities, wherever carried 
-out, which are certified (and to the ex tent to which there are so certified) 
-by the Departmental Head of the Department responsible for petroleum exploration to be for the purpose of delineating a petroleum deposit within a petroleum exploration lice nce referred to in Subparagraphs 
-155A(2)(i) and 155A(2)(ii) in relation to that designated gas project, but 
-excluding expenditure incurred in acquiring an interest in a petroleum 
-right; and 
-(b) expenditure which is incurred by the taxpayer for exploration activities 
-in the area of a petroleum exploration licence or development licence 
-adjacent to a petroleum exploration licence referred to in Subparagraphs 155A(2)(i) and 155A(2)(ii) in relation to that designated gas project where the exploration activities are certified (and to the extent to which they are so certified) by the Departmental Head of 
-Department responsible for petroleum exploration to be for the purpose 
-of proving or disproving the existence or extent of a commercially 
-exploitable petroleum pool which migh t be developed in a co-ordinated 
-development with a petroleum pools wholly or partly underlying such 
-petroleum exploration licence, but excluding expenditure incurred in 
-acquiring an interest in a petroleum right; and 
-(c) residual exploration expenditure of the taxpayer allocated to the 
-designated gas project under Subsections (2) or (3) respectively; and 
-(d) any other expenditure which is classified as allowable exploration 
-expenditure in relation to the designated gas project in the gas 
-agreement in respect of that designated gas project. 
-(2) Where, at a particular time– (a) a taxpayer or a related corpor ation has allowable exploration 
-expenditure incurred on or after 1 January 1980 in relation to the area 
-of a petroleum prospecting licence or a retention licence; and 
-(b) the petroleum prospecting licence or retention licence is surrendered or 
-cancelled or expires; or 
-(c) by application of Section 158B, the petroleum project becomes a 
-designated gas project, 
-the Commissioner General may at any time allocate so much of that allowable 
-exploration expenditure as was incurred within  20 years before the time of allocation 
-(including, for the avoidance of doubt, expenditure incurred before the commencement of this section) as the Commissioner General considers is reasonable to that designated gas project and upon su ch allocation that allowable exploration 
-expenditure shall become allowable exploration expenditure of the taxpayer (other 
-than for the purposes of Subdivision E) in relation to that designated gas project. 
-(3) Where, at a particular time– 
-s. 158D.  Income Tax 1959  
- 
- – 220 –  (a) a taxpayer ceases to have an interest in a designated gas project 
-consequent upon– 
-(i) the surrender, cancellation or e xpiry of a development licence or a 
-pipeline licence; or 
-(ii) the disposal by the taxpayer of the whole of its interest in the 
-designated gas project; or 
-(b) abandonment of the designated gas project occurs, 
-and immediately before such cessation, disposal or abandonment a taxpayer had 
-residual exploration expenditure in relation to that designated gas project, the 
-Commissioner General may at any time allocate that residual exploration 
-expenditure (other than any amount transferred by the taxpayer to another person 
-pursuant to Section 155L)– 
-(c) if the taxpayer or a related corporation has a beneficial interest in any 
-other designated gas project or petroleum project from which the 
-taxpayer or the related corporation is deriving assessable income from gas operations or assessable income from petroleum operations, to that 
-designated gas project or petroleum project or those designated gas 
-projects or petroleum projects, as the case may be, in such proportions 
-as the Commissioner General considers reasonable; or 
-(d) in any other case, to any designated gas project or petroleum project 
-carried on by the taxpayer or a related corporation pursuant to any 
-development licence issued within 20 years from the date of such cessation or abandonment, 
-and following the allocation that amount of residual exploration expenditure shall 
-become allowable exploration expenditure of the taxpayer or the related corporation, 
-as the case may be, in relation to the designated gas project or projects or petroleum 
-project or projects to which they were allocated (other than for the purposes of 
-Subdivision E), with effect from the date of allocation. 
-158D. ADDITIONAL ALLOWABLE CAPITAL EXPENDITURE. 
-(1) For the purposes of this Division additional allowable capital expenditure 
-of a taxpayer in relation to a designated gas project is expenditure of a capital nature incurred by the taxpayer in carrying on or fo r the purpose of gas operations as part of 
-that designated gas project including prelim inary expenditure of that type incurred 
-prior to the commencement of gas operations, together with (to the extent not 
-otherwise included in this definition or in Section 155D)– 
-(a) the undeducted balance of allowable capital expenditure as at the date 
-of conversion of any petroleum project that converts to become a 
-designated gas project, or part of a designated gas project pursuant to 
-Section 158B; and 
-Income Tax 1959  s. 158D.
- 
- – 221 –  (b) all expenditure, to the extent it is not included under (a) above,  
-classified as allowable capital expenditure for the designated gas project in the gas agreement in respect of that designated gas project; and 
-(c) expenditure which is incurred by the taxpayer for exploration activities, 
-wherever carried out, which are certified (and to the extent to which 
-they are so certified) by the Departmental Head of the Department responsible for petroleum exploration to be for the purpose of delineating a petroleum deposit with in a development licence included 
-in the designated gas project, but excluding expenditure incurred in 
-acquiring an interest in a petroleum right; and 
-(d)
-222 expenditure which is incurred by the taxpayer for exploration activities 
-in the area of a petroleum exploration licence or development licence adjacent to a development licence included in the designated gas project 
-where the exploration activities are ce rtified (and to the extent to which 
-they are certified) by the Departmental Head of the Department responsible for petroleum exploration to be for the purpose of proving or disproving the existence or extent of a commercially exploitable petroleum pool which might be develo ped in a co-ordinated development 
-with a petroleum pool or pools wholly or partly underlying such 
-development licence, but excluding expenditure incurred in acquiring an interest in a petroleum right; and 
-but does not include expenditure in relation to– 
-(e) ships and aircraft unless– 
-(i) specifically included as allowable capital expenditure of the 
-designated gas project by the terms of the applicable gas 
-agreement; and 
-(ii) all income attributable to their operation is not precluded from 
-being assessable income from gas operations by any law; or 
-(f) plant for use in the refining of petroleum or the products of petroleum, 
-unless such plant is for the purposes of an operation included in the 
-definition of gas operations; or 
-(2) Interest income derived by the taxpayer after the issue of the first 
-development licence included in the designated gas project and prior to the year of 
-income in which the date of commence ment of commercial operation of the 
-designated gas project occurred, shall be applied in reduction of allowable capital 
-expenditure and shall, to the extent it reduces capital expenditure, be deemed not to be assessable income. 
-(3) Where, at a particular time– (a) a taxpayer ceases to have an interest in a designated gas project 
-consequent upon– 
-                                         
-222 Section 158D Subsection (1) amended by No. 22 of 2004, s. 41.  
-s. 158E.  Income Tax 1959  
- 
- – 222 –  (i) the surrender, cancellation or expiry of a development licence or a 
-pipeline licence; or 
-(ii) the disposal by the taxpayer of the whole of its interest in the 
-designated gas project; or 
-(b) abandonment of a designated gas project occurs, 
-and immediately before such cessation, disposal or abandonment a taxpayer was 
-entitled to the benefit of undeducted amounts of allowable capital expenditure in relation to that designated gas project, the Commissioner General may at any time allocate those undeducted amounts of allo wable capital expenditure (other than any 
-amount transferred by the taxpayer to another person pursuant to Section 155C)– 
-(c) if the taxpayer or a related corporation has a beneficial interest in any 
-other designated gas project from which the taxpayer is deriving 
-assessable income from gas operations, to that designated gas project or 
-those designated gas projects, as the case may be, in such proportions as 
-the Commissioner General considers reasonable; or 
-(d) if the taxpayer or a related corporation has no beneficial interest in 
-another designated gas project but has a beneficial interest in any other 
-petroleum project from which the taxpay er or the related corporation, as 
-the case may be, is deriving assessable income from petroleum 
-operations, to that petroleum project or those petroleum projects, as the 
-case may be, in such proportions as the Commissioner General 
-considers reasonable; or 
-(e) in any other case, to any designated gas project or if no designated gas 
-project becomes available to any petroleum project carried on by the 
-taxpayer or by a related corporation pursuant to any development 
-licence issued within 20 years from the date of such cessation or 
-abandonment, 
-and following the allocation those undeducted amounts of allowable capital 
-expenditure shall become allowable capital expenditure of the taxpayer or of the 
-related corporation, as the case may be, in relation to the designated gas project or 
-projects or petroleum project or projects to which they were allocated (other than for 
-the purposes of Subdivision E), with effect from the date of allocation. 
-158E. OPERATING EXPENDITURE. 
-(1) Notwithstanding any other provision of this Act, the provisions of a gas 
-agreement applying to a designated gas project which govern the treatment for the 
-purposes of this Act of losses and outgoings or losses of previous years shall apply. 
-(2) Subject to Subsection (1 ), the provisions of the Act governing the treatment 
-of losses or outgoings or losses of previous years shall apply to a designated gas 
-project. 
-Income Tax 1959  s. 158F.
- 
- – 223 –  158F. RELATED CORPORATIONS. 
-(1) Where related corporations hold interests in the same designated gas 
-project, each shall lodge under this Act a separate return of its income derived from the designated gas project in a year of income. 
-(2) Where related corporations hold interests in the same designated gas 
-project, all of those related corporations  jointly may elect to have their taxable 
-income from gas operations determined in accordance with this section. 
-(3) An election under this section shall be made by a notice signed by or on 
-behalf of each such taxpayer and given to the Commissioner General on or before the 
-last day for the furnishing of the taxpayer’s return of income for the year of income to 
-which the election relates, or within such  further time as the Commissioner General 
-allows. 
-(4) Where an election is made under this section, each related corporation 
-shall provide to the Commissioner General wi th its return of income for the year of 
-income in question a consolidated statemen t of taxable income from gas operations 
-derived from the designated gas project, ca lculated as though all interests of the 
-related corporations in the designated gas project were held by a single taxpayer. 
-(5) Where a year of income in respect of which an election under this section is 
-made follows a year of income in respec t of which an election was not made, the 
-calculation shall bring to account all amount s which each of the related corporations 
-might return or claim, including amounts deductible as losses of previous years deductible pursuant to Section 101. 
-(6) The consolidated statement shall show– 
-(a) a reallocation to each individual taxpayer of all items making up the 
-consolidated calculation of taxable income from gas operations; and 
-(b) based on all amounts reallocated, a calculation of the taxable income 
-from gas operations of each individual taxpayer. 
-(7) The amounts allowable under Sections 155C, 155E, 155F and 155H as 
-calculated in the consolidated statement un der Subsection (4) shall be allocated back 
-to individual taxpayers amongst the related corporations under Subsection (6)(a) on a 
-reasonable basis, and the residual exploration expenditure and undeducted balance 
-of allowable capital expenditure of the individual taxpayers shall be reduced accordingly. 
-(8) Where the Commissioner General considers that the allocation referred to 
-in Subsection (7) is not reasonable he may adjust the allocation accordingly. 
-(9) Where the statement of taxable in come from gas operations of an 
-individual taxpayer ( “the transferor” ) prepared in accordance with Subsections (6) 
-and (7) shows a loss in respect of the year of income, that loss shall be allocated to 
-any other related corporation ( “the transferee” ) or corporations, to the extent that 
-such related corporations have taxable income from gas operations, and the amount 
-or amounts so allocated shall be treated as assessable income from gas operations of 
-s. 158G.  Income Tax 1959  
- 
- – 224 –  the transferor and an allowable deductio n from the assessable income from gas 
-operations of the transferee. 
-(10) Any payment made by one related corporation to another in consideration 
-of the allocation of a loss from one to th e other under Subsection (9) shall not be a 
-deduction from the assessable income of the payer nor assessable income of the 
-payee. 
-(11) Where an election has been made under this section, the taxable income 
-from gas operations of each individual taxpayer shall be calculated in accordance with this section, and the taxpayer  shall be assessed accordingly. 
-158G. PETROLEUM USED IN GAS OPERATIONS. 
-223This section applies equally to designated gas projects and petroleum used 
-in gas operations, as Section 157D applies to petroleum projects  and petroleum used 
-in petroleum operations and that Section shall  be read and construed for this 
-purpose as if it referred to designated gas project and gas operations. 
-158H. ADJUSTMENTS PURSUANT TO REDETERMINATIONS. 
-224This section applies equally to redeterminations in respect of designated gas 
-projects and gas operations, as Section 157E applies to redeterminations in respect of 
-petroleum projects and petroleum operatio ns and that Section shall be read and 
-construed for this purpose as if it referred to designated gas projects and gas operations. 
-158I. APPORTIONMENT OF INCOME AND EXPENDITURE. 
-225(1) In this section – 
-“pool”  means a porous and permeable under-ground formation containing an 
-individual and separate nature accumulation of producible 
-hydrocarbons consisting in part of oil and/or gas which is confined by 
-impermeable rock or water barriers and is characterised by a single natural pressure system, and is otherwise known as a reservoir. 
-(2) If a pool is discovered in a field, which is part of a designated gas project 
-and that pool does not exceed the prescribed ratio of gas production to oil production, 
-then income from the sale of petroleum produced from that pool shall be assessable income from petroleum operations. 
-(3) If a petroleum project converts to a designated gas project pursuant to 
-Section 158B and one or more of the fields in that petroleum project do not exceed the 
-prescribed ratio of gas production to oil production, then income from the sale of 
-petroleum produced from the field or those fields shall be assessable income from petroleum operations. 
-                                         
-223 Section 158G Substituted by No. 22 of 2004, s. 42.  
-224 Section 158H Substituted by No. 22 of 2004, s. 42.  
-225 Section 158I Substituted by No. 22 of 2004, s. 42.  
-Income Tax 1959  s. 159.
- 
- – 225 –  (4) Where, pursuant to Subsections (2) or (3), a taxpayer derives assessable 
-income from petroleum operations from a de signated gas project, the taxable income 
-from petroleum operations or gas operations, as the case may be, in respect of that designated gas project shall be determined as follows: – 
-(a) to the extent that deductions, including those for residual exploration 
-expenditure, allowable capital expenditure and operating expenditure 
-can be identified as relating specific ally to the derivation of assessable 
-income from petroleum operations, they shall be deductible against that petroleum income; and 
-(b) to the extent that deductions, including those for residual exploration 
-expenditure, allowable capital expenditure and operating expenditure can be identified as relating specific ally to the derivation of assessable 
-income from gas operations, they shall be deducted against assessable income from those gas operations; and 
-(c) the sun of all other deductions shall be apportioned between assessable 
-income from petroleum operations and assessable income from gas operations, in the same proporti on that assessable income from 
-petroleum operations and assessable income from gas operations bears 
-to the total sum of income derived by  the taxpayer from that designated 
-gas project in that year of income. 
-Subdivision E. – Additional Profits Tax. 
-159. APPLICATION. 
-This Subdivision provides for a tax by the name of additional profits tax which 
-applies to participants in a resource project. 
-159A. INTERPRETATION. 
-(1)
-226 In this Subdivision, unless the contrary intention appears– 
-227228 “accumulation rate X”  means – 
-(a) the rate of 15% per annum; or 
-(b) if the taxpayer makes an election under Subsection (5), the sum 
-of the percentage rate of inflation for the year of income in the 
-United States of America, as measured by the Producer Price 
-Index of the United States of America, plus 12%; 
-229“accumulation rate Y”  means – 
-(a) the rate of 20% per annum; or 
-                                         
-226 Section 159A Subsection (1) amended by No. 22 of 2004, s. 43; Subsection (1) amended by No. 22 of 2004, s. 43.  
-227 Section 159A Subsection (1) amended by No. 22 of 2004, s. 43; Subsection (1) amended by No. 22 of 2004, s. 43.  
-228 Section 159A Subsection (1) amended by No. 22 of 2004, s. 43.  
-229 Section 159A Subsection (1) amended by No. 22 of 2004, s. 43.  
-s. 159A.  Income Tax 1959  
- 
- – 226 –  (b) if the taxpayer makes an election under Subsection (5), the sum 
-of the percentage rate of inflation for the year of income in the United States of America, as measured by the Producer Price 
-Index of the United States of America, plus 17%; 
-“calculation X”  means the calculation required pursuant to Subsection 
-159B(1)(b) using the accumulation rate X; and 
-“calculation Y”  means the calculation required pursuant to Subsection 
-159B(1)(b) using the accumulation rate Y; and 
-“net project receipts”  in relation to a taxpayer and a year of income, means 
-the project receipts of the taxpayer for the resource project in the year of 
-income less the project deductions of the taxpayer for the resource project in the year of income (which may be a negative amount); 
-“old APT provisions”  means the provisions for an additional profits tax in 
-force until 31 December 2000, under the previous “Division 10 - 
-Subdivision D”, “Division 10A - Subdivision F” and “Division 10B - 
-Subdivision F”. 
-“project deductions”  of a taxpayer in relation to a resource project and to a 
-year of income, means the sum of all expenditure or liabilities actually incurred by the taxpayer in respect of  the resource project in the year of 
-income, including– 
-(a) expenditure incurred by the taxpayer in carrying on resource 
-operations as part of the resource project which is an allowable deduction under this Act (other than deductions allowable under Section 73 or 101, or for interest payable on moneys borrowed 
-other than interest paid or payable in respect of so much of the 
-indebtedness of the taxpayer as exists to fund the State’s accumulated liability, if any, to the taxpayer); and 
-(b) expenditure which is allowable capital expenditure in relation to 
-the project, other than expenditure allocated to the resource 
-project under Sections 157C(3) or 158D(3); and 
-(c)
-230 expenditure which becomes allowable exploration expenditure in 
-relation to the project, other than expenditure allocated to the resource project under Sections 155N or 158C(2) or (3); and 
-(d) expenditure incurred by the taxpayer on plant or articles in 
-respect of which the taxpayer made an election under Section 
-155F, other than any such amount that is otherwise included in 
-the project deductions of the taxpayer; and 
-(e) expenditure of the type referred to  in Paragraphs (a), (b), (c) and 
-(d), incurred by the taxpayer on behalf of the State, under an agreement between the State and the taxpayer relating to 
-                                         
-230 Section 159A Subsection (1) amended by No. 22 of 2004, s. 43.  
-Income Tax 1959  s. 159A.
- 
- – 227 –  resource operations carried on by the taxpayer as part of the 
-resource project, other than any such amount that is otherwise included as in the project deductions of the taxpayer; and 
-(f) royalties payable by the taxpayer on production of resources 
-which the State has agreed to forego in favour of the taxpayer to 
-meet the State’s accumulated liability (including related interest) 
-to the taxpayer under an agreement between the State and the taxpayer relating to the resource project; and 
-(g) interest incurred by the taxpayer in respect of so much of the 
-indebtedness of the taxpayer, if any, as exists to fund the State’s 
-accumulated liability to the taxpayer; and 
-(h) expenditure incurred by the taxpayer on– 
-(i) plant or articles or works or facilities or items in respect of 
-which a deduction has been allowed or is allowable to the 
-taxpayer under this Act in respect of the resource project; or 
-(ii) a resource right which forms part of the resource project or 
-from which any development licence which forms part of 
-the resource project was drawn; or 
-(iii) any resource information that related to the resource 
-project or to any resource right or petroleum retention 
-licence from which any resource development licence which 
-forms part of the resource project was drawn; or 
-(iv) any other interest in a resource project including goodwill 
-relating to the resource project or any part thereof, 
-other than any such amount that is otherwise included in the 
-project deductions of the taxpayer; and 
-(i) income tax (other than income tax deemed to have been paid 
-under Section 219C) paid during the year of income by the 
-taxpayer in respect of the taxpayer’s taxable income from 
-resource operations derived from the resource project; and 
-(j) any amount referred to in Se ctions 157E or 158G which is 
-payable by the taxpayer, other than any such amount that is otherwise included in the project deductions of the taxpayer; and 
-(k) expenditure incurred on prescribed infrastructure projects 
-approved under the provisions of Section 219C; and 
-(l) such other amounts that any resource agreement applying to the 
-resource project provides shall be included in the taxpayer’s 
-project deductions; and 
-s. 159A.  Income Tax 1959  
- 
- – 228 –  (m)231 for the purposes of calculation Y only, any additional profits tax 
-paid or payable pursuant to calculation X; 
-“project receipts”  of a taxpayer in relation to a resource project and to a year 
-of income, means the sum of all amounts or benefits receivable by the 
-taxpayer in respect of the resource project which accrue in the year of 
-income, including– 
-(a) the assessable income from resource operations derived by the 
-taxpayer in the year of income from the resource project; and 
-(b) the proceeds or benefits (calculated by reference to the applicable 
-price) derived by the taxpayer in the year of income from the sale 
-or disposal of resource products which the State has agreed to forego in favour of the taxpayer to meet the State’s accumulated liability (including related interest) to the taxpayer under an 
-agreement between the State and the taxpayer relating to the 
-resource project; and 
-(c) amounts derived by the taxpayer from the sale or disposal of– 
-(i) plant or articles or works or facilities or items in respect of 
-which a deduction has been allowed or is allowable to the 
-taxpayer under this Act in respect of the resource project; 
-or 
-(ii) a resource right which forms part of the resource project or 
-from which any resource deve lopment licence which forms 
-part of the resource project was drawn; or 
-(iii) any resource information that related to the resource 
-project or to any resource development licence from which 
-any resource development licence which forms part of the 
-resource project was drawn; or 
-(iv) any other interest in a resource project including goodwill 
-relating to the resource project or any part thereof, 
-other than any such amount that is  otherwise included in the project 
-receipts of the taxpayer; and 
-(d) any amount recovered by the taxpayer through the recoupment 
-by the taxpayer of expenditure of a capital nature in respect of 
-which a deduction has been allowed or is allowable to the 
-taxpayer under this Act in respect of the resource project, other 
-than any such amount that is ot herwise included in the project 
-receipts of the taxpayer; and 
-(e) any other amounts derived by the taxpayer in relation to the 
-resource project, other than any such amount that is otherwise 
-included in the project receipts of the taxpayer; and 
-                                         
-231 Section 159A Subsection (1) amended by No. 22 of 2004, s. 43.  
-Income Tax 1959  s. 159A.
- 
- – 229 –  (f) any amount referred to in Sectio ns 157E or 158G receivable by 
-the taxpayer and which is not ot herwise included in the project 
-receipts of the taxpayer; and 
-(g) such other amounts that any resource agreement applying to the 
-resource project provides shall be included in the taxpayer’s 
-project receipts; 
-“uplift commencement date”  means, in respect of a taxpayer, the later of– 
-(a) the date of the grant or last extension, whichever is later, of the 
-resource right from which the resource project was drawn; or 
-(b) the date upon which the taxpayer first obtained an interest in the 
-resource project or a petroleum right held by the taxpayer first 
-became part of the resource project, as the case may be. 
-(2) Where a taxpayer carries on resource operations under the resource project 
-in conjunction with any other resource pr oject or other activity, this Subdivision 
-applies, except to the extent to which a cont rary intention appears, in relation to the 
-operations of the taxpayer on and in connection with each of the resource projects as 
-if it were the only resource project under which the taxpayer carried on resource 
-operations. 
-(3) For the purposes of the application, by virtue of Subsection (2), of this 
-Subdivision in relation to a taxpayer in relation to a resource project– 
-(a) any thing relating exclusively to any other resource project shall be 
-disregarded; and 
-(b) amounts of expenditure (including expenditure on plant for use in 
-operations on the resource project and also on one or more other 
-resource projects or other activity) or other amounts to which Paragraph 
-(a) does not apply shall, where the manner of apportionment of such 
-expenditure is specified in a resour ce agreement, be apportioned in 
-accordance with that agreement, and in any other case shall be 
-apportioned in such manner as the Commissioner General agrees is 
-reasonable. 
-(4) Where the accumulated value of net project receipts of a taxpayer as 
-determined under Section 159B in respect of a resource project in respect of a year of income is a positive amount, that amount is the amount of the taxable additional 
-profits from resource operations of the taxpayer derived from the resource project in 
-the year of income. 
-(5)
-232 233A taxpayer who carries on resource operations may, on or before the 
-date of the first lodgement of a tax return by  the taxpayer in relation to that resource 
-project, elect, by notice in writing to the Commissioner General, to have 
-accumulation rate X and accumulation rate Y determined in accordance with 
-paragraph (b) of the definitions of “accumul ation rate X” and “accumulation rate Y” 
-                                         
-232 Section 159A Subsection (5) inserted by No. 60 of 2006, s. 4.  
-233 Section 159A Subsection (5) inserted by No. 60 of 2006, s. 4.  
-s. 159B.  Income Tax 1959  
- 
- – 230 –  in Subsection (1), and the election once made shall apply to all net cash receipts from 
-the resource project in that year of in come and all subsequent years of income. 
-159B. ACCUMULATED VALUE OF NET PROJECT RECEIPTS. 
-(1) Subject to Section 159F, for the purposes of this section the accumulated 
-value of net project receipts of a taxpayer in respect of a resource project is– 
-(a)234 for resource projects – 
-(i) in existence on 31 December 2000, the accumulated value of net 
-project receipts calculated under the old APT provisions, which 
-shall, for those resource projects which on that date were subject 
-to additional profits tax, be th e accumulated value of net project 
-receipts been subject to the provisions of the previous Division 10 – Subdivision D, as in force until 31 December 2000; and 
-(ii) other than those referred to in Paragraph (i), in respect of the 
-year in which the uplift commencement date of the taxpayer 
-occurs and all proceeding years of income – the sum of the net 
-project receipts for the year of income plus the net project receipts 
-for all preceding years of income; 
-(b)  i n  r e s p e c t  o f  e a c h  y e a r  o f  i n c o m e  f o l l o w i n g ,  t h e r e  s h a l l  b e  t w o  
-calculations, herein referred to as calculation X, using accumulation rate X and calculation Y, using accumulation rate Y, yielding two amounts calculated separately in accordance with the formula– 
-(A (100% + R) + B) x F/E 
-where– 
-“A” = the accumulated value of net project receipts at the end of the 
-preceding year of income; and 
-“B” = the net project receipts of the ye ar of income in respect of which 
-the assessment is to be made; and 
-“R” = the accumulation rate X; or the accumulation rate Y; as the case 
-may be; and 
-“E” = the mean of the average of the daily published buying and selling 
-rates of Papua New Guinea currency against the currency of the 
-United States of America during the year of income immediately 
-preceding the year for which the calculation is being made (expressed in terms of kina per United States dollar); and 
-“F” = the mean of the average of the daily published buying and selling 
-rates of Papua New Guinea currency against the currency of the 
-United States of America during the year of income for which the 
-                                         
-234 Section 159B Subsection (1) amended by No. 22 of 2004, s. 44.  
-Income Tax 1959  s. 159C.
- 
- – 231 –  calculation is being made (expressed in terms of kina per United 
-States dollar), 
-provided that where the taxpayer prepares its tax return in United States dollars 
-F/E shall be equal to 1. 
-(2) For the purposes of Subsection (1)– 
-(a)  “daily published buying and selling rates”  means the buying and 
-selling rates from time to time published by the Bank of Papua New Guinea, or such other buying and selling rates as may from time to time be published and recognised by the State as the official buying and 
-selling rate; and 
-(b) in calculating the mean of the average of the daily published buying and 
-selling rates, the average of the buying and selling rates applying on 
-each day on which the Bank of Papua New Guinea is open to the public 
-for business transactions shall be aggregated and the results divided by 
-that same number of days. 
-(3) Where– 
-(a)
-235 pursuant to calculation X an amount of additional profits tax is paid or 
-payable by a taxpayer in respect of a year of income in relation to a 
-resource project, for the purposes of calculation X the amount of the 
-accumulated value of net project receip ts of the taxpayer in respect of 
-the resource project at the end of the year of income shall be deemed to 
-be zero; and 
-(b)236 pursuant to calculation Y an amount of additional profits tax is paid or 
-payable by a taxpayer in respect of a year of income in relation to a 
-resource project, for the purposes of calculation Y the amount of the 
-accumulated value of net project receip ts of the taxpayer in respect of 
-the resource project at the end of the year of income shall be deemed to 
-be zero. 
-159C. LIABILITY FOR ADDITIONAL PROFITS TAX. 
-(1) A taxpayer who derives an amount of taxable additional profits from a 
-resource project in a year of income is li able to pay additional profits tax on that 
-amount at the rate of– 
-(a) where such taxable additional profits arise as a result of calculation X, 
-20%; and 
-(b) where such taxable additional profits arise as a result of calculation Y, 
-25%. 
-                                         
-235 Section 159B Subsection (3) amended by No. 22 of 2004, s. 44.  
-236 Section 159B Subsection (3) amended by No. 22 of 2004, s. 44.  
-s. 159D.  Income Tax 1959  
- 
- – 232 –  (2) Tax payable by a taxpayer in accordance with this section is payable 
-separately in respect of calculation X and calculation Y and is in addition to any 
-other tax payable by the taxpayer under this Act. 
-159D. RELATED CORPORATIONS. 
-(1) Subject to Subsection (2), where rela ted corporations hold interests in the 
-same resource project, their liability to a dditional profits tax under calculation X and 
-calculation Y shall be determined in accordance with this section. 
-(2) All of the related corporations having  interests in the same resource project 
-may elect, by written notice to the Commissioner General signed by or on behalf of 
-all of them, that their liability to additional profits tax shall not be determined in 
-accordance with this section, in which case the accumulated value of net project 
-receipts in the year of income in respect of which the election was made and all subsequent years of income shall be calc ulated separately for each taxpayer and 
-liability to additional profits tax shall be assessed for each taxpayer in accordance 
-with Section 159C. 
-(3) If this section applies, for each year of income the accumulated value of net 
-project receipts of each related corporation shall be added together. 
-(4) If the sum of the accumulated value of net project receipts calculated under 
-Subsection (3) is a negative number, then notwithstanding Section 159C none of the 
-related corporations shall have a liability to additional profits tax in respect of that 
-year of income. 
-(5) If the sum of the accumulated value of net project receipts calculated under 
-Subsection (3) is a positive amount, then– 
-(a)
-237 that amount is the amount of th e taxable additional profits from 
-resource operations of the related corporations for the purposes of this 
-Act derived from the resource project in the year of income; and 
-(b) the related corporations are jointly and severally liable to pay additional 
-profits tax on that amount at th e rate declared by the Act; and 
-(c) the liability in Paragraph (b) shall be allocated to the individual 
-taxpayers comprising the related corporations on such reasonable basis 
-as may be jointly notified to the Commissioner General by the related 
-corporations; and 
-(d) if the Commissioner General considers that the allocation referred to in 
-Paragraph (c) is not reasonable he may adjust the allocation 
-accordingly, and if no such notice  is given the Commissioner General 
-may allocate the liability on such basis as he sees fit; and 
-(e) the amount of the accumulated valu e of net project receipts of each 
-taxpayer comprising the related corporations in respect of the resource 
-project at the end of the year of income shall be deemed to be zero for 
-                                         
-237 Section 159D Subsection (5) amended by No. 22 of 2004, s. 45.  
-Income Tax 1959  s. 159E.
- 
- – 233 –  the purpose of calculating the accumulated value of net project receipts 
-in respect of all subsequent years of income. 
-159E. TRANSFER BETWEEN RELATED CORPORATIONS. 
-Where the whole of a taxpayer’s interest in a resource project is transferred by 
-the taxpayer to a related corporation, the transferee shall be deemed, for the 
-purposes of this Subdivision, to have the same project receipts and project deductions 
-in respect of the interest transferred as the transferor had immediately prior to the 
-transfer. 
-159F. CONSEQUENCES OF A PETROL EUM PROJECT CONVERTING TO A 
-GAS PROJECT. 
-Where, pursuant to the provisions of Section 158B a petroleum project 
-becomes a designated gas project, the following consequences shall ensue:– 
-(a)238 on the date of the conversion, the accumulated value of net project 
-receipts on that date of that petroleum project shall be set at zero; and 
-(b)239 subject to Subsection (c), the accumulated value of net project receipts 
-for the designated gas project shall be the cost of project deductions, as 
-defined in Section 159A, insofar as the Departmental Head of the 
-Department responsible for petroleum certifies that they are costs 
-which were incurred for the purpose of converting the petroleum project 
-from petroleum production to gas production and which, for the 
-avoidance of doubt, may include such costs incurred prior to the 
-conversion date; and 
-(c)240 on the date Petroleum Development Licence No. 1 ( “PDL1” ) becomes 
-part of a designated gas project, the accumulated value of net project receipts of a taxpayer in that designated gas project who had an interest 
-in PDL1 shall include that taxpayer s accumulated value of net project 
-receipts of PDL1 on that date as ca lculated under the the provisions in 
-force until 31 December 2000, until that date and as calculated under 
-the provisions in force from 1 Janu ary 2001 subsequent to that date. 
-Subdivision F. – Mining Levy. 
-160. MINING LEVY. 
-241(1) Subject to this Act, a tax by the name of mining levy is imposed on every 
-person engaged in mining operations carried on in Papua New Guinea who, on 31st 
-December 2000, held a mining developmen t licence and the amount payable shall, 
-                                         
-238 Section 159F Amended by No. 22 of 2004, s. 46.  
-239 Section 159F Amended by No. 22 of 2004, s. 46.  
-240 Section 159F Amended by No. 22 of 2004, s. 46.  
-241 Section 160 Substituted by No. 59 of 2006, s. 1.  
-s. 160A.  Income Tax 1959  
- 
- – 234 –  subject to Subsection (2), be calculated in accordance with the following formula:– 
-Where– 
-“C” = Amount of customs and excise duties payable at the rates in force as on 
-30 June 1999 on the value of goods of any kind imported by the taxpayer during the month under consideration; and 
-“Y” = Amount of customs and excise duties payable at the rates effective on 
-the date of importation of the goods on the value of goods imported by the taxpayer during the month under consideration; and 
-“A” = Total value of all purchases made by the taxpayer during the month 
-under consideration as reduced by the value of goods imported during 
-the month under consideration; and 
-“E” = Amount of customs and excise duti es and Provincial sales tax payable on 
-total value of all purchases made as reduced by the value of goods 
-imported by the taxpayer in the cale ndar year 1998 at the rates in force 
-in 1998; and 
-“F” = Total value of all purchases made by the taxpayer in the calendar year 
-1998 as reduced by the value of the goods imported during that year; 
-and 
-“G” = Amount of customs and excise duti es and Provincial sales tax payable on 
-total value of all purchases made as reduced by the value of goods 
-imported by the taxpayer in the cale ndar year 1998 at the rates in force 
-during the month under consideration. 
-(2) The mining levy calculated under Subsection (1) shall be reduced as 
-follows: – 
-(a) for imports and purchases during the calender year 2004, by 30%; and 
-(b) for imports and purchases during the calender year 2005, by 40%; and 
-(c) for imports and purchases during the calender year 2006, by 55%; and 
-(d) for imports and purchases during the calender year 2007, by 75%; and 
-(e) for imports and purchases during the calender year 2008 and for all 
-subsequent years, by 100%. 
-160A. PAYMENT OF MINING LEVY. 
-Every person liable to pay mining levy shall compute the amount of mining 
-levy due for the month and– 
-(a) pay that levy within 21 days after the end of the month to which it 
-relates; and 
-(b) furnish to the Commissioner General a remittance advice in the form 
-authorized by the Commissioner General, signed by or on behalf of the 
-taxpayer. 
-Income Tax 1959  s. 160B.
- 
- – 235 –  Penalty: 242For a breach of this section, a fine of not less than K500.00 and not 
-exceeding K5,000.00 or imprisonme nt for a term not exceeding six 
-months. 
-160B. NOTICE OF ASSESSMENT. 
-Where a taxpayer is liable to pay mining levy under this Subdivision and the 
-mining levy due has either not been paid or the amount paid is less than the amount 
-payable, the Commissioner General shall give  to it notice of the assessment and it 
-shall forthwith pay the amount of mining levy outstanding. 
-160C. AMENDMENT OF ASSESSMENT. 
-The Commissioner General may, at any time amend an assessment by making 
-such alterations in, or additions to, th e assessment as he thinks necessary, 
-notwithstanding that tax may have been paid in respect of the assessment. 
-160D. DEDUCTION OF LEVY. 
-The amount of mining levy payable sh all be an allowable deduction from 
-assessable income under Section 68 of this Act. 
-Subdivision G. – Tax Credits for Ro yalty and Development Levy paid. 
-161. INTERPRETATION. 
-243For the purposes of this subdivision, unless the contrary intention appears – 
-“development levy”  means development levy payable pursuant to Section 
-160 of the Oil and Gas Act 1998 ; 
-“royalty”  means royalty payable pursuant to Section 159 of the Oil and Gas 
-Act 1998 ; 
-“wellhead value”  means the wellhead value of petroleum and/or gas as 
-prescribed under the provisions of Section 159 of the Oil and Gas Act 
-1998 . 
-161A. TAX CREDIT ALLOWABLE. 
-244(1) Where the total of royalty and development levy payable by a petroleum 
-or designated gas project for a year of income exceeds 2% of the wellhead value of petroleum and/or gas sales during that year, the amount of the excess is deemed to be income tax paid in respect of that year of income. 
-(2) If in any year the total of income tax deemed to be paid under this 
-Subsection and Subsection (1) exceeds the am ount of income tax payable in respect of 
-                                         
-242 Section 160A Amended by No. 22 of 2004, s. 47.  
-243 Section 161 of Division 10 of Part  III Inserted by No. 60 of 2006, s. 5.  
-244 Section 161A of Division 10 of Part III Inserted by No. 60 of 2006, s. 5.  
-s. 166.  Income Tax 1959  
- 
- – 236 –  that year, the amount of the excess shall be  deemed to be income tax paid in respect 
-of the next succeeding year of income. 
-Division 11. 
-Timber Operations. 
-166. DEFINITIONS. 
-(1) In this Division– 
-“access road”  means a road (including a bridge, culvert or similar work 
-forming part of the road) constructed primarily and principally for the 
-purpose of providing access to an area so as to enable– 
-(a) the planting or tending of trees in the area; or 
-(b) the removal from the area of timber felled in the area; 
-“expenditure”  means net expenditure after taking into account any bounty or 
-subsidy received in or in relation to the carrying on of timber operations 
-and any rebates or returns in respect of such expenditure; 
-“housing and welfare”  in relation to a taxpayer means– 
-(a) residential accommodation provided by the taxpayer at, or at a 
-place adjacent to, the site of timb er operations carried on by the 
-taxpayer, being accommodation provided for the use of employees 
-of the taxpayer employed for the purposes of the operations of the 
-taxpayer on that site or operations of the taxpayer connected with 
-those operations or for the use of dependants of such employees; 
-and 
-(b) residential accommodation provided by the taxpayer at, or at a 
-place adjacent to, the site of timb er operations carried on by the 
-taxpayer being accommodation provided for use of employees of the State or of a public authority under any agreement with or 
-requirement of the State or for the use of dependants of such 
-employees; and 
-(c) health, educational, law and order, recreational, fire fighting, civil 
-administration or other similar facilities, or facilities for the provision of meals provided by the taxpayer at, or at a place 
-adjacent to, the site of timber operations carried on by the 
-taxpayer being facilities that– 
-(i) are provided principally for the welfare of such employees 
-or of dependants of such employees; and 
-(ii) are not conducted for the pu rpose of profit making by the 
-taxpayer or any other person, and includes works carried 
-out directly in connection with such accommodation or facilities including works for th e provision of water, light, 
-power, access or communications; 
-Income Tax 1959  s. 166.
- 
- – 237 –  “the Income Tax Act 1959-1973”  includes the Income Tax Act 1959 , as 
-amended by any Act up to and including Act No 65 of 1973; 
-“port”  includes any place at which ships ar e able to be loaded or unloaded and 
-includes any wharf or other facility for ships where the construction of 
-such facilities was primarily and principally for the purpose of primary 
-processing of timber; 
-“primary processing of timber”  means– 
-(a) the planting or tending of trees for felling; or 
-(b) the felling of standing timber; or 
-(c) the removal of felled timber; or 
-(d) the sawing of felled timber at a sawmill; or 
-(e) the preservation of sawn timber  by a process, approved by the 
-Managing Director of the Papua New Guinea Forestry Authority, 
-at a sawmill; or 
-(f) the planing, shaping and moulding of sawn timber at a sawmill; 
-or 
-(g) the processing of timber for veneer, plywood, woodchips or other 
-primary timber products; 
-“structural improvements”  means structural improvements used primarily 
-and principally for the purpose of the carrying out of primary processing of timber and constructed on or ad jacent to land used primarily and 
-principally for that purpose; 
-“timber operations”  means– 
-(a) the planting or tending of trees for felling; or 
-(b) the felling of standing timber; or 
-(c) the removal of felled timber; or 
-(d) the milling or other processing of felled timber. 
-(2) A reference in this Division to a deduction or deductions allowed or 
-allowable under this Division (not including a reference to a deduction or deductions allowed or allowable under a specified provision of this Division) shall, unless the contrary intention appears, be read as including a reference to a deduction, or 
-deductions allowed or allowable under Division III.11 of the Income Tax Act 1959 -
-1973. 
-(3) In this Division, the reference to a year of income includes a reference to an 
-accounting period adopted in the place of that year of income in accordance with 
-Section 12A. 
-(4) Where a taxpayer carries on or carried on timber operations on two or more 
-timber leases, this Division shall be constr ued as applying to the operations of that 
-taxpayer on and in connection with each of those timber leases as if it were the only 
-s. 167.  Income Tax 1959  
- 
- – 238 –  timber lease on which the taxpayer carries on or carried on timber operations, and, 
-for that purpose, amounts of expenditure or other amounts shall be apportioned in 
-such manner as is reasonable. 
-167. DEDUCTION OF EXPENDITURE. 
-(1) Where a person, on or after 1 July 1946, in connection with the carrying on 
-by him of timber operations in Papua New Guinea for the purpose of gaining or 
-producing– 
-(a) assessable income; or 
-(b) income that would, if this Act had commenced to have effect on that 
-date and had applied to income derived on or after that date and before 
-the first year of income to which this Act applies, have been assessable 
-income, 
-has incurred expenditure of a capital natu re on an access road, port, housing and 
-welfare or structural improvements (not being expenditure in respect of which a 
-deduction has been allowed or is allowable under a provision of this Act, other than a 
-provision of this Division, or which has been or is taken into account in ascertaining 
-the amount of an allowable deduction under such a provision), an amount 
-ascertained in accordance with this section is an allowable deduction in respect of that expenditure. 
-(2) The deduction allowable is the amount ascertained by dividing the residual 
-capital expenditure, as at the end of the year of income, ascertained in accordance 
-with the succeeding provisions of this section, by– 
-(a) a number equal to the number of whole years, as at the end of the year 
-of income, in the estimated period during which the access road, port, housing and welfare or structural improvements, as the case may be, 
-will be used for the purpose for which it or they was or were primarily 
-and principally constructed; or 
-(b) 15, 
-whichever number is the less. 
-(3) For the purposes of this Division, but subject to Subsection (4), the residual 
-capital expenditure shall be ascertained by deducting from the amount of expenditure specified in Subsection (1)– 
-(a) any part of that expenditure that ha s been allowed or is allowable as a 
-deduction under this section from the assessable income of a year of 
-income preceding the year of income; and 
-(b) any part of that expenditure that was incurred on– 
-(i) property that has been disposed of or destroyed; or 
-(ii) property the use of which by the taxpayer for the purpose for 
-which the access road, port, housing and welfare or structural 
-Income Tax 1959  s. 167A.
- 
- – 239 –  improvements, as the case may be, was or were primarily and 
-principally constructed has been otherwise terminated, 
-and has not been allowed and is not allowable as a 
-deduction under this section from the assessable income of any year of income that ended before the year of income in 
-which the disposal, destruction or termination of use took 
-place; and 
-(c) any part of that expenditure that wo uld be required to be deducted by 
-virtue of either of the last two preceding paragraphs if this Act had 
-commenced to have effect on 1 July 1946, and had applied to income of 
-the year commencing on that date and of each subsequent year before the first year of income to which this Act applies; and 
-(d)
-245 [Repealed .] 
-(4) Where a property referred to in Subs ection (3)(b)(ii) again comes into use 
-for the purpose for which the access road, housing and welfare or structural 
-improvements, as the case may be, was or were primarily and principally 
-constructed, the residual capital expenditure shall be deemed to be increased by so 
-much of the expenditure on that property as the Commissioner General determines. 
-(5)246 [Repealed .] 
-167A. ELECTION THAT DEDUCTION NOT BE MADE. 
-A taxpayer may elect that no deduction shall be allowed under this Division in 
-respect of expenditure on housing and welfare and on structural improvements specified in the election incurred in the year of income specified in the election or in any subsequent year, and where such an elec tion has been made no such deduction is 
-allowable. 
-168. DISPOSAL, DESTRUCTION OR TERMINATION OF USE OF 
-PROPERTY. 
-(1) This section applies where deductions have been allowed or are allowable 
-under Section 167 in respect of expenditure of a capital nature on an access road, 
-port, housing and welfare or structural im provements and in the year of income, 
-property on which any of that expenditur e was incurred has been disposed of or 
-destroyed, or the use by the taxpayer of that property for the purpose for which the 
-access road, port, housing and welfare or structural improvements, as the case may 
-be, was or were primarily and principally constructed has been otherwise 
-terminated. 
-(2) Where– 
-                                         
-245 Section 167(3)(d) repealed by No 22 of 1980.  
-246 Section 167(5) repealed by No 50 of 1979.  
-s. 168.  Income Tax 1959  
- 
- – 240 –  (a) the consideration receivable in respect of the disposal or destruction of 
-the property; or 
-(b) in the case of other termination of the use of the property, the value of 
-the property at the date of the termination of use, 
-exceeds the portion of the residual capital expenditure that, at the time of the 
-disposal, destruction or termination of use, is attributable to expenditure on the property, so much of the amount of the ex cess as does not exceed the sum of the 
-deductions allowed or allowable under Sect ion 167 in respect of expenditure on the 
-property so disposed of or destroyed, or the use of which has been so terminated, 
-shall be included in the assessable income. 
-(3) Where the portion of the residual ca pital expenditure that, at the time of 
-the disposal, destruction or termination of use of the property, is attributable to 
-expenditure on the property exceeds– 
-(a) the consideration receivable in respect of the disposal or destruction of 
-the property; or 
-(b) in the case of other termination of the use of the property, the value of 
-the property at the date of the termination of use, 
-the amount of the excess is an allowable deduction. 
-(4) In this section, “the consideration receivable in respect of the 
-disposal or destruction”  means– 
-(a) in the case of a sale of the property– 
-(i) where the Commissioner General is  satisfied that the sale price is 
-fair and reasonable–the sale price less the expenses of the sale of 
-the property; or 
-(ii) where the Commissioner General is not so satisfied–such amount 
-as, in his opinion, is fair and reasonable; and 
-(b) in the case of destruction of the property–the amount or value received 
-or receivable under a policy of insurance or otherwise in respect of the 
-destruction; and 
-(c) in the case where the property is sold with other property and no 
-separate value is allocated to the property–the amount determined by 
-the Commissioner General; and 
-(d) in the case where the property is disposed of otherwise than by sale–the 
-value, if any, of the property at the date of disposal, 
-but does not include an amount that is incl uded, or will, when received, be included, 
-in the assessable income of any year of in come under Division 4 of this Part or 
-Section 47A. 
-Income Tax 1959  s. 169.
- 
- – 241 –  169. ACQUISITION OF PROPERTY. 
-(1) Where a person has purchased property from another person carrying on 
-timber operations for the purpose of gainin g or producing assessable income, so much 
-(if any) of the purchase price as exceeds the sum of– 
-(a) the amount that, if the property had not been sold, would have been, at 
-the end of the year of income in which the sale took place, the portion of 
-the residual capital expenditure of the vendor attributable to expenditure on that property; and 
-(b) any part of the purchase price that is included in the assessable income 
-of the vendor in pursuance of Section 168(2), 
-shall not, for the purposes of this Divisi on, be included in the expenditure of the 
-purchaser on that property. 
-(2) This section does not apply where th e Commissioner General is of opinion 
-that the circumstances are such that it should not apply. 
-170. TIMBER FELLED UPON ACQUIRED LAND OR UNDER RIGHT. 
-Where– 
-(a) a taxpayer has acquired– 
-(i) land carrying standing timber, and part of the price paid for the 
-land is attributable to that timber; or 
-(ii) a right to fell standing timber; and 
-(b) during the year of income, the whole or a part of the timber is felled– 
-(i) for sale, or for use in manufacture, by the taxpayer for the 
-purpose of producing assessable income; or 
-(ii) in pursuance of a right to fell timber granted by the taxpayer to 
-another person in consideration of payments to be made to the taxpayer as or by way of royalty, 
-so much of that part of the price so paid by the taxpayer to acquire the land, or so 
-much of the amount paid by him to acquir e the right, as the case may be, as is 
-attributable to the timber felled during the year is an allowable deduction. 
-170A. ELECTIONS. 
-An election under Section 167A– (a) shall be made in writing signed by  or on behalf of the taxpayer; and 
-(b) shall be delivered to the Commissioner General on or before the last day 
-for the furnishing of the return of income for the year of income 
-specified in the election, or within such further period as the 
-Commissioner General allows. 
-s. 170B.  Income Tax 1959  
- 
- – 242 –  170B. DEDUCTIONS NOT ALLOWABLE UNDER OTHER PROVISIONS. 
-(1) When the whole or a part of expendit ure on ports or housing and welfare or 
-on structural improvements has been allowed or is allowable as a deduction under this Division, that expenditure is not an allowable deduction, and shall not be taken into account in ascertaining the amount of an allowable deduction, under any 
-provision of this Act other than a provision of this Division. 
-(2) Subsection (1) does not apply in rela tion to the residual capital expenditure 
-on any structural improvements after the use of those improvements for the purposes for which they were primarily and principally constructed has terminated and the 
-improvements have come into use for the purpose of producing assessable income 
-otherwise than by the carrying out of  the primary processing of timber. 
-Division 12. 
-Industrial Property. 
-171. DEFINITIONS. 
-(1) In this Division, unless the contrary intention appears– 
-“the owner” , in relation to a unit of industrial property, means the person 
-who possesses the rights in respect of that unit of industrial property, 
-“unit of industrial property”  means rights possessed by a person as– 
-(a) the grantee or proprietor of a patent for an invention granted in 
-Papua New Guinea; or 
-(b) the owner of a copyright subsisting in Papua New Guinea; or 
-(c) the owner of a design registered in Papua New Guinea; or 
-(d) a licensee under such a patent, copyright or design, 
-and includes equitable rights in respect of such a patent, copyright or 
-design or in respect of a licence under such a patent, copyright or 
-design. 
-(2) A reference in this Division to expenditure of a capital nature does not 
-include a reference to expenditure in respect of which a deduction has been allowed 
-or is allowable under a provision of this Act, other than a provision of this Division, 
-or which has been or is taken into account in ascertaining the amount of an allowable 
-deduction under such a provision. 
-172. APPLICATION. 
-(1) This Division applies to the owner of a unit of industrial property who– (a) became the owner of the unit by reason– 
-(i) of being the inventor of an invention and being granted a patent 
-for that invention; or 
-Income Tax 1959  s. 173.
- 
- – 243 –  (ii) of being the first owner of the copyright to which the unit relates; 
-or 
-(iii) of being the author of the de sign to which the unit relates and 
-obtaining the registration of that design, 
-and, before the unit came into existence, incurred 
-expenditure of a capital nature directly in relation to 
-devising the invention, prod ucing the work in which the 
-copyright subsists or producing the design, as the case may be; or 
-(b) incurred expenditure of a capital natu re on the purchase of the unit of 
-industrial property; or 
-(c) acquired the unit of industrial prop erty by virtue of the disposal, in 
-whole or in part and otherwise than for valuable consideration, of a unit 
-of industrial property by the owner of  that last-mentioned unit in a case 
-where a deduction under this Division in respect of that unit has been 
-allowed or is allowable in an assessment in respect of income of that 
-last-mentioned owner or would have be en so allowable if that unit, or 
-the invention, work or design to which that unit relates, had been used 
-by that owner for the purpose of producing assessable income, 
-and has used the unit of industrial property of which he is the owner, or the 
-invention, work or design to which that unit relates– 
-(d) in the year of income or a previous year of income for the purpose of 
-producing assessable income; or 
-(e) in a year preceding the first year of income to which this Act applies for 
-the purpose of producing income that would, if this Act had commenced 
-to have effect at the commencement of that year and had applied to 
-income of that year, have been assessable income. 
-(2) Where the owner of a unit of industrial property– (a) became the owner of the unit by reason of being granted a patent for an 
-invention as the assignee of the inventor or by reason of obtaining the 
-registration of a design as the assignee of the author of the design; and 
-(b) incurred expenditure of a capital nature in obtaining the assignment, 
-he shall, for the purposes of this Division, be deemed to have incurred that 
-expenditure on the purchase of the unit of industrial property. 
-173. ANNUAL DEDUCTIONS. 
-(1) Where, at anytime during the year of income, a taxpayer is the owner of a 
-unit of industrial property to whom this Division applies, an amount equal to the 
-residual value of the unit in relation to the taxpayer as at the end of the year of income divided by a number equal to the number of whole years in the effective life of 
-s. 174.  Income Tax 1959  
- 
- – 244 –  the unit in relation to the taxpayer as at the commencement of the year of income is, 
-subject to this Act, an allowable deduction in respect of the unit. 
-(2) Where the deduction allowable under Subsection (1) would, but for this 
-subsection, be less than K100.00, the deduction allowable is K100.00, or the amount of the residual value referred to in Subsection (1), whichever is the less. 
-(3) Where the owner of a unit of industrial property ceases to be the owner at 
-any time before the expiration of the effect ive life of the unit in relation to him, a 
-deduction under this section in respect of the unit is not allowable in the assessment 
-in respect of his income of the year of income in which he so ceased to be the owner. 
-174. DEDUCTIONS ON THE DISPOSAL OR LAPSE OF A UNIT OF 
-INDUSTRIAL PROPERTY. 
-(1) Where, at any time during the year of income, a taxpayer who is the owner 
-of a unit of industrial property to whom th is Division applies disposes of the unit in 
-whole and the amount of the consideration receivable in respect of the disposal is less 
-than the residual value of the unit in relati on to him at that ti me, the amount of the 
-residual value, less the amount of the consideration, is an allowable deduction. 
-(2) Where– 
-(a) a unit of industrial property owned by a taxpayer who is an owner to 
-whom this Division applies ceases to exist at any time during the year of 
-income (being a time before the expiration of the effective life of the unit 
-in relation to the taxpayer) by reason  of the patent or copyright, or the 
-registration of the design, to which the unit relates ceasing to be in 
-force; or 
-(b) a unit of industrial property owned by a taxpayer who is an owner to 
-whom this Division applies and be came the owner by reason of the 
-grant, by licence, to him of an interest in a patent, copyright or design 
-ceases to exist at any time during the year of income (being a time 
-before the expiration of the effective life of the unit in relation to the 
-taxpayer) by reason of a surrender of the licence otherwise than in 
-consideration of the payment of a lump sum, 
-the residual value of the unit in relation to  the taxpayer at that time is an allowable 
-deduction. 
-175. AMOUNT TO BE INCLUDED IN ASSESSABLE INCOME ON 
-DISPOSAL OF A UNIT OF INDUSTRIAL PROPERTY. 
-(1) Subject to Subsection (3), where– 
-(a) at any time during the year of income a taxpayer who is the owner of a 
-unit of industrial property to whom  this Division applies disposes of 
-that unit in whole or in part; and 
-(b) the effective life of the unit in relation to the taxpayer had not expired 
-at that time; and 
-Income Tax 1959  s. 176.
- 
- – 245 –  (c) the amount of the consideration receivable in respect of the disposal 
-exceeds the residual value of the unit to the owner at that time, 
-the amount of the excess shall be included in his assessable income of the year of 
-income. 
-(2) Subject to Subsection (3), where– 
-(a) at any time during the year of income a taxpayer who is the owner of a 
-unit of industrial property to whom  this Division applies disposes of 
-that unit in whole or in part; and 
-(b) the effective life of the unit in relation to the taxpayer had expired at 
-that time, 
-the amount of the consideration receivable in respect of the disposal shall be included 
-in his assessable income of the year of income. 
-(3) The amount that, under either Subsecti on (1) or Subsection (2), is required 
-to be included in the assessable income of a taxpayer of a year of income in respect of a unit of industrial property shall not exceed the sum of the deductions that have been allowed or are allowable in respec t of the unit under this Division in 
-assessments of income of the taxpayer, less the sum of the amounts, if any, that 
-have, under this section, been included in the assessable income of the taxpayer of a 
-previous year, or previous years, of income in respect of that unit. 
-176. DISPOSAL OF PART OF A UNIT OF INDUSTRIAL PROPERTY. 
-Subject to this Division, where the ow ner of a unit of industrial property 
-disposes of that unit in part, that part of the unit of which he remains the owner shall, for the purposes of this Division, be deemed to be the same unit of industrial property as the unit of industrial property that he disposed of in part. 
-177. COST OF A UNIT OF INDUSTRIAL PROPERTY. 
-(1) For the purposes of this Division the co st of a unit of industrial property to 
-the owner of the unit is, subject to Subsection (2)– 
-(a) in the case of an owner referred to in Section 172(1)(a) or (b)–the 
-expenditure referred to in whicheve r of those paragraphs is applicable 
-to him; and 
-(b) in the case of an owner referred to in Section 172(1)(c)– 
-(i) if the owner acquired a unit of  industrial property of another 
-person in whole–the residual value of that unit in relation to that 
-other person at the time of the acquisition; or 
-(ii) in any other case–such amou nt as the Commissioner General 
-determines. 
-(2) Where– 
-s. 178.  Income Tax 1959  
- 
- – 246 –  (a) the Commissioner General is of the opinion that the expenditure of a 
-capital nature incurred by the owner of a unit of industrial property on the purchase of the unit is, having regard to the value of the unit, excessive; or 
-(b) a unit of industrial property was purchased by the owner of the unit 
-with other assets and no separate price is allocated to the unit, 
-the cost of the unit to the owner of the unit shall, for the purposes of this Division, be 
-deemed to be such amount as is determined by the Commissioner General. 
-178. RESIDUAL VALUE. 
-(1) Subject to this section, the residual value of a unit of industrial property at 
-any time in relation to the owner of the unit  shall, for the purposes of this Division, 
-be ascertained by deducting from the cost of the unit to the owner the sum of– 
-(a) any deductions allowed or allowable un der this Division in respect of the 
-unit in assessments in respect of inco me of the owner of a year or years 
-of income that ended before that time; and 
-(b) the consideration receivable by the owner in respect of any disposal by 
-him of the unit in part before that time. 
-(2) Where the owner of a unit of industrial property has incurred expenditure 
-of a capital nature in obtaining the surren der to him of a licence previously granted 
-by him in respect of the patent, copyright or design, as the case may be, to which the 
-unit relates, the residual value of the unit to the owner of the unit at any time after 
-the surrender shall be increased by an amo unt equal to that expenditure or, if the 
-Commissioner General is of the opinion that, having regard to the value of the 
-licence, that expenditure is excessive, by such amount as the Commissioner General 
-determines. 
-(3) Where a person was the owner of a uni t of industrial property immediately 
-before the commencement of the first year of  income to which this Act applies, being 
-a unit the effective life of which in relati on to that person had commenced at the 
-commencement of a year preceding that year of income, the residual value of the unit 
-at any time in relation to the person shall be deemed to be the amount that would 
-have been the residual value of the unit at  that time if this Act had commenced to 
-have effect at the commencement of the year at the commencement of which that effective life commenced and had applied to income of that year and of each subsequent year. 
-179. CONSIDERATION RECEIVABLE ON DISPOSAL. 
-For the purposes of this Division, the consideration receivable by the owner of 
-a unit of industrial property in respect of the disposal in whole or in part of the unit 
-means– 
-Income Tax 1959  s. 180.
- 
- – 247 –  (a) where the unit is disposed of in whole or in part, otherwise than as 
-specified in Paragraph (b), in consideration of the payment of a lump sum–that sum, less the expenses of the disposal; or 
-(b) where the unit is disposed of in whole or in part together with other 
-assets in consideration of the payment of a lump sum and no separate 
-amount is allocated to the unit or th e part of the unit–such amount as is 
-determined by the Commissioner General; or 
-(c) in any other case– 
-(i) if the unit is disposed of in  whole–an amount equal to the 
-residual value of the unit in relation to the owner at the time of 
-the disposal; or 
-(ii) if the unit is disposed of in part–such amount as is determined by 
-the Commissioner General. 
-180. EFFECTIVE LIFE. 
-(1) For the purposes of this Division, the effective life of a unit of industrial 
-property shall, in relation to the owner of  the unit, be deemed to have commenced at 
-the commencement of the year of income during which the owner of the unit first 
-used that unit, or the invention, work or  design to which the unit relates, for the 
-purpose of producing assessable income and ends– 
-(a) where the unit was purchased or otherwise acquired by him for a 
-specified period–at the end of the year of income during which the 
-patent, copyright or design to which the unit relates will terminate or at 
-the end of the year of income during which the specified period will 
-terminate, whichever will first occur; or 
-(b) in any other case– 
-(i) if the unit relates to a patent or design–at the end of the year of 
-income during which the patent or design will terminate; or 
-(ii) if the unit relates to a copyright–at the end of the year of income 
-during which a period of 25 ye ars, commencing on the date on 
-which the owner of the unit became the owner, will expire or at 
-the end of the year of income during which the copyright will terminate, whichever will first occur. 
-(2) Subject to Subsections (3) and (4)– 
-(a) a patent shall be deemed to terminate at the expiration of a period of 16 
-years after the date of the patent; and 
-(b) a copyright shall be deemed to terminate on a date on which it ceases to 
-subsist; and 
-(c) a design shall be deemed to terminate on a date 15 years after the date 
-on which the registration of the design took effect. 
-s. 181.  Income Tax 1959  
- 
- – 248 –  (3) Where a person acquires a unit of industrial property that relates to a 
-patent the term of which had been extended before the date of the acquisition, the patent shall, for the purposes of the applicat ion of Subsection (1) in relation to that 
-person, be deemed to terminate at the expiration of the extended term. 
-(4) Where a person acquires a unit of industrial property that relates to a 
-copyright in respect of a work of joint authorship after the expiration of a period of 50 
-years after the death of the author who first died, the copyright shall, for the purposes of that application of Subsection (1) in relation to that person, be deemed to terminate on such date as, having regard to  the expectation of life of the surviving 
-author or authors, the Commissioner General determines. 
-181. INTEREST BY LICENCE IN PATENT, ETC. 
-(1) For the purposes of this Division, the owner of a unit of industrial property 
-w h o ,  b y  l i c e n c e ,  g r a n t s  t o  a n o t h e r  p e r s o n  a n  i n t e r e s t  i n  t h e  p a t e n t ,  c o p y r i g h t  o r  design to which the unit relates shall, subj ect to Subsection (2), be deemed to have 
-disposed of the unit in part. 
-(2) For the purposes of this Division, where a person who became the owner of 
-a unit of industrial property by reason of the grant to him, by licence, of an interest 
-in a patent, copyright or design surrenders that licence– 
-(a) that person shall not be deemed to have disposed of the unit unless the 
-surrender was made in consideration of the payment to him of a lump 
-sum; and 
-(b) the person to whom the licence was surrendered shall not, by reason 
-only of the surrender, be deemed to have acquired a unit of industrial 
-property. 
-(3) Where a unit of industrial property arises out of the grant, by licence, of an 
-interest in a patent, copyright or design, an extension of the term of that licence 
-shall, for the purposes of this Division, be deemed to be the grant of a new licence. 
-182. DISPOSAL OF UNIT OF INDUSTRIAL PROPERTY ON CHANGE OF 
-PARTNERSHIP, ETC. 
-Where– 
-(a) for any reason (including the formation or dissolution of a partnership 
-or a variation in the constitution of a partnership or in the interests of 
-the partners) a change has occurred in the ownership of, or in the 
-interests of persons in, a unit of industrial property; and 
-(b) the person, or one or more of the persons, who owned the unit before the 
-change has or have an interest  in the unit after the change, 
-the provisions of this Division apply as if the person or persons who owned the unit 
-before the change had, on the day on which the change occurred, disposed of the unit in whole to the person, or all the persons, by whom the unit is owned after the change for a consideration equal to the amount specified in  the agreement in 
-Income Tax 1959  s. 183.
- 
- – 249 –  consequence of which the change occurred as  the value of the unit for the purposes of 
-that agreement, or, if there is no such agr eement or no amount is so specified or the 
-Commissioner General is of the opinion that the amount so specified is excessive, an amount determined by the Commissioner General. 
-183. USE OF PATENT BY THE STATE. 
-Where– 
-(a) a person is, or has been, the owner of a unit of industrial property that 
-relates to a patent; and 
-(b) a lump sum is paid to that person in respect of the making, using, 
-exercising or vending by the State, or by a person authorized by the 
-State, of the patented invention for the purposes of the State, 
-that first-mentioned person shall, for the purposes of this Division, be deemed to 
-have disposed of the unit in part, at the time of payment, in consideration of the 
-payment of that lump sum. 
-184. DAMAGES FOR INFRINGEMENT. 
-Where, in pursuance of a judgment of a court or otherwise, a lump sum is paid 
-to a person who is or has been the owner of a unit of industrial property in respect of 
-an infringement, or an alleged infringement , of the patent, copyright or design to 
-which the unit relates, that person shall, for the purposes of this Division, be deemed 
-to have disposed of the unit in part, at the time of payment, in consideration of the 
-payment of that lump sum. 
-185. BENEFIT FROM OVERSEAS RIGHTS. 
-Where the owner of a unit of industrial property has obtained or is obtaining a 
-benefit from a right exercisable in a place outside Papua New Guinea, being a right 
-that relates to the invention, work or design to which the unit of industrial property relates, the Commissioner General may determine that any deduction allowable under this Division in respect of the unit of industrial property shall be reduced by 
-such amount as the Commissioner General, having regard to that benefit, thinks fit, 
-and the deduction shall be reduced accordingly. 
-Division 12A. 
-Receipts from Sales of  Prescribed Products. 
-185A. APPLICATION OF DIVISION. 
-This Division applies notwithstand ing anything in any other Act. 
-185B. INTERPRETATION. 
-(1) In this Division, unless the contrary intention appears– 
-s. 185C.  Income Tax 1959  
- 
- – 250 –  “authorized dealer”  includes any person who is authorized by the law of 
-Papua New Guinea to acquire prescribed products for resale or to act as a central marketing body; 
-“gross income”  means the total consideration paid or payable by an 
-authorized dealer for any prescribed product; 
-“person”  includes a company, and a trust estate; 
-“prescribed product”  includes any product prescribed for the purposes of 
-this Division. 
-(2) For the purposes of this Division, where any prescribed product is sold by a 
-trust estate, the trustee of that trust estate shall be deemed to have derived the gross 
-income. 
-185C. LIABILITY TO WITHHOLDING TAX. 
-(1) This section applies to the gross income derived by any person, other than 
-an authorized dealer from the sale of a prescribed product. 
-(2) A person who derives income to which this section applies is liable to pay 
-tax upon that income at the prescribed rate. 
-(3) Tax payable by a person in accordance with this section is in addition to 
-any other tax payable by him upon income to which this section does not apply. 
-185D. PAYMENT OF PRESCRIBED PRODUCT (WITHHOLDING) TAX. 
-(1) Prescribed Product (Withholding) Ta x is due and payable by the person 
-liable to pay the tax at the expiration of 21  days after the end of the month in which 
-the gross income to which the tax relates was derived by him, or such further period 
-as the Commissioner General, in special circumstances, allows. 
-(2) Prescribed Product (Withholding) Tax, when it becomes due and payable, is 
-a debt due to the State and payable to the Commissioner General. 
-(3) Subject to Subsection (4), if an y Prescribed Product (Withholding) Tax 
-remains unpaid at the expiration of 60 days  after the time when it became due and 
-payable, additional tax is due and payable at the rate of 20% per annum on the 
-amount unpaid, computed from th e expiration of that period. 
-(4) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit the additional tax or  any part of the additional tax. 
-(5) Any unpaid Prescribed Product (Withholding) Tax and any unpaid 
-additional tax payable under this section, may be sued for and recovered in a court of 
-competent jurisdiction by the Commissioner General suing in his official name. 
-(6) The ascertainment of the amount of  any Prescribed Product (Withholding) 
-Tax, shall not be deemed to be in asse ssment within the me aning of any of the 
-provisions of this Act. 
-Income Tax 1959  s. 186.
- 
- – 251 –  (7) The Commissioner General may serve on a person, by post or otherwise, a 
-notice in which is specified– 
-(a) the amount of any Prescribed Product (Withholding) Tax that the 
-Commissioner General has ascertained is payable by that person; and 
-(b) the date on which tax became due and payable. 
-(8) The production of a notice served under Subsection (7) or of a document 
-under the hand of the Commissioner General purporting to be a copy of such a notice, is evidence that the amount of the Prescri bed Product (Withholding) Tax specified in 
-the notice or document became due and payable by the person on whom the notice 
-was served on the date so specified. 
-Division 13. 
-Interest. 
-186. LIABILITY TO INTEREST (WITHHOLDING) TAX. 
-(1) Where interest is paid or credited by a financial institution, the Central 
-Bank or a company to a person resident in Papua New Guinea, the person making the payment of or crediting interest in the account is liable to withhold and pay tax 
-upon that amount at the rate declared by Act. 
-(2) Where interest is paid or credited by any person to a non-resident, the 
-person making the payment or crediting interest in the account is liable to withhold 
-and pay tax upon that income at the rate declared by Act. 
-(3) Where tax as provided under Subsection (2) has been deducted and paid– 
-(a) the interest income shall not be included in assessable income; and 
-(b) in computing assessable income of the taxpayer no deduction shall be 
-allowed in respect of any expenditure for or in connection with the 
-earning of interest income. 
-(4) The provisions of this section shall not apply– 
-(a) where interest paid is exempt under provisions of this Act; or 
-(b) where interest is received by a financial institution, Central Bank or the 
-State. 
-(5) For the purposes of this Division– 
-“financial institution”  shall have the meaning assigned to it under Section 
-35(1). 
-187. PAYMENT OF INTEREST (WITHHOLDING) TAX. 
-(1) Interest (Withholding) Tax is due and payable by the person liable to pay 
-the tax within 21 days after the end of the month in which the interest income to which the tax relates was credited or paid (whichever occurs earlier), or such further time as the Commissioner General, in special circumstances, allows. 
-188 - 189  Income Tax 1959  
- 
- – 252 –  (2) Interest (Withholding) Tax, when it becomes due and payable, is a debt due 
-to the Government and payable to the Commissioner General. 
-(3) Any unpaid Interest (Withholding) Tax payable under this Division may be 
-sued for and recovered in a court of competent jurisdiction by the Commissioner General suing in his official name. 
-(4) The ascertainment of the amount of any Interest (Withholding) Tax, shall 
-not be deemed to be an assessment within the meaning of any of the provisions of this Act. 
-(5) The Commissioner General may serve on a person, by post or otherwise, a 
-notice in which is specified– 
-(a) the amount of any Interest (Withholding) Tax that the Commissioner 
-General has ascertained is payable by that person; and 
-(b) the date on which tax became due and payable. 
-(6) The production of a notice served under Subsection (5) or of a document 
-under the hand of the Commissioner General purporting to be a copy of such a notice, 
-is evidence that the amount of Interest (Withholding) Tax specified in the notice or 
-document became due and payable by the person on whom the notice was served on 
-the date so specified. 
-188 - 189
-247.  [REPEALED .] 
-Division 13A. 
-Dividends paid by Resident Companies. 
-189AA. APPLICATION OF DIVISION. 
-This Division applies notwithstand ing anything in any other Act. 
-189A. INTERPRETATION. 
-(1) In this Division, unless the contex t otherwise requires or some other 
-meaning is clearly intended– 
-“dividend”  includes a part of a dividend; 
-“person”  includes a trustee. 
-(2) For the purposes of this Division, other than Section 189D, where a 
-dividend paid by a company that is a reside nt is included in the income of a trust 
-estate, the trustee of that trust estate shal l be deemed to have derived that dividend. 
-189B. LIABILITY TO DIVIDEND (WITHHOLDING) TAX. 
-(1) Subject to Subsection (2), this sectio n applies to income that consists of a 
-dividend– 
-                                         
-247 Section 161A of Division 10 of Part III Inserted by No. 60 of 2006, s. 5.  
-Income Tax 1959  s. 189C.
- 
- – 253 –  (a) paid by a company that is a resident; or 
-(b) derived from sources outside Papua New Guinea by a company that is a 
-resident; or 
-(c) deemed to be a dividend by virtue of this Act and derived by a company 
-that is a resident; or 
-(d) deemed to be a dividend paid by a company by virtue of Section 361; 
-(2) This section does not apply to– 
-(a) income derived by a non-resident that is exempt from income tax by 
-virtue of Section 25(a) or (b) or Section 26, 27 or 28, and is exempt from income tax in the country in which the non-resident resides; or 
-(b) income derived by a resident that is exempt from income tax by virtue of 
-Section 24, 25, 25A, 26, 27, 28 or 40A; or 
-(c) income derived by a resident who is referred to in Section 24(2), 
-including income derived by a corporation which, in the opinion of the Commissioner General, is wholly beneficially owned by such a resident; 
-or 
-(d) income that is exempt from income ta x by virtue of Section 22A, 39(1) or 
-140(1); or 
-(e) income that consists of a dividend excluded from assessable income by 
-virtue of Section 42; or 
-(f)
-248 income that consists of dividends derived by an Authorised 
-Superannuation Fund or a non-resident superannuation fund; or 
-(g) dividends that are paid out of income that is pioneer income for the 
-purposes of Part III of the Industrial Development (Incentives to Pioneer 
-Industries) Act  (Chapter 119) and which are exempt from income tax by 
-virtue of Section 21(4) of that Act. 
-Note Industrial Development (Incentives to Pioneer Industries) (Repeal) Act  repealed by No 
-36 of 1998. 
-(3) A person who derives income to which this section applies is liable to pay 
-tax upon that income at the rate declared by Act. 
-(4) Tax payable by a person in accordance with this section is in addition to 
-any other tax payable by him upon income to which this section does not apply. 
-189C. PAYMENT OF DIVIDEND (WITHHOLDING) TAX. 
-(1) Dividend (withholding) tax is due and payable by the person liable to pay 
-the tax at the expiration of 21 days after the end of the month in which the income to 
-                                         
-248 Section 189B Subsection (2) amended by No. 22 of 2004, s. 48.  
-s. 189D.  Income Tax 1959  
- 
- – 254 –  which the tax relates was derived by him, or of such further period as the 
-Commissioner General, in special circumstances, allows. 
-Note Mineral Resources Stabilization Fund Act  repealed by No 29 of 2000. 
-(2) Dividend (withholding) tax, when it becomes due and payable, is a debt due 
-to the State and payable, subject to the Mineral Resources Stabilization Fund Act  
-(Chapter 194), to the Commissioner General. 
-(3) Subject to Subsection (4), if any dividend (withholding) tax remains unpaid 
-at the expiration of 60 days after the time when it became due and payable, 
-additional tax is due and payable at the rate of 20% per annum on the amount unpaid, computed from the expiration of that period. 
-(4) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit the additional tax or  any part of the additional tax. 
-(5) Any unpaid dividend (withholding) tax, and any unpaid additional tax 
-payable under this section, may be sued for and recovered in a court of competent jurisdiction by the Commissioner General suing in his official name. 
-(6) Subject to the provisions of Part V. 2, the ascertainment of the amount of 
-any dividend (withholding) tax shall not be deemed to be an assessment within the 
-meaning of any of the provisions of this Act. 
-(7) The Commissioner General may serve on a person, by post or otherwise, a 
-notice in which is specified– 
-(a) the amount of any dividend (withholding) tax that the Commissioner 
-General has ascertained is payable by that person; and 
-(b) the date on which that tax became due and payable. 
-(8) The production of a notice served under Subsection (7), or of a document 
-under the hand of the Commissioner General purporting to be a copy of such a notice, is evidence that the amount of dividend (withholding) tax specified in the notice or document became due and payable by the person on whom the notice was served on 
-the date so specified. 
-189D. CERTAIN INCOME NOT INCL UDED IN ASSESSABLE INCOME. 
-Income upon which dividend (withholding)  tax is payable and has been paid is 
-not included in the assessable income of a person who is a non-resident. 
-189E. REFUND OF DIVIDE ND (WITHHOLDING) TAX. 
-(1) Subject to Subsection (12), where a resident company derives a dividend to 
-which Section 189B applies, it shall record in its books of account the gross amount of 
-such dividend (being the amount of the dividend before the amount of dividend 
-(withholding) tax was deducted) in an ac count entitled “Undistributed Dividend 
-Income Account” and the amount of dividend withholding tax for which it is liable 
-Income Tax 1959  s. 189E.
- 
- – 255 –  under Section 189B in respect of that dividend in an account entitled “Refundable 
-Dividend (Withholding) Tax Account”. 
-(2) Subject to Subsections (11) and (13), a resident company is entitled to 
-receive a refund of dividend (withholding) tax in respect of any amount paid out of 
-the Undistributed Dividend Income Acco unt as a dividend to a shareholder. 
-(3) The amount of refund under Subsection (2) is that proportion of the balance 
-of the Refundable Dividend (Withholding) Tax Account as the amount paid or to be paid out of the Undistributed Dividend Income Account bears to the balance of that account before that payment is or was made, as the case may be. 
-(4) Where a resident company referred to in Subsection (1) declares a dividend 
-in favour of an exempt body, it shall appl y to the Commissioner General, in a form 
-approved by him, advising him of the amount it intends to pay out of its Undistributed Dividend Income Account in respect of the declared dividend, and the Commissioner General shall refund to the resident company the dividend 
-(withholding) tax calculated in accordance with Subsection (3). 
-(5) Where a resident company receives a refund of dividend (withholding) tax 
-under Subsection (4) it shall, within 21 days immediately after receiving that refund, pay to the exempt body the amount of that dividend declared. 
-Penalty: A fine not exceeding double th e amount refunded to and not paid out 
-to the exempt body by the resident company and, in addition, the 
-court shall order the resident company to repay to the Commissioner General the amount of that refund not paid out to the exempt body. 
-(6) Where a resident company pays a dividend out of its Undistributed 
-Dividend Income Account to a shareholder wh o is not an exempt body, it may notify 
-the Commissioner General, in a form approved by him, at least 14 days before the date it is required to make the payment under Division III.13A in respect of that dividend, requesting that the payment due or  to become due under that Division be 
-made from any refund payable to it under this section and, upon that application 
-being made, the liability of the resident co mpany under that Division in respect of 
-the dividend, and the liability under Sections 189B and 189C of the recipient of the dividend, is discharged. 
-(7) Upon the payment of a dividend from the Undistributed Dividend Income 
-Account, the resident company shall immediately deduct– 
-(a) from that account, the gross amount of each dividend paid by it; and 
-(b) from the Refundable Dividend (Withholding) Tax Account, the refund 
-calculated under Subsection (3). 
-(8) Subject to Subsection (10), no resident company shall make an entry in its 
-Undistributed Dividend Income Account or its Refundable Dividend (Withholding) 
-Tax Account other than– 
-(a) an entry provided for by Subsections (1) and (7); or 
-s. 190.  Income Tax 1959  
- 
- – 256 –  (b) in the case of the Undistributed Dividend Income Account, an entry 
-necessary to include as assessable income a dividend derived during the year of income by the resident. 
-(9 - 9A)
-249 [Repealed .] 
-(10) A resident company shall, in respec t of any amount of dividend to which 
-Section 189B applies and in respect of which it  is not entitled to a refund of dividend 
-(withholding) tax under this section, in addition to any entry referred to in Subsection (7), make the necessary accounting adjustments to its Undistributed Dividend Income Account and its Refundable Dividend (Withholding) Tax Account as 
-soon as practicable after it is no longer en titled to a refund of dividend (withholding) 
-tax in respect of that amount. 
-Penalty: A fine of not less than K200.00 and not more than K1,000.00. 
-(11) Subject to Subsections (4) and (6), instead of making a refund that might 
-otherwise be made under this section, the Commissioner General may, where the 
-resident company is liable or about to become liable to make a payment or a 
-deduction under this Act, apply to that other liability the amount that would otherwise be refundable. 
-(12) A resident company that derives a dividend to which Section 189B applies 
-may, on or before the date on which it derives that dividend or within such further 
-time as the Commissioner General allows, lodge with the Commissioner General an election in writing to record only the net amount of the dividend derived or to be derived by it, and upon so electing, the provisions of this section do not apply to or in respect of that dividend. 
-(13) A resident company is not entitled to a refund of dividend (withholding) 
-tax under this section in respect of the whole or any part of a dividend derived that 
-has not been paid out as a dividend by the company within the seven years of income 
-or substituted accounting periods immediately following the year of income or 
-substituted accounting period in which the dividend was so derived. 
-(14) In this section “exempt body”  means a person or body in respect of 
-whose income Section 189B does not apply. 
-Division 14. 
-Oversea-Ships. 
-190. TAXABLE INCOME OF SHIPOWNER OR CHARTERER. 
-Where a ship belonging to or chartered by a person whose principal place of 
-business is out of Papua New Guinea carries passengers, livestock, mails or goods 
-shipped in Papua New Guinea, 5% of the amo unt paid or payable to him in respect of 
-the carriage, whether that amount is payable in or out of Papua New Guinea, shall be deemed to be taxable income de rived by him in Papua New Guinea. 
-                                         
-249 Section 161A of Division 10 of Part III Inserted by No. 60 of 2006, s. 5.  
-Income Tax 1959  s. 190.
- 
- – 257 –  190. TAXABLE INCOME OF SHIPOWNER OR CHARTERER. 
-250(1) Where a ship belonging to or charte red by a person whose principal place 
-of business is out of Papua New Guinea carries passengers, livestock, mails or goods shipped in Papua New Guinea, 5% of the amo unt paid or payable to him in respect of 
-the carriage, whether that amount is payable in or out of Papua New Guinea, shall 
-be deemed to be taxable income de rived by him in Papua New Guinea. 
-(2) The Commissioner General may exempt in whole or in part from liability 
-under Subsection (1) to pay income tax in Papua New Guinea, any person, or any class or classes of persons, being resident in a country or territory outside Papua 
-New Guinea, if and so far as the Commissioner General is satisfied that in 
-corresponding circumstances a like person, or a like class or classes of persons, being 
-resident in Papua New Guinea, are not liable to or are exempt from income tax 
-imposed by the law of that country or territory. 
-191. MASTER OR AGENT TO MAKE RETURN. 
-The master of the ship, or the agent or other representative in Papua New 
-Guinea of the owner or charterer, shall, when called upon by the Commissioner 
-General by notice in the National Gazette or by any other notice to him, make a 
-return of the amounts so paid or payable. 
-192. DETERMINATION BY COMMISSIONER GENERAL. 
-If a return referred to in Section 191 is not made, or if the Commissioner 
-General is not satisfied with the return, he may determine the amount so paid or 
-payable. 
-193. ASSESSMENT OF TAX. 
-The master, agent or representative, as agent for the owner or charterer, may 
-be assessed upon the taxable income and is liable to pay the tax assessed. 
-194. MASTER LIABLE TO PAY. 
-(1) Where the assessment is made on the agent or representative, and the tax 
-is not paid forthwith upon receipt of notice  of the assessment, the master is liable to 
-pay the tax. 
-(2) This section does not, so long as any tax for which the master becomes 
-liable under this section remains unpaid, reli eve any other person to whom notice of 
-assessment has been given in respect of  that tax from liability to pay the tax 
-remaining unpaid. 
-                                         
-250 Section 190 Inserted by No. 22 of 2004, s. 49.  
-s. 195.  Income Tax 1959  
- 
- – 258 –  195. NOTICE OF ASSESSMENT. 
-Where a person is liable to pay tax under this Division, the Commissioner 
-General shall give notice to him of the assessment, and he shall forthwith pay the tax. 
-196. CLEARANCE OF SHIP. 
-A collector of customs or an officer of customs for Papua New Guinea shall not 
-grant a clearance to the ship until he is sa tisfied that any tax that has been or may 
-be assessed under this Division has been paid, or that arrangements for its payment 
-have been made to the satisfaction of the Commissioner General. 
-Division 14A. 
-Oversea Contractors. 
-196A. DEFINITIONS. 
-(1) The object of the Division is to facilitate the collection of income tax from 
-foreign contractors in relation to prescrib ed contract income derived by them, such 
-tax being referred to in this Division as “foreign contractor (withholding) tax”  
-and this Division shall be constr ued and administered accordingly. 
-(2) In this Division– 
-“contract”  means a contract, whether express or implied, whether in writing 
-or not, and whether or not enforceabl e or intended to be enforceable; 
-“foreign contractor”  means a person who is a party to a prescribed contract 
-and is not– 
-(a) a resident company of Papua New Guinea; or 
-(b) a person, other than a company, who is ordinarily resident in 
-Papua New Guinea; or 
-(c) a person to whom the provisio ns of Part III.2B apply; or 
-(d) a person who derives a management fee to which Division III.14C 
-applies. 
-“prescribed contract”  means a contract or sub-contract for prescribed 
-purposes; 
-“prescribed purposes”  means purposes for or in connection with– 
-(a) the installation, maintenance or use in Papua New Guinea of 
-substantial equipment or substantial machinery; or 
-(b) the construction in Papua New Guinea of structural 
-improvements or other works, including– 
-(i) the construction of roads, including bridges, culverts or 
-similar works forming part of a road; and 
-Income Tax 1959  s. 196B.
- 
- – 259 –  (ii) the erection of buildings, fences or similar improvements; 
-and 
-(iii) the clearing or draining of land; and (iv) the construction of ports or port facilities; and (v) the construction of facilities for the provision of water, 
-light, power or communication; and 
-(vi) the provision or improvement of transport facilities of any 
-kind; or 
-(c) the use of, or right to use, in  Papua New Guinea, any industrial, 
-commercial or scientific equipm ent including any machinery or 
-apparatus or appliance, whether fixed or not, and any vehicle, shipping vessel or aircraft; or 
-(d) the provision in Papua New Guinea  of professional services or 
-services as an adviser, consultant or manager, including services 
-in conjunction with the purposes set out in Paragraphs (a), (b) or 
-(c) of this definition. 
-196B. SOURCE OF INCOME. 
-For the purposes of Section 196D(1), inco me derived from a prescribed contract 
-is deemed to be derived from a source in Papua New Guinea. 
-196C. LIABILITY OF FOREIGN CONTRACTOR. 
-A foreign contractor who derives income from a prescribed contract is liable to 
-pay tax on that income. 
-196D. TAXABLE INCOME OF FOREIGN CONTRACTORS. 
-(1) Subject to Subsection (2), where a foreign contractor has derived income 
-from a prescribed contract, an amount equal to 25% of the gross income, whether 
-paid or payable in Papua New Guinea or out of Papua New Guinea, so derived shall 
-be included in his taxable income. 
-(2) Where, in the case of a foreign contractor who derives income from a 
-prescribed contract, the actual profit or loss derived or made by the foreign contractor 
-in respect of the prescribed contract is established to the satisfaction of the 
-Commissioner General, the taxable income of that foreign contractor in respect of 
-that profit, or of the amount of the loss so made by him, shall, subject to this Act, be 
-calculated by reference to receipts and expenditure taken into account in calculating 
-that profit or loss. 
-(3) In calculating the actual profit or lo ss in relation to a prescribed contract 
-under Subsection (2), the amount that may be deducted by way of general 
-administration and management expenses (other than such expenses incurred 
-s. 196E.  Income Tax 1959  
- 
- – 260 –  directly in deriving the income from the prescribed contract) incurred outside Papua 
-New Guinea shall not exceed the lesser of– 
-(a) 5% of the gross income from the prescribed contract; and 
-(b) that proportion of the total general administration and management 
-expenses (other than such expenses incurred directly in deriving the 
-income from the prescribed contract) as the gross income from the prescribed contract bears to the world-wide income of the taxpayer. 
-(4) Where in a fiscal year a foreign contractor who derives or is about to derive 
-income from a prescribed contract and s eeks leave in writing to adopt a basis of 
-annual assessment by virtue of Subsecti on (2) the Commissioner General may so 
-grant leave subject to such conditions as he determines and provided that it is established to his satisfaction that the foreign contractor shall not default in either the lodgement of that return or in the payment of any tax due or which may become due in respect of the prescribed contract income. 
-(5) For the purpose of Subsection (2), the Commissioner General may seek an 
-undertaking in writing from a person wh o or which pays or is about to pay a 
-prescribed contract income payment to a foreign contractor, to the effect that should the foreign contractor default in respect of the provision of Subsection (2), that person 
-shall pay any tax imposed by reason of that default. 
-196E. NOTICE OF DEEMED ASSESSMENT. 
-(1) Without limiting the powers of the Commissioner General to raise and 
-amend assessments where a person has derived prescribed contract income to which 
-this Division applies during a year of income and that person has not been given 
-leave to lodge a return under Section 196D(4) in relation to that income at or before 
-the end of the next succeeding year of income, there shall be deemed to be an 
-assessment of prescribed contract (withhol ding) tax equal to the sum of the amount 
-of instalments paid by or on behalf of the person. 
-(2) Where a person is liable to pay tax under this Division, the Commissioner 
-General shall give notice to him of the assessment. 
-196F. LIABILITY OF AGENT. 
-(1) A person carrying on business in Papua New Guinea who has entered into 
-a prescribed contract with a foreign contractor is deemed, for all purposes of this Act, 
-to be the agent of the foreign contractor, and shall– 
-(a) provide the Commissioner General with a copy of the signed contract or 
-written notification of an agreement within 14 days of the signing; and 
-(b) not make a payment of any income assessable under this Division to 
-that foreign contractor, or transfer out of the country any such income 
-for the purpose of making such a payment unless and until written 
-confirmation is received from the Commissioner General stating that 
-arrangements have been made to his satisfaction for the payment of any 
-Income Tax 1959  s. 196F.
- 
- – 261 –  income tax that has been, or may be, assessed to be paid by that foreign 
-contractor. 
-(2) A person who fails to provide a copy of the signed contract, makes a 
-payment or transfers any income in contravention of Subsection (1) is guilty of an offence. 
-Penalty: 
-251The amount of the tax that is, or becomes payable in respect of 
-that income by the foreign contractor for whom the person paying or transferring the income is deemed to  be the agent; and in addition a 
-fine of not less than K500.00 and not exceeding K5,000.00. 
-(3) Where a person who is liable to pay prescribed contract income to a foreign 
-contractor and has received from the Commissioner General a written confirmation of the amount of tax, if any, to be reta ined in respect of tax due under Subsection 
-(1)(b) that person shall, before or at the time a prescribed contract payment is paid, deduct the amount of tax ascertai ned by the Commissioner General. 
-(4) Where a person has made a deduction from a prescribed contract payment 
-and the deduction was made or purports to have been made under Subsection (3), that person shall, within 21 days after the end of the month in which the prescribed 
-contract payment was paid, became liable to be paid or was credited– 
-(a) pay to the Commissioner General an amount equal to the deduction 
-made; and 
-(b) furnish to the Commissioner General a remittance advice in the form 
-authorized by the Commissioner General signed by or on behalf of the 
-person who made the deduction. 
-(5) A person making a payment in pursuance of this section shall be deemed to 
-have been acting under the authority of the taxpayer and of all other persons 
-concerned and is, by force of this subsection, indemnified in respect of that payment. 
-(6) Where an amount (in this subsection referred to as the “principal 
-amount ” ) payable to the Commissioner General by a person by virtue of Subsection 
-(4) remains unpaid after the end of the period within which it is required to be paid– 
-(a) the principal amount continues to be payable by that person to the 
-Commissioner General; and 
-(b) that person is liable to pay to the Commissioner General by way of 
-penalty an amount calculated at the rate of 20% per annum from the end of that period on so much of the principal amount as remains 
-unpaid. 
-(7) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit any penalty under Subsection (6), or any part of such a penalty. 
-(8) A person, other than the State, or an  authority of the State, who fails to 
-comply with Section (4)(a) is guilty of an offence. 
-                                         
-251 Section 196F Subsection (2) amended by No. 22 of 2004, s. 51.  
-s. 196F.  Income Tax 1959  
- 
- – 262 –  Penalty: 252In the case of a natural person, a fine of not less than K500.00 and 
-not exceeding K5,000.00 or imprisonment for a period not exceeding six months, and in the case of a corporate person, a fine not less than K1,000.00 and not exceeding K50, 000.00. 
-(9) A person, other than the State, or an  authority of the State, who fails to 
-comply with Subsection (4)(b) is guilty of an offence. 
-Penalty: 
-253A fine not less than K500.00 and not exceeding K5,000.00. 
-(10) An amount payable to the Commissioner General under the provisions of 
-this Division is a debt due to the State and payable to the Commissioner General, 
-and may be sued for and recovered in a court of competent jurisdiction by the 
-Commissioner General suing in his official name. 
-(11) In an action against a person for the recovery of an amount payable to the 
-Commissioner General under the provisions of  this Division a certificate in writing 
-signed by the Commissioner General or an Assistant Commissioner certifying that– 
-(a) the person named in the certificate paid, was liable to pay or credited a 
-prescribed contract payment to a foreign contractor; and 
-(b) the sum specified in the certificate was, at the date of the certificate, 
-due by that person to the State in respect of the amount payable to the 
-Commissioner General under the provision of this Division, 
-is evidence of the matter stated in the certificate. 
-(12) A person who receives, is entitled to receive or is credited with a 
-prescribed contract payment is liable to pay by way of an instalment of foreign 
-contractor (withholding) tax an amount equa l to the amount required to be deducted. 
-(13) An amount deducted and paid to the Commissioner General pursuant to 
-Subsection (3) shall be deemed to be an instalment of foreign contractor 
-(withholding) tax paid on behalf of a foreign contractor who received, was entitled to 
-receive or was credited with the prescribed contract payment. 
-(14) In any assessment in relation to a year of income in respect of prescribed 
-c o n t r a c t  i n c o m e  t o  w h i c h  t h i s  D i v i s i o n  a p p l i e s ,  a  p e r s o n  b y  o r  o n  w h o s e  b e h a l f  a n  instalment of foreign contractor (withholding) tax has been paid is entitled to a credit 
-equal to the sum of the instalments so paid. 
-(15) Where a person makes a deduction for the purposes of this Division or 
-purporting to be for those purposes, from a prescribed contract payment and fails to deal with the amount so deducted in the manner required by this Division, he is 
-deemed to be a trustee for such deductions and is liable to pay that amount to the 
-Commissioner General. 
-(16) Where the property of a person has become vested in, or the control of the 
-property of that person has passed to, a trustee, then the trustee is liable to pay the amount referred to in Subsection (4) to the Commissioner General. 
-                                         
-252 Section 196F Subsection (8) amended by No. 22 of 2004, s. 51.  
-253 Section 196F Subsection (9) amended by No. 22 of 2004, s. 51.  
-Income Tax 1959  s. 196G.
- 
- – 263 –  (17) Notwithstanding anything contained in any other Act, an amount payable 
-to the Commissioner General by a trustee in pursuance of this Division has priority over all other debts (other than amounts payable under Sections 196W(7), 285(3), 299K(1) and 311K(1)), whether prefer ential, secured or unsecured. 
-(18) A person, who does not make a deduction from a prescribed contract 
-payment as required by Subsection (3) or has deducted less than the amount 
-required to be deducted, is guilty of an offence. 
-Penalty: 
-254A fine of not less than K500.00 and not exceeding K5,000.00. 
-(19) Where a person is convicted under Subsection (18), the Court may order 
-the person to pay, in addition to any fine, an amount not exceeding the amount 
-required to be deducted under Subsection (3). 
-(20) Where a person who was required to make a deduction under Subsection 
-(3) has failed to make that deduction he is liable, in addition to any penalty for which 
-he may be liable, to pay to the Commissioner General the amount that he has failed 
-to deduct and the Commissioner General may sue for and recover that amount in any 
-Court of competent jurisdiction, or the Court before which any proceedings for an offence are taken may order the person to pay that amount to the Commissioner General. 
-Division 14B. 
-Taxable Gains. 
-196G. DEFINITIONS. 
-In this Division– 
-“purchaser”  includes any person who purchases or otherwise acquires shares; 
-“undistributed profits”  means the total taxable income assessed or 
-assessable to the company under this Act from its date of incorporation 
-to the date of sale of the shares as reduced by– 
-(a) all income taxes paid or payable under this Act in respect of that 
-income; and 
-(b) all dividends paid or deemed paid under this Act; and 
-(c) any amount that was:– 
-(i) previously assessed; or (ii) would, but for an exemption from tax, have been previously 
-assessed, 
-as an undistributed profit under this Division. 
-“vendor”  includes any person or association of persons (being persons as 
-defined in Part III.7B) who sells or otherwise disposes of shares. 
-                                         
-254 Section 196F Subsection (18) amended by No. 22 of 2004, s. 51.  
-s. 196GA.  Income Tax 1959  
- 
- – 264 –  196GA. NON-APPLICATION OF THIS DIVISION. 
-This Division does not apply to any shares sold or otherwise disposed of after 
-16 November 1993. 
-196H. LIABILITY. 
-Subject to Section 196I, where a vendor, who is or has been, on or after 9 
-November 1982, the beneficial holder of not less than 20% of the total issued capital 
-of a company, sells the whole or part of  his shareholding in that company, the 
-consideration receivable for such sale shall be a taxable gain, and the vendor shall be 
-liable to pay any specific gains tax on that gain at the rate declared by Act. 
-196I. LIMITATION. 
-Any taxable gain assessed in terms of Section 196H shall be limited to the 
-extent that– 
-(a) the consideration receivable exceeds the paid up value of the shares 
-sold; or 
-(b) that proportion of a total dividend to which the vendor of the shares sold 
-or otherwise disposed of would have been entitled in respect of the 
-shares sold or otherwise disposed of had the company declared a 
-dividend to the extent of its undistributed profits, 
-whichever is the lesser. 
-196J. LIABILITY OF AGENTS. 
-For the purposes of this Division, the purchaser of the shares shall be deemed 
-to be the agent of the vendor and shall not make a payment of any gain assessable under this Division to the vendor of the shares, or transfer out of Papua New Guinea 
-any such gain for the purpose of paying for the shares, unless and until 
-arrangements have been made to the sati sfaction of the Commissioner General for 
-the payment of any specific gains tax that has been or may be assessed under this Division. 
-196K. NOTIFICATION OF SALE. 
-Where a vendor sells shares and is liable to pay specific gains tax under this 
-Division, the purchaser shall within 14 days of the date of sale– 
-(a) notify the Commissioner General of the transaction on a prescribed form 
-stating– 
-(i) the quantity and description of the shares being sold; and (ii) the amount of the consideration payable; and 
-(b) ascertain from the Commissioner Ge neral the amount of specific gains 
-tax payable; and 
-Income Tax 1959  s. 196L.
- 
- – 265 –  (c) pay to the Commissioner General the amount of specific gains tax 
-assessable in respect of any taxable gain under this Division. 
-196L. DEDUCTION BY PURCHASER. 
-The purchaser may deduct and retain for his own use so much of the 
-consideration payable for the shares as is necessary to pay the specific gains tax 
-payable under this Division. 
-196M. REBATE OF TAX PAID. 
-Where a vendor pays specific gains tax under this Division on any taxable gain 
-and that taxable gain is included in the income tax assessment of the vendor, the proportionate amount of the specific gains tax paid by the vendor in respect of the taxable gain shall be deducted from the tota l tax payable by that person and if that 
-proportionate amount exceeds that total tax payable, the Commissioner General 
-shall pay to that person the excess. 
-196N. OFFENCES. 
-Any purchaser or vendor who– 
-(a) fails to notify the Commissioner General of any transaction to which 
-this Division applies; or 
-(b) in notifying the Commissioner General makes a statement which is 
-false in any material particular, 
-is guilty of an offence. 
-Penalty: A fine not less than K200.00 and not exceeding K2,000.00 and in 
-addition the Court may order that person to pay an amount 
-equivalent to twice the specific gains tax which would have been 
-payable had the notification of sale been in accordance with this 
-Division. 
-196O. NOTICE OF ASSESSMENT. 
-Where a person is liable to pay specific gains tax under this Division, the 
-Commissioner General shall give to him notice of the assessment, and he shall forthwith pay the balance of sp ecific gains tax outstanding. 
-Division 14C. 
-Management Fee (Withholding) Tax. 
-196P. INTERPRETATION. 
-In this Division– 
-s. 196Q.  Income Tax 1959  
- 
- – 266 –  (a)255 [Repealed .] 
-(b) references to management fees paid  or the payment of management fees 
-includes management fees credited or the credit of management fees. 
-196Q. APPLICATION. 
-This Division applies to a taxable management fee that is paid to a non-
-resident after 8 November 1989 and that– 
-(a) is paid by a resident; or 
-(b) is paid by a non-resident, and– 
-(i) is, or is in part, an outgoing incurred by that person in carrying 
-on business in Papua New Guinea at or through a permanent establishment in Papua New Guinea; or 
-(ii) is not an outgoing incurred by that person in carrying on business 
-in another country at or through a permanent establishment in 
-that other country, 
-but does not apply to a taxable management fee that is paid to a non-resident to the 
-extent that it is derived by the non-resident in carrying on a business in Papua New 
-Guinea at or through a permanent establishment in Papua New Guinea. 
-196R. LIABILITY TO MANAGEMENT FEE (WITHHOLDING) TAX. 
-(1) A person who derives income to which this Division applies is liable to pay 
-tax upon that income at the rate declared by Act. 
-(2) Tax payable by a person in accordance with this Division is in addition to 
-any other tax payable by him upon income to which this Division does not apply. 
-196S. TAXABLE MANAGEMENT FEE. 
-In this Division, “taxable management fee”  means that part of a 
-management fee that is an allowable deduct ion after the application of Section 68AD. 
-196T. PAYMENT OF MANAGEMENT FEE (WITHHOLDING) TAX. 
-(1) Management fee (withholding) tax is  due and payable by the person liable 
-to pay the tax at the expiration of 21 days after the end of the month in which the 
-income to which the tax relates was derived by him or within such further period as 
-the Commissioner General, in special circumstances, allows. 
-(2) Management fee (withholding) tax, when it becomes due and payable, is a 
-debt due to the State and payable to the Commissioner General. 
-(3) Subject to Subsection (4), if any management fee (withholding) tax remains 
-u n p a i d  a f t e r  t h e  t i m e  w h e n  i t  b e c a m e  d u e and payable, additional tax is due and 
-                                         
-255 Section 196P Amended by No. 22 of 2004, s. 52.  
-Income Tax 1959  s. 196U.
- 
- – 267 –  payable at the rate of 20% per annum on the amount unpaid, computed from the due 
-date. 
-(4) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit the additional tax or  any part of the additional tax. 
-(5) Any unpaid management fee (withhol ding) tax, and any unpaid additional 
-tax payable under this section, may be sued for and recovered in a court of competent 
-jurisdiction by the Commissioner General suing in his official name. 
-(6) Subject to the provisions of Part V. 2, the ascertainment of the amount of 
-any management fee (withholding) tax shall not be deemed to be an assessment 
-within the meaning of any of the provisions of this Act. 
-(7) The Commissioner General may serve on a person, by post or otherwise, a 
-notice in which is specified– 
-(a) the amount of any management fee (withholding) tax that the 
-Commissioner General has ascertained is payable by that person; and 
-(b) the date on which that tax became due and payable. 
-(8) The production of a notice served under Subsection (7), or of a document 
-under the hand of the Commissioner General purporting to be a copy of such a notice, 
-is evidence that the amount of manageme nt fee (withholding) tax specified in the 
-notice or document became due and payabl e by the person on whom the notice was 
-served on the date so specified. 
-(9) Income upon which management fee (withholding) tax is payable is not 
-included in the assessable income of a person who is a non-resident. 
-196U. DEDUCTIONS FROM MANAGEMENT FEES. 
-A person who is liable to pay a taxable management fee to which this Division 
-applies shall before or at the time the management fee is paid make a deduction from 
-that management fee of an amount sufficient to pay the tax. 
-196V. PAYMENT TO COMMISSIONER GENERAL. 
-(1) Where a person has made a deductio n of management fee (withholding) tax 
-and that deduction was made, or purports to have been made, under Section 196U, 
-that person shall– 
-(a) within 21 days after the end of the month in which the deduction was 
-made, pay to the Commissioner Ge neral an amount equal to the 
-deduction; and 
-(b) subject to Subsection (2), before the expiration of two months after the 
-end of the financial year in which the deduction was made, furnish to 
-the Commissioner General a statement with respect to the deduction, in 
-a form authorized by the Commissioner General, signed by or on behalf 
-of the person who made the deduction; and 
-s. 196W.  Income Tax 1959  
- 
- – 268 –  (c) within 21 days after the end of the month in which the deduction was 
-made, furnish to the Commissioner General a remittance advice in the form authorized by the Commissioner General signed by or on behalf of the person who makes the deduction. 
-(2) The Commissioner General may by written notice– 
-(a) allow further time for the furnishing of; or 
-(b) waive the requirement to furnish, 
-a statement under Subsection (1)(b) or (c). 
-(3) A person, other than the State, who fails to comply with Subsection (1)(a) is 
-guilty of an offence. 
-Penalty: 
-256A fine of not less than K1,000.0 0 and not exceeding K50,000.00 or 
-imprisonment for a period not exceeding six months. 
-(4) A person, other than the State, who fails to comply with Subsection (1)(b) is 
-guilty of an offence. 
-Penalty: 257A fine of not less than K500.00 and not K5,000.00. 
-(5) Where an amount payable to the Commissioner General by a person under 
-this section remains unpaid after the expiration of the period within which, by this 
-section, it is required to be paid– 
-(a) that amount continues to be payable by that person to the 
-Commissioner General; and 
-(b) an additional amount is, in addition  to any other penalty to which that 
-person may be liable, payable by that person to the Commissioner 
-General at the rate of 20% per annum on the amount unpaid, computed 
-from the expiration of that period. 
-(6) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit any additional amount pay able under Subsection (5) or any part of 
-such an additional amount. 
-(7) A person making a payment in pursuance of this section shall be deemed to 
-have been acting under the authority of the taxpayer and of all other persons concerned and is, by force of this subsection, indemnified in respect of that payment. 
-196W. LIABILITY OF PERSON WHO FAILS TO MAKE DEDUCTIONS, ETC. 
-(1) Where a person has failed to make a deduction of management fee 
-withholding tax in accordance with Section 196U , that person is liable, in addition to 
-any other penalty to which he may be liable, to pay the Commissioner General– 
-(a) an amount equal to any unpaid management fee withholding tax 
-payable in respect of that management fee; and 
-                                         
-256 Section 196V Subsection (3) amended by No. 22 of 2004, s. 53.  
-257 Section 196V Subsection (4) amended by No. 22 of 2004, s. 53.  
-Income Tax 1959  s. 196X.
- 
- – 269 –  (b) an amount equal to any unpaid additional tax payable under Section 
-196T in respect of that management fee withholding tax. 
-(2) Where a person has paid to the Commissioner General an amount payable 
-by virtue of Subsection (1)(a), that person  may recover that amount from the person 
-liable to pay the management fee wi thholding tax under Section 196T. 
-(3) Where an amount payable under Subsection (1)(a) has been paid to the 
-Commissioner General, the person liable to pay the management fee withholding tax to which the amount relates is entitled to a credit equal to that amount. 
-(4) Where a person has paid to the Commissioner General an amount payable 
-by virtue of Subsection (1)(b) and the additi onal tax or part of the additional tax to 
-which the amount relates is remitted by the Commissioner General under Section 196T(4)– 
-(a) any credit under Subsection (3) that relates to the amount shall be 
-reduced by an amount equal to the additional tax that is remitted; and 
-(b) the Commissioner General shall pay to the person who paid the amount 
-to the Commissioner General an amount  equal to the additional tax that 
-is remitted. 
-(5) Where a person makes a deduction for the purposes of this Division or 
-purporting to be for those purposes from a management fee payment and fails to deal 
-with the amount so deducted in the manner required by this Division, he is deemed 
-to be a trustee for such deduction and is liable to pay that amount to the 
-Commissioner General. 
-(6) Where the property of that person ha s become vested in, or the control of 
-the property of that person has passed to, a trustee, then the trustee is liable to pay 
-the amount referred to in Subsection (5) to the Commissioner General. 
-(7) Notwithstanding anything contained in any other Act, an amount payable 
-to the Commissioner General by a trustee in pursuance of this section has priority over all other debts (other than amounts payable under Sections 196F(7), 285(3), 299K(1) and 311K(1)), whether preferential, secured and unsecured. 
-(8)
-258 259A person, who breaches a provision of this section, is guilty of an 
-offence. 
-Penalty: A fine of not less than K1,000.00 and not exceeding K50,000.00. 
-196X. RECOVERY OF AMOUNTS BY COMMISSIONER GENERAL. 
-(1) An amount payable to the Commissi oner General under Section 196V by a 
-person is a debt due to the State and payable to the Commissioner General and– 
-(a) that amount may be sued for and recovered in a court of competent 
-jurisdiction by the Commissioner General suing in his official name; or 
-                                         
-258 Section 196W Subsection (8) inserted by No. 22 of 2004, s. 54.  
-259 Section 196W Subsection (8) inserted by No. 22 of 2004, s. 54.  
-s. 196Y.  Income Tax 1959  
- 
- – 270 –  (b) a court before which proceedings are taken against that person for an 
-offence against this Division may order that person to pay that amount to the Commissioner General. 
-(2) The provisions of Section 333 apply in proceedings for the recovery of an 
-amount payable to the Commissioner General under this Division in the same way as 
-those provisions apply in proceedings for the recovery of a pecuniary penalty under 
-this Act. 
-(3) The provisions of Section 339 apply to an order for the payment of a sum of 
-money to the Commissioner General made under Subsection (1)(b) in the same way 
-as they apply to an order for the payment of a sum of money to the Commissioner 
-General made under Part VII. 
-Division 14D. 
-Training Levy. 
-196Y. INTERPRETATION. 
-In this Act, unless the contrary intention appears– 
-“approved business training course”  means an industrial, commercial or 
-business training course, seminar or  other form of training, which may 
-be full or part-time and which is approved by the Commissioner General as suitable for the purpose for which it was intended; 
-“pay-roll”  means all amounts paid by an employer, or provided as benefits to 
-an employee (in which case the taxable value of the benefit shall be 
-included in the pay-roll), which are subject to salary or wages tax or which would be subject to salary or wages tax if no salary or wages declaration had been lodged; 
-“qualifying training expenses”  means– 
-(a) the payment of salary or wages to a bona fide  apprentice 
-registered with the Apprenticeship Board under the 
-Apprenticeship and Trade Testing Act 1986 ; and 
-(b) the payment of salary and wages to an employee, being a citizen 
-receiving full-time professional training at– 
-(i) a Government traini ng institution; or 
-(ii) a recognised University or Technical College; or 
-(iii) a prescribed place of tertiary education; or 
-(iv) an approved business training course; and 
-(c) the payment of that part of salary or wages to citizen employees 
-receiving part-time professional training at an approved business 
-training course, which is proportionate to the time spent in 
-attending that course; and 
-Income Tax 1959  s. 196Y.
- 
- – 271 –  (d) the payment of expenses necessarily incurred by a citizen 
-employee in the course of, and as a result of, attendance at a professional training course at– 
-(i) a Government traini ng institution; or 
-(ii) a recognised University; or 
-(iii) a prescribed place of tertiary education; or 
-(iv) an approved business training course; and 
-(e) the payment of fees paid– 
-(i) to a Government training institution; or 
-(ii) to a recognised University; or 
-(iii) to a prescribed place of tertiary education; or 
-(iv) for an approved business training course, 
-on behalf of a citizen employee receiving professional training; and (f) the payment of salary or wages to training officers who are 
-engaged wholly and exclusively in training or educational 
-activities for citizen employees and who are not engaged directly 
-in the derivation of the assessable income of the taxpayer; and 
-(g) the payment of that part of salary or wages, paid to citizen 
-trainees receiving on-the-job training and trainers carrying out 
-such training, which is proportionate to the amount of time spent 
-on such training; and 
-(h) the cost of consumables, including books, stationery, workshop 
-materials and other similar aids used in the provision of training 
-to citizen employees; and 
-(i) the value of depreciation allowable in respect of plant, 
-machinery or other capital it ems used solely for citizen 
-training purposes; and 
-(j) the cost of running a full-time tertiary training institution, 
-provided that that institution ha s been approved by the National 
-Training Council as suitable for the purpose for which it was established; and 
-(k) the cost of any payments made to an educational institution for 
-the purpose of providing scholarships or other forms of training 
-assistance to citizens; and 
-(l) any other expenses which, in the opinion of the Commissioner 
-General, were necessarily incurred for the purpose of training of 
-citizen employees. 
-s. 196Z.  Income Tax 1959  
- 
- – 272 –  196Z. TRAINING LEVY. 
-(1) Subject to this Act, a tax by the name of training levy is imposed for– (a) the year of income that commenced on 1 January 1991; and 
-(b) each subsequent year, 
-and shall be payable at the rate of 2% of the amount of the annual pay-roll payable 
-by each employer. 
-(2)
-260 261Notwithstanding anything in this Act, training levy is not payable by 
-an employer whose pay-roll in a year of income is less than K200,000.00. 
-(3) The amount of training levy payable shall be reduced by any qualifying 
-training expenses incurred by the employer. 
-196ZA. NOTICE OF ASSESSMENT. 
-Where a person is liable to pay training levy under this Division, the 
-Commissioner General shall give to him notice of the assessment and he shall forthwith pay the balance of training levy outstanding. 
-Division 14E.
-262 
-.  .  .  .  .  .  .  .  
- 
-196ZB  - 196ZF263.  [Repealed. ] 
-Division 15. 
-Business Controlled Abroad. 
-197264. [ REPEALED .] 
-Division 15. 
-Agreements and Determination of Source of Certain Income. 
-197A. INTERPRETATION. 
-(1) In this Division, unless the contrary intention appears– 
-“acquire”  includes– 
-(a) acquire by way of purchase, exchange, lease, hire or hire-
-purchase; and 
-                                         
-260 Section 196Z(2) amended by No 46 of 2000.  
-261 Section 196Z(2) amended by No 46 of 2000.  
-262 Division III.14E repealed by No 36 of 1994, s3.  
-263 Division III.14E repealed by No 36 of 1994, s3;  Sectio n 196ZB repealed by No 36 of 1994, s3;  Section 196ZC 
-repealed by No 36 of 1994, s3;  Section 196ZD repealed by No 36 of 1994, s3;  Section 196ZE repealed by No 36 of 1994, s3;  Section 196ZF repealed by No 36 of 1994, s3. 
-264 Section 197 repealed by No 48 of 1987.  
-Income Tax 1959  s. 197A.
- 
- – 273 –  (b) obtain, gain or receive; 
-“agreement”  means any agreement, arrangement, transaction, 
-understanding or scheme, whether formal or informal, whether express or implied and whether or not enforceable, or intended to be enforceable, 
-by legal proceedings; 
-“derive”  includes gain or produce; 
-“expenditure”  includes loss or outgoing; 
-“income”  includes any amount that is, or may be, included in assessable 
-income or taken into account in calculating an amount that is, or may be, included in assessable income; 
-“permanent establishment” , in relation to a taxpayer, means– 
-(a) a place that is a permanent establishment of the taxpayer by 
-virtue of the definition “permane nt establishment” in Section 4; 
-or 
-(b) a place at which any property of the taxpayer is manufactured or 
-processed for the taxpayer, whether by the taxpayer or another 
-person; 
-“property”  includes– 
-(a) a chose in action; and 
-(b) any estate, interest, right or power, whether at law or in equity, 
-in or over property; and 
-(c) any right to receive income; and 
-(d) services; 
-“right to receive income”  means a right of a person to have income that will 
-or may be derived (whether from property or otherwise) paid to, applied 
-or accumulated for the benefit of, the person; 
-“services”  includes any rights, benefits, privileges or facilities and, without 
-limiting the generality of the foregoing, includes the rights, benefits, 
-privileges or facilities that are, or are to be, provided, granted or conferred under– 
-(a) an agreement for or in relation to– 
-(i) the performance of work (inc luding work of a professional 
-nature); or 
-(ii) the provision of, or the use or enjoyment of facilities for 
-amusement, entertainment, recreation or instruction; or 
-(iii) the conferring of rights, benefits or privileges for which 
-consideration is payable in the form of a royalty, tribute, 
-levy or similar exaction; or 
-s. 197B.  Income Tax 1959  
- 
- – 274 –  (iv) the carriage, storage or packaging of any property or the 
-doing of any other act in relation to property; 
-(b) an agreement of insurance; or 
-(c) an agreement between a banker and a customer of the bank 
-entered into in the course of the carrying on by the banker of any 
-business of banking; or 
-(d) an agreement for or in relation to the lending of moneys; 
-“supply”  includes– 
-(a) supply by way of sale, exchange, lease, hire or hire-purchase; and 
-(b) provide, grant or confer; 
-“taxpayer”  includes a partnership and a taxpayer in the capacity of a trustee. 
-(2) The definition of “taxpayer” in Subsection (1) shall not be taken to affect in 
-any way the interpretation of that expression where it is used in this Act other than 
-this Division. 
-(3) In this Division, unless the contrary intention appears– 
-(a) a reference to the supply or acquisition of property includes a reference 
-to agreeing to supply or acquire property; and 
-(b) a reference to consideration includes a reference to property supplied or 
-acquired as consideration and a reference to the amount of any such consideration is a reference to the value of the property; and 
-(c) a reference to the arm’s length consideration in respect of the supply of 
-property is a reference to the consideration in respect of the supply if 
-the property had been supplied under an agreement between independent parties dealing at arm’s length with each other in relation to the supply; and 
-(d) a reference to the arm’s length consideration in respect of the 
-acquisition of property is a reference to the consideration that might 
-reasonably be expected to have been given or agreed to be given in respect of the acquisition if the property had been acquired under an agreement between independent parties dealing at arm’s length with 
-each other in relation to the acquisition; and 
-(e) a reference to the supply or acquis ition of property under an agreement 
-includes a reference to the supply or acquisition of property in 
-connection with an agreement. 
-197B. OPERATION OF DIVISION. 
-(1) Nothing in the provisions of this Act other than this Division shall be taken 
-to limit the operation of this Division. 
-(2) In the application of this Division, the operation of Section 53A shall be 
-disregarded. 
-Income Tax 1959  s. 197C.
- 
- – 275 –  197C. INTERNATIONAL AGREEMENTS. 
-For the purposes of this Division, an agreement is an international agreement 
-if– 
-(a) a non-resident supplied or acquired property under the agreement 
-otherwise than in connection with a business carried on in Papua New 
-Guinea by the non-resident at or through a permanent establishment of 
-the non-resident in Papua New Guinea; or 
-(b) a resident carrying on a business outside Papua New Guinea supplied 
-or acquired property under the agr eement, being property supplied or 
-acquired in connection with that business. 
-197D. ARM’S LENGTH CONSIDERATION DEEMED TO BE RECEIVED OR 
-GIVEN. 
-(1) Where– (a) a taxpayer has supplied property under an international agreement; 
-and 
-(b) the Commissioner General, having regard to any connection between 
-any two or more of the parties to the agreement or to any other relevant 
-circumstances, is satisfied that the parties to the agreement, or any two 
-or more of those parties, were not dealing at arm’s length with each 
-other in relation to the supply; and 
-(c) consideration was received or receivable by the taxpayer in respect of 
-the supply but the amount of that consideration was less than arm’s 
-length consideration in respect of the supply; and 
-(d) the Commissioner General determines that this subsection should apply 
-in relation to the taxpayer in relation to the supply, 
-then, for all purposes of the application of  this Act in relation to the taxpayer, 
-consideration equal to the arm’s length consideration in respect of the supply shall be 
-deemed to be the consideration received or receivable by the taxpayer in respect of 
-the supply. 
-(2) Where– 
-(a) a taxpayer has supplied property under an international agreement; 
-and 
-(b) the Commissioner General, having regard to any connection between 
-any two or more of the parties to the agreement or to any other relevant 
-circumstances, is satisfied that the parties to the agreement, or any two 
-or more of those parties, were not dealing at arm’s length with each 
-other in relation to supply; and 
-(c) no consideration was received or receivable by the taxpayer in respect of 
-the supply; and 
-s. 197E.  Income Tax 1959  
- 
- – 276 –  (d) the Commissioner General determines that this subsection should apply 
-in relation to the taxpayer in relation to the supply, 
-then, for all purposes of the application of  this Act in relation to the taxpayer, 
-consideration equal to the arm’s length consideration in respect of the supply shall be deemed to have been received and receivable by the taxpayer in respect of the supply 
-at the time when the property was supplied or, as the case requires, any of the 
-property was first supplied, or at such later time or times as the Commissioner 
-General considers appropriate. 
-(3) Where– 
-(a) a taxpayer has acquired property under an international agreement; 
-and 
-(b) the Commissioner General, having regard to any connection between 
-any two or more of the parties to the agreement or to any other relevant 
-circumstances, is satisfied that the parties to the agreement, or any two 
-or more of those parties, were not dealing at arm’s length with each 
-other in relation to the acquisition; and 
-(c) the taxpayer gave or agreed to gi ve consideration in respect of the 
-acquisition and the amount of that consideration exceeded the arm’s 
-length consideration in respect of the acquisition; and 
-(d) the Commissioner General determines that this subsection should apply 
-in relation to the taxpayer in relation to the acquisition. 
-then, for all purposes of the application of  this Act in relation to the taxpayer, 
-consideration equal to the arm’s length consideration in respect of the acquisition shall be deemed to be the consideration given or agreed to be given by the taxpayer in respect of the acquisition. 
-(4) For the purposes of this section, where, for any reason (including an 
-insufficiency of information available to the Commissioner General), it is not possible or not practicable for the Commissioner General to ascertain the arm’s length consideration in respect of the supply or acquisition of property, the arm’s length 
-consideration in respect of the supply or acquisition shall be deemed to be such 
-amount as the Commissioner General determines. 
-197E. DETERMINATION OF SOURCE OF INCOME. 
-(1) Where– 
-(a) by the application of Section 197D in relation to a taxpayer other than a 
-partnership or trustee, the arm’s length consideration in respect of the 
-supply or acquisition of property by the taxpayer is deemed to have been 
-received or receivable or received and receivable or to have been given 
-or agreed to be given, as the case may be; and 
-(b) a question arises whether, and if so, as to the, extent to which– 
-Income Tax 1959  s. 197E.
- 
- – 277 –  (i) any income, being that consideration, is derived by the taxpayer 
-from sources in Papua New Guinea or sources out of Papua New Guinea; or 
-(ii) any income in the calculation of which that consideration is taken 
-into account is derived by the taxpayer from sources in Papua 
-New Guinea or sources out of Papua New Guinea; or 
-(iii) that consideration is expenditure incurred by the taxpayer in 
-deriving income from sources in  Papua New Guinea or sources 
-out of Papua New Guinea, 
-the income or expenditure shall be deemed, for all purposes of this Act, to have been 
-derived or to have been incurred in derivi ng income, as the case may be, from such 
-source, or from such sources and in such proportions, as the Commissioner General determines. 
-(2) Where– 
-(a) by the application of Section 197D in relation to the taxpayer being a 
-partnership, the arm’s length consideration in respect of the supply or 
-acquisition of property by the taxpayer  is deemed to have been received 
-or receivable or received and receivable, or to have been given or agreed 
-to be given, as the case may be; and 
-(b) in determining the net income, exempt income or partnership loss of the 
-taxpayer or the extent to which the individual interest of a partner or 
-the net income, exempt income or partnership loss of the taxpayer is 
-attributable to sources in Papua New Guinea, a question arises 
-whether, and if so, as to the extent to which– 
-(i) any income, being that consideration, is derived by the taxpayer 
-from sources in Papua New Guinea or sources out of Papua New 
-Guinea; or 
-(ii) any income in the calculation of which that consideration is taken 
-into account is derived by the taxpayer from sources in Papua 
-New Guinea or sources out of Papua New Guinea; or 
-(iii) that consideration is expenditure incurred by the taxpayer in 
-deriving income from sources in  Papua New Guinea or sources 
-out of Papua New Guinea, 
-the income or expenditure shall be deemed, for all purposes of this Act, to have been 
-derived or to have been incurred in derivi ng income, as the case may be, from such 
-source, or from such sources and in such proportions, as the Commissioner General 
-determines. 
-(3) Where– 
-(a) by the application of Section 197D in relation to a taxpayer being the 
-trustee of a trust estate, the arm’s length consideration in respect of the 
-supply or acquisition of property by the taxpayer is deemed to have been 
-s. 197E.  Income Tax 1959  
- 
- – 278 –  received or receivable or received and receivable, or to have been given 
-or agreed to be given, as the case may be; and 
-(b) in determining the net income or exempt income of the trust estate or 
-the extent to which the share of a beneficiary of the net income or 
-exempt income of the trust estate is attributable to sources in Papua 
-New Guinea, a question arises whether, and if so, as to the extent to 
-which– 
-(i) any income, being that consideration, is derived by the taxpayer 
-from sources in Papua New Guinea or sources out of Papua New 
-Guinea; or 
-(ii) any income in the calculation of which that consideration is taken 
-into account is derived by the taxpayer from sources in Papua New Guinea or sources out of Papua New Guinea; or 
-(iii) that consideration is expenditure incurred by the taxpayer in 
-deriving income from sources in  Papua New Guinea or sources 
-out of Papua New Guinea, 
-the income or expenditure shall be deemed, for all purposes of this Act, to have been 
-derived or to have been incurred in derivi ng income, as the case may be, from such 
-source, or from such sources and in such proportions, as the Commissioner General 
-determines. 
-(4) Where– 
-(a) a taxpayer other than a partnership or trustee is a resident and carries 
-on a business in a country other than Papua New Guinea at or through 
-a permanent establishment of the taxpayer in that other country or is a 
-non-resident and carries on a business in Papua New Guinea at or 
-through a permanent establishment of the taxpayer in Papua New 
-Guinea; and 
-(b) a question arises whether, and if so, as to the extent to which– 
-(i) any income derived by the taxpayer is derived from sources in 
-Papua New Guinea or sources out of Papua New Guinea; or 
-(ii) any expenditure incurred by the taxpayer is incurred in deriving 
-income from sources in Papua New Guinea or sources out of Papua New Guinea; and 
-(c) none of the preceding provisions of this section applies in relation to 
-determination of that question; and 
-(d) that question, if determined on the basis of the return furnished by the 
-taxpayer, would have a tax result more favourable to the taxpayer than 
-the result that would occur if that question were determined in 
-accordance with this subsection; and 
-(e) in the opinion of the Commissioner General, the derivation of the 
-income or the incurring of the expendit ure is attributable, in whole or in 
-Income Tax 1959  s. 197E.
- 
- – 279 –  part, to activities carried on by the taxpayer at or through the 
-permanent establishment, 
-the income or expenditure shall be deemed, for all purposes of this Act, to have been 
-derived or to have been incurred in derivi ng income, as the case may be, from such 
-source, or from such sources and in such proportions, as the Commissioner General 
-determines. 
-(5) Where– (a) a taxpayer– 
-(i) is a partnership and carries on business in a country other than 
-Papua New Guinea at or through a permanent establishment of 
-the taxpayer in that other country; or 
-(ii) carries on a business in Papua New Guinea at or through a 
-permanent establishment of the taxpayer in Papua New Guinea and is a partnership in which any of the partners is a non-
-resident; and 
-(b) in determining the net income, exempt income or partnership loss of the 
-taxpayer or the extent to which the individual interest of a partner in 
-the net income, exempt income or partnership loss of the taxpayer is 
-attributable to sources in Papua New Guinea, a question arises 
-whether, and if so, as to the extent to which– 
-(i) any income derived by the taxpayer is derived from sources in 
-Papua New Guinea or sources out of Papua New Guinea; or 
-(ii) any expenditure incurred by the taxpayer is incurred in deriving 
-income from sources in Papua New Guinea or sources out of 
-Papua New Guinea; and 
-(c) none of the preceding provisions of th is section applies in relation to the 
-determination of that question; and 
-(d) that question, if determined on the basis of the return furnished by the 
-taxpayer, would have a tax result more favourable to a taxpayer than 
-the result that would occur if that question were determined in 
-accordance with this subsection; and 
-(e) in the opinion of the Commissioner General, the derivation of the 
-income or the incurring of the expendit ure is attributable, in whole or in 
-part, to activities carried on by the taxpayer at or through the 
-permanent establishment, 
-the income or expenditure shall be deemed, for all purposes of this Act, to have been 
-derived or to have been incurred in derivi ng income, as the case may be, from such 
-source, or from such sources and in such  proportions as the Commissioner General 
-determines. 
-(6) Where– 
-(a) a taxpayer– 
-s. 197E.  Income Tax 1959  
- 
- – 280 –  (i) is the trustee of a trust estate and carries on a business in a 
-country other than Papua New Guinea at or through a permanent establishment of the taxpayer in that other country; or 
-(ii) carries on a business in Papua New Guinea at or through a 
-permanent establishment of the taxpayer in Papua New Guinea 
-and is the trustee of a trust estate of which any of the beneficiaries is a non-resident; and 
-(b) in determining the net income or exempt income of the trust estate or 
-the extent to which the share of a beneficiary of the net income or 
-exempt income of the trust estate is attributable to sources in Papua 
-New Guinea, a question arises whether, and if so, as to the extent to 
-which– 
-(i) any income derived by the taxpayer is derived from sources in 
-Papua New Guinea or sources out of Papua New Guinea; or 
-(ii) any expenditure incurred by the taxpayer is incurred in deriving 
-income from sources in Papua New Guinea or sources out of Papua New Guinea; and 
-(c) none of the preceding provisions of this section applies in relation to the 
-determination of that question; and 
-(d) that question, if determined on the basis of the return furnished by the 
-taxpayer, would have a tax result more favourable than the result that 
-would occur if that question were de termined in accordance with this 
-subsection; and 
-(e) in the opinion of the Commissioner General, the derivation of the 
-income or the incurring of the expendit ure is attributable, in whole or in 
-part, to activities carried on by the taxpayer at or through the 
-permanent establishment, 
-the income or expenditure shall be deemed, for all purposes of this Act, to have been 
-derived or to have been incurred in derivi ng income, as the case may be, from such 
-source, or such sources and in such proportions, as the Commissioner General 
-determines. 
-(7) In the application of the preceding provisions of this section in determining 
-the source or sources of any income derived by a taxpayer or the extent to which 
-expenditure incurred by the taxpayer was incurred in deriving income from a 
-particular source or sources, the Comm issioner General shall have regard to– 
-(a) the nature and extent of any relevant business carried on by the 
-taxpayer and the place or places at which the business is carried on; and 
-(b) if any relevant business carried on by the taxpayer is carried on at or 
-through a permanent establishmen t–the circumstances that would 
-have, or might reasonably be expected to have, existed if the permanent 
-Income Tax 1959  s. 197F.
- 
- – 281 –  establishment were a distinct and separate entity dealing at arm’s 
-length with the taxpayer and other persons; and 
-(c) such other matters as the Commis sioner General considers relevant. 
-(8) A reference in this section to expenditure incurred by a taxpayer in 
-deriving income includes a reference to expenditure incurred by the taxpayer in 
-carrying on a business for the purpose of deriving income. 
-(9) In determining for the purposes of this section whether a question of the 
-kind specified in Paragraph (1)(b), (2)(b), (3)(b), (4)(b), 5(b) or (6)(b) arises, Part III.2.C shall be disregarded. 
-197F. CONSEQUENTIAL ADJUSTMENTS TO ASSESSABLE INCOME AND 
-ALLOWABLE DEDUCTIONS. 
-(1) Where, by reason of the application of Section 197D in relation to the 
-supply or acquisition of property by a ta xpayer, an amount is included in the 
-assessable income of the taxpayer of a year of income or a deduction is not allowable 
-or is not, in part, allowable, to the taxpayer in respect of a year of income, the 
-Commissioner General may, in relation to any taxpayer (in this subsection referred 
-to as the “relevant taxpayer” )– 
-(a) if, in the opinion of the Commissioner General– 
-(i) there has been included, or would but for this subsection be 
-included in the assessable income of the relevant taxpayer of a 
-year of income an amount that would not have been included or 
-would not be included, as the case may be, in the assessable income of the relevant taxpayer of that year of income if the property had been supplied or acquired, as the case may be, under an agreement between independent parties dealing at 
-arm’s length with each other in relation to the supply or 
-acquisition; and 
-(ii) it is fair and reasonable that that amount or a part of that 
-amount should not be included in the assessable income of the relevant taxpayer of that year of income, 
-determine that that amount or that part of that amount, 
-as the case may be should not have been included or shall not be included, as the case may be, in the assessable i n c o m e  o f  t h e  r e l e v a n t  t a x p a y e r  o f  t h a t  y e a r  o f  i n c o m e ;  
-and 
-(b) if, in the opinion of the Commissioner General– 
-(i) an amount would have been allowed or would be allowable to the 
-relevant taxpayer as a deduction in relation to a year of income if 
-the property had been supplied or acquired, as the case may be, 
-under an agreement between independent parties dealing at 
-arm’s length with each other in relation to the supply or 
-s. 197F.  Income Tax 1959  
- 
- – 282 –  acquisition, being an amount that was not allowed or would not, 
-but for this subsection, be allowable, as the case may be, as a deduction to the relevant taxpayer in relation to that year of income; and 
-(ii) it is fair and reasonable that that amount or a part of that 
-amount should be allowable as a deduction to the relevant 
-taxpayer in relation to that year of income, 
-determine that that amount or that part of that amount, 
-as the case may be, should have been allowed or shall be 
-allowable, as the case may be, as a deduction to the 
-relevant taxpayer in relation to that year of income, 
-and the Commissioner General shall take su ch action as he considers necessary to 
-give effect to any such determination. 
-(2) Where the Commissioner General makes a determination under Subsection 
-(1) by virtue of which an amount is allowed as a deduction to a taxpayer in relation to 
-a year of income, that amount shall be d eemed to be so allowed as a deduction by 
-virtue of such provision of this Act as the Commissioner General determines. 
-(3) Where– 
-(a) by reason of the application of Section 197D in relation to the supply or 
-acquisition of property by a taxpaye r, an amount is included in the 
-assessable income of the taxpayer of a year of income or a deduction is 
-not allowable or is not, in part, allowable, to the taxpayer in respect of a 
-year of income; and 
-(b) in the opinion of the Commissioner General, an amount of tax has 
-become payable and has been paid in respect of interest paid to a 
-taxpayer (in this subsection referred to as the “relevant taxpayer” ), 
-being tax that would not have become payable if the property had been supplied or acquired by the first-mentioned taxpayer under an agreement between independent parties dealing at arm’s length with each other in relation to the supply or acquisition; and 
-(c) in the opinion of the Commissioner General, it is fair and reasonable 
-that that amount of tax or part of that amount of tax should not have become payable by the relevant taxpayer, 
-the Commissioner General may determine that that amount of tax or that part of 
-that amount of tax, as the case may be, should not have become payable by the 
-relevant taxpayer and the Commissioner General shall take such action as he considers necessary to give effect to any such determination. 
-(4) Where, at any time, a taxpayer considers that the Commissioner General 
-ought to make a determination under Subsection (1) or (3) in relation to the 
-taxpayer, the taxpayer may post to or lodge with the Commissioner General a 
-request in writing for the making by the Commissioner General of a determination under the subsection concerned. 
-Income Tax 1959  s. 197G.
- 
- – 283 –  (5) The Commissioner General shall consider the request and serve on the 
-taxpayer, by post or otherwise, a written notice of his decision on request. 
-(6) If the taxpayer is dissatisfied with the Commissioner General’s decision on 
-the request, the taxpayer may, within 60 days after the service on the taxpayer of notice of the decision of the Commissioner General, post to or lodge with the 
-Commissioner General an objection in writ ing against the decision stating fully and 
-in detail the grounds on which the taxpayer relies. 
-(7) The provisions of Part V.2 (other than Section 245) apply in relation to an 
-objection made under Subsection (6) in li ke manner as those provisions apply in 
-relation to an objection against an assessment. 
-197G. MODIFIED APPLICATION OF PART III.2.C. 
-Where– 
-(a) by the application of Section 197D in relation to a taxpayer, the arm’s 
-length consideration in respect of th e supply or acquisition of property 
-by the taxpayer is deemed to have been received or receivable or 
-received and receivable, or to have been given or agreed to be given, as 
-the case may be; or 
-(b)  S e c t i o n  1 9 7 E  h a s  b e e n  a p p l i e d  i n  r e l a t i o n  t o  a n y  i n c o m e  d e r i v e d  b y  a  
-taxpayer or any expenditure incurred by a taxpayer, 
-that consideration, income or expenditure, as the case may be, shall not be taken into 
-account in the application of Part III.2.C in relation to the taxpayer or, where the 
-taxpayer is a partnership or the trustee of a trust estate, in relation to a partner in 
-the partnership or a beneficiary of the trust estate, as the case may be. 
-Division 16.
-265 
-.  .  .  .  .  .  .  .  
- 
-198 - 201266.  [Repealed. ] 
-Division 17. 
-Insurance with Non-Residents. 
-202. DEFINITIONS. 
-In this Division– 
-“insurance contract”  means a contract or guarantee whereby liability is 
-undertaken, contingent upon the happening of a specified event, to pay 
-any money or make good any loss or damage, but does not include a 
-contract of life assurance; 
-                                         
-265 Division III.16 repealed  by No 48 of 1987.  
-266 Division III.16 repealed by No 48 of 1987;  Section 198 repeal ed by No 48 of 1987;  Se ction 199 repealed by No 48 
-of 1987;  Section 200 repealed by No 48 of 1987;  Section 201 repealed by No 48 of 1987.  
-s. 203.  Income Tax 1959  
- 
- – 284 –  “insured event”  means an event upon the happening of which the liability 
-under an insurance contract arises; 
-“insured person”  means a person with whom an insurance contract is 
-entered into by an insurer; 
-“insured property”  means the property the subject of an insurance contract 
-made or given by an insurer; 
-“insurer”  means a non-resident who undertakes liability under an insurance 
-contract. 
-203. INCOME DERIVED BY NON-RESIDENT INSURER. 
-(1) Where– 
-(a) an insured person, whether a resident  or non-resident, has entered into 
-an insurance contract with an insurer; and 
-(b) the insured property at the time of the making of the contract is 
-situated in Papua New Guinea or the insured event is one that can 
-happen only in Papua New Guinea, 
-the premium paid or payable under the contract shall– 
-(c) be included in the assessable income of the insurer; and 
-(d) shall be deemed to be derived by him from sources in Papua New 
-Guinea, 
-and, unless the contract was made by a principal office or branch established by the 
-insurer in Papua New Guinea, this Division applies to that premium. 
-(2) Where– 
-(a) an insured person who is a resident has entered into an insurance 
-contract with an insurer; and 
-(b) an agent or representative in Papu a New Guinea of the insurer was in 
-any way instrumental in inducing the entry of the insured person into 
-that contract, 
-any premium paid or payable under the contract shall– 
-(c) wherever the insured property is situated or the insured event may 
-happen, be included in the assessable income of the insurer; and 
-(d) be deemed to be derived by him from sources in Papua New Guinea, 
-and, unless the contract was made by a principal office or branch established by the 
-insurer in Papua New Guinea, this Division applies to that premium. 
-(3)267 [Repealed .] 
-                                         
-267 Section 203(3) repealed by No 36 of 1976.  
-Income Tax 1959  s. 204.
- 
- – 285 –  204. TAXABLE INCOME OF NON-RESIDENT INSURER. 
-(1) Subject to Subsection (2), the insure r shall be deemed to have derived in 
-any year, in respect of the premiums paid or payable in that year under those contracts, a taxable income equal to 10% of the total amount of those premiums. 
-(2) Where the actual profit or loss derive d or made by the insurer in respect of 
-those premiums is established to the satisfaction of the Commissioner General, the 
-taxable income of the insurer in respect of that profit, or the amount of the loss so 
-made by him, shall, subject to this Act, be calculated by reference to receipts and 
-expenditure taken into account in calculating that profit or loss. 
-205. LIABILITY OF AGENTS OF INSURER. 
-(1) The insured person and any person in  Papua New Guinea acting on behalf 
-of the insurer shall be deemed to be the agents of the insurer, and are jointly and 
-severally liable as such for the purposes of this Act. 
-(2) If either of those persons pays or  credits to the insurer any amount in 
-respect of the insurance contract before  arrangements have been made to the 
-satisfaction of the Commissioner General for the payment of any income tax that has 
-been or may be assessed under this Division in respect of that amount, that person is 
-personally liable to pay that tax. 
-206. DEDUCTION OF PREMIUMS. 
-Notwithstanding any other provision of this Act, no such premium is an 
-allowable deduction to the insured person unless arrangements have been made to 
-the satisfaction of the Commissioner General for the payment of any income tax that 
-has been or may be assessed in respect of that premium. 
-207. EXPORTER TO FURNISH INFORMATION. 
-A person who exports any goods from Papua New Guinea shall furnish to a 
-Collector of Customs for transmission to the Commissioner General a copy of the 
-customs entry for those goods, and shall show on the entry such information as is 
-prescribed regarding the insurance of those goods. 
-208. RATE IN SPECIAL CIRCUMSTANCES. 
-Where the insurer satisfies the Commis sioner General that, on account of 
-special circumstances, it is necessary that the rate of tax payable by him under this 
-Division should be ascertained at the ti me when premiums are paid to him, the 
-Commissioner General may direct that the tax so payable in respect of premiums 
-paid during any fiscal year shall be calculated at the rate that would have been 
-payable if an assessment had been made in respect of those premiums at the date when they were paid. 
-s. 209.  Income Tax 1959  
- 
- – 286 –  209. REINSURANCE WITH NON-RESIDENTS. 
-(1) Notwithstanding anything contained in this Act, but subject to this section, 
-where a person carrying on the business of insurance in Papua New Guinea reinsures out of Papua New Guinea the whole or part of any risk with a non-resident– 
-(a) any premium paid or credited in respect of the reinsurance– 
-(i) is not an allowable deduction to the person carrying on the 
-business of insurance in Papua New Guinea; and 
-(ii) shall not be included in the as sessable income of the non-resident; 
-and 
-(b) the income of the person carrying on the business of insurance in Papua 
-New Guinea shall not include sums recovered from that non-resident in 
-respect of a loss on a risk so reinsured. 
-(2) A person carrying on the business of insurance in Papua New Guinea who 
-reinsures out of Papua New Guinea the whole or part of a risk with a non-resident 
-may elect, in accordance with this section, that the provisions of Subsection (1) shall 
-not be applied in arriving at his taxable income, and, upon that person so making an 
-election– 
-(a) those provisions do not apply in arriving at his taxable income of a year 
-of income to which the election applies; and 
-(b) that person is liable to furnish returns, and to pay tax, in accordance 
-with Subsection (3), as agent for all non-residents with whom he so reinsures. 
-(3) Where a person makes an election under Subsection (2), he shall, subject to 
-Subsection (5), be assessed and is liable to pay tax as agent, on an amount equal to 
-10% of the sum of the gross amounts of the premiums paid or credited by him in the 
-year of income (being a year of income to which the election applies) to non-residents 
-in respect of all such reinsurances, as if that amount were the taxable income of a 
-non-resident company (not being a privat e company) not carrying on business in 
-Papua New Guinea by means either of a principal office or a branch. 
-(4) A person who has made an election under this section shall, as agent, 
-furnish to the Commissioner General, within the prescribed time, or within such further time as the Commissioner General allows, in respect of every year of income to which the election applies– 
-(a) a return showing the gross amounts of the premiums paid or credited by 
-him to non-residents in respect of all such reinsurances; or 
-(b) two returns, of which– 
-(i) one shall show the gross amounts of the premiums paid or 
-credited by him to non-residents that are companies; and 
-(ii) the other shall show the gross amounts of the premiums paid or 
-credited by him to non-residents who are not companies. 
-Income Tax 1959  s. 209.
- 
- – 287 –  (5) Where returns are furnished by a person in accordance with Subsection 
-(4)(b), there shall be excluded from the amount on which that person shall be 
-assessed and is liable to pay tax as agent in pursuance of Subsection (3) an amount equal to 10% of the sum of the gross premiums properly shown in the return specified in Subsection (4)(b)(ii), and that person shall,  in addition to any other tax that he is 
-liable under this section to pay as agent, be assessed and liable to pay tax as agent on 
-the amount so excluded as if it were the taxable income of a non-resident company 
-(being a private company) not carrying on business in Papua New Guinea by means 
-either of a principal office or a branch. 
-(6) An election for the purposes of this section shall– 
-(a) be made in writing; and 
-(b) be signed, in the case of a company, by the public officer of the company; 
-and 
-(c) be delivered to the Commissioner General on or before the last day for 
-the furnishing of the taxpayer’s return of income of the year of income in 
-respect of which the election is first to apply, or within such further time as the Commissioner General allows; and 
-(d) first apply in respect of a year of income which shall be specified in the 
-election; and 
-(e) apply in respect of all subsequent years of income. 
-(7) An assessment for the purposes of Subsection (3) or (5) shall be made and 
-notified separately from any other assessment. 
-(8) Where a person is liable, in pursuance of an assessment for the purposes of 
-this section, to pay tax, in respect of an y premiums, as agent for more than one non-
-resident, the amount that he is liable to pay as agent for any one of those non-
-residents is so much of the tax so payable as bears to the whole of that tax the same 
-proportion as the total amount of such of those premiums as were paid to that non-resident bears to the total amount of those premiums. 
-(9) Where a person is or may become liable under this section to pay tax as 
-agent for a non-resident in respect of any premium paid or credited by him to that 
-non-resident– 
-(a) he shall, for the purposes of Section 355, be deemed to have received the 
-premium in his representative capacity immediately before it was so paid or credited; and 
-(b) if he pays or credits the premium before arrangements have been made 
-to the satisfaction of the Commissioner General for the payment of any 
-tax th at may be assessed in respect of that pr emium, he is per sonally 
-liable to pay that tax. 
-s. 210.  Income Tax 1959  
- 
- – 288 –  Division 18. 
-Abnormal Income of Authors and Inventors. 
-210. APPLICATION OF DIVISION. 
-(1) Subject to Subsection (2), this Divi sion applies to a taxpayer who is the 
-author of a literary, dramatic, musical or artistic work or the inventor of an 
-invention. 
-(2) This Division does not apply where the taxpayer is a company, except 
-where, in respect of abnormal income, it is assessable as a trustee. 
-211. ABNORMAL INCOME. 
-(1) For the purposes of this Division, the abnormal income of a taxpayer to 
-whom this Division applies is so much of the assessable income of the taxpayer of the year of income as consists of– 
-(a) lump sum earnings of the taxpayer; and 
-(b) that part, if any, of the aggregat e of the recurrent earnings of the 
-taxpayer derived during the year of income that exceeds– 
-(i) one-third of the aggregate of the recurrent earnings of the 
-taxpayer included in his assessable income of each of the three 
-years of income immediately preceding the year of income; or 
-(ii) K1,000.00, 
-whichever is the greater. 
-(2) For the purposes of Subsection (1)(b), recurrent earnings of a taxpayer 
-received in any of the three years immediat ely preceding the first year of income to 
-which this Act applies, being earnings that would, if this Act had commenced to have 
-effect at the commencement of the first of those three preceding years and had 
-applied to income of each of those years, have been included in his assessable income of the year in which he received those earnings, shall be treated as if those earnings were recurrent earnings included in his assessable income of that year. 
-(3) In this section– 
-“lump sum earnings”  means an amount received in a lump sum by the 
-taxpayer– 
-(a) as consideration– 
-(i) for the assignment, in whole or in part, of, or for the grant 
-of an interest by licence in, the copyright in a literary, 
-dramatic, musical or artistic work of which the taxpayer is 
-the author or the patent for an invention of which the 
-taxpayer is the inventor; or 
-Income Tax 1959  s. 212.
- 
- – 289 –  (ii) for an assignment by virtue of which the assignee has the 
-right to make an application for a patent for an invention of which the taxpayer is the inventor; or 
-(b) as an advance on account of royalties in respect of such a 
-copyright or patent, not being an advance that is subject to a 
-condition as to repayment; or 
-(c) as a prize in respect of such a work or invention; 
-“recurrent earnings”  means an amount (other th an lump sum earnings or 
-remuneration for the employment of, or for services rendered by, the 
-taxpayer) received, by way of royalties or otherwise, by the taxpayer in 
-respect of, or in respect of the copyright in, a literary, dramatic, musical or artistic work of which the taxpayer is  the author or in respect of, or in 
-respect of the patent, for, an invention of which the taxpayer is the 
-inventor. 
-212. DETERMINATION OF NOTIONAL INCOME. 
-(1) Where the assessable income derived during the year of income by a 
-taxpayer, to whom this Division applies in cludes abnormal income, he may, on or 
-before the date of lodgment of his return of income in respect of the year of income or on or before such later date as the Commissioner General determines, apply in writing to the Commissioner General for the determination under this Division of a 
-notional income in respect of the year of income. 
-(2) Where a taxpayer makes an application to the Commissioner General in 
-accordance with Subsection (1), the succeeding subsections apply for the 
-determination of a notional income for the purposes of any Act whereby a rate of tax 
-upon the taxable income of a taxpayer is fixed by reference to a notional income. 
-(3) Subject to Subsection (5), where the taxable income of the taxpayer is 
-greater than his abnormal income, the notional income is the amount ascertained by deducting from the taxable income an amo unt equal to two-thirds of the abnormal 
-income. 
-(4) Subject to Subsection (5), where the taxable income of the taxpayer is not 
-greater than his abnormal income, the notional income is an amount equal to one-
-third of the taxable income. 
-(5) Where Section 117(2) applies in respect of the taxpayer, the notional 
-income is, in lieu of the notional income determined in accordance with that 
-subsection– 
-(a) where the notional income determined in accordance with that 
-subsection is greater than the abnormal income of the taxpayer–the 
-amount ascertained by deducting from the notional income so 
-determined an amount equal to two- thirds of the abnormal income; or 
-s. 213.  Income Tax 1959  
- 
- – 290 –  (b) where the notional income determined in accordance with that 
-subsection is not greater than the abnormal income of the taxpayer–an amount equal to one-third of the notional income so determined. 
-213. JOINT AUTHORS AND INVENTORS. 
-A reference in this Division to the author of a literary, dramatic, musical or 
-artistic work or to the inventor of an invention includes a reference to one of two or 
-more joint authors of such a work or to one of two or more joint inventors of an 
-invention, as the case may be. 
-Division 18A. 
-Concessional Rebates. 
-213A. INTERPRETATION OF DIVISION 18A. 
-(1) In this Division– 
-“dependant”  means a person who is– 
-(a) a spouse of the taxpayer; or 
-(b) an unmarried child less than 16 years of age; or 
-(c) a student child; or 
-(d) an invalid relative; or 
-(e) a parent of the taxpayer or of his spouse, where the parent is a 
-resident of Papua New Guinea; 
-“invalid relative”  means a person who is not less than 16 years of age and is 
-a child, brother or sister of the taxpayer and in respect of whom the 
-taxpayer produces to the Commissioner General a certificate issued by a 
-medical officer of the Public Service certifying that the person is 
-permanently incapacitated from work; 
-“separate net income” – 
-(a) does not include an allowance under Clause 10 of the Public 
-Service (Overseas) Officers Allowances Determination 1964; and 
-(b) does not include child endowment paid under the Social Services 
-Act 1947, as in force from time to time, of Australia; and 
-(c) in the case of a child under 16 years of age or a student– 
-(i) includes the value of any assistance (consisting of money, 
-accommodation or maintenance) provided to him in connection with his education; and 
-(ii) does not include the value or amount of any scholarship, 
-bursary, exhibition or prize except to the extent that it 
-consists of assistance in the form of accommodation or maintenance; 
-Income Tax 1959  s. 213B.
- 
- – 291 –  “student”  means a person who is not less than 16 years of age but is less than 
-25 years of age and is receiving full-time education at a school, college or university. 
-(2) For the purposes of this Division, where two persons have been married in 
-accordance with custom, the Commissioner General may treat each of those persons 
-as being the spouse of the other. 
-213B. REBATE ALLOWABLE TO RESIDENT ONLY. . 
-A rebate under this Division is allowable only where the taxpayer is a 
-resident. 
-213C. NON-APPLICATION OF DIVISION. 
-This Division does not apply to– (a) assessment of salary or wages ta x imposed under Subdivision III.2.B by 
-virtue of the allowance of concessional rebates being incorporated within 
-Schedule 1 to the Income Tax (Salary or Wa ges Tax) (Rates) Act 1979 ; or 
-(b)
-268 assessments of income other than salary or wages where the total of 
-income includes salary or wages in excess of K17,072.00, 
-except to the extent that the provisions of the Division relating to a class or classes of 
-dependants apply for the purposes of making a prescribed declaration or except for 
-purposes of the Notes in Schedule 1 of the Income Tax (Salary or Wages Tax) (Rates) 
-Act 1979 . 
-213D. ENTITLEMENT TO REBATE FOR DEPENDANTS. 
-(1) Subject to Section 213E, where during the year of income a taxpayer wholly 
-maintains a dependant, he is entitled to a rebate, in his assessment of tax, equal to– 
-(a) in respect of one such dependant– 
-(i) 15% of the amount of the tax assessed; or 
-(ii) K450.00, 
-whichever is the lesser amount but being not less than 
-K45.00; and 
-(b) in respect of each other such dependant– 
-(i) 10% of the amount of tax assessed; or 
-(ii) K300.00, 
-whichever is the lesser amount but not being less than 
-K30.00 for each such dependant. 
-                                         
-268 Section 213C(b) amended by No 46 of 2000.  
-s. 213E.  Income Tax 1959  
- 
- – 292 –  (2) For the purposes of this Division a dependant shall be deemed to be wholly 
-maintained if– 
-(a) the taxpayer is the sole contributor to the maintenance of the 
-dependant; and 
-(b) the separate net income derived by the dependant from all sources– 
-(i) during the year of income did not exceed K1,040.00; or 
-(ii) for the purposes of assessing salary or wages tax during that 
-fortnight does not exceed K40.00. 
-(3) Where– 
-(a) the taxpayer contributes to the maintenance of a dependant during part 
-only of the year of income; or 
-(b) during the whole or part of the year of income two or more persons 
-contribute to the maintenance of a dependant; or 
-(c) a child attains the age of 16 years during the year of income; or 
-(d) a student ceases to be a student or attains the age of 25 years during 
-the year of income; or 
-(e) a dependant being a spouse of the taxpayer, is married to the taxpayer 
-during part only of the year of income; or 
-(f) any dependant as defined in Subsection (2), is such a dependant during 
-part only of the year of income, 
-the rebate allowable to the taxpayer in respect of that dependant shall be such part 
-of the amount specified in Subsection (1 ) as in the opinion of the Commissioner 
-General is reasonable in the circumstances. 
-213E. LIMIT TO REBATE ENTITLEMENT. 
-Subject to Section 218– 
-(a) the sum of the rebates allowed under this Division shall not exceed– 
-(i)269 35% of the amount of tax payabl e on the taxable income of the 
-year of income; or 
-(ii)270 K105.00, 
-whichever is the greater; and 
-(b)271 the sum of rebates allowable to a taxpayer under this Division shall not 
-exceed K1,050.00. 
-                                         
-269 Section 213E Amended by No. 22 of 2004, s. 55.  
-270 Section 213E Amended by No. 22 of 2004, s. 55.  
-271 Section 213E Amended by No. 22 of 2004, s. 55.  
-Income Tax 1959  s. 213F.
- 
- – 293 –  213F. CALCULATION OF REBATE. 
-Subject to Sections 213D and 213E, where an assessment is made in terms of 
-Section 46C the concessional rebate, if any, shall be calculated in accordance with the following formula:– 
-A - B = C 
-Where– 
-“A” = Rebate allowable in respect of the total of (a) and (b) by reference to 
-Schedule 1 of the Income Tax (Rates) Act  (Consolidated) 1976, and (c) by 
-reference to the Income Tax (Salary or Wages Tax) (Rates) Act 1979 , 
-where– 
-(a) = the tax assessable on an income equivalent to the total salary or 
-wages (but not including income or payments deemed salary or 
-wages under Section 46B or as defined in Section 65A and Section 65AB); and 
-(b) = the tax assessable on all other taxable income not being salary 
-or wages; and 
-(c) = the tax assessable at the rate of 2% of income or payments 
-deemed to be salary or wages un der Section 46B or as defined in 
-Section 65A and Section 65AB; and 
-“B” = Rebate allowable in respect of the total of (a) and (b) where– 
-(a) = the tax assessable under Schedule 1 of the Income Tax (Rates) 
-Act (Consolidated) 1976 on an income equivalent to the total 
-salary or wages (but not including income or payments deemed 
-salary or wages under Section 46B or as defined in Section 65A 
-and Section 65AB); and 
-(b) = the tax assessable at the rate of 2% of income or payments 
-deemed to be salary or wages un der Section 46B or as defined in 
-Section 65A and Section 65AB; and 
-“C” = The amount of concessional rebate allowable in respect of taxable 
-income from sources other than salary or wages, 
-provided that upon calculation of total tax assessable for the purposes of the above 
-formula or any component thereof, the total tax assessable shall be reduced by the 
-amount of any rebate allowable to the taxpay er by virtue of Division III.20, in order 
-to ascertain the net allowable concessional rebate. 
-Division 19. 
-Rebates. 
-214. REBATE OF SALARY OR WAGES TAX. 
-(1) Where, in a fiscal year, a taxpayer– 
-s. 214.  Income Tax 1959  
- 
- – 294 –  (a) incurs losses or outgoings– 
-(i) in the course of deriving sala ry or wages, and such losses or 
-outgoings exceed K200.00; or 
-(ii) for which a deduction may be allowed under Section 69, 69A, 69C, 
-69E, 96 or 97A; and 
-(b) such losses or outgoings would, but for Section 66A(1), have been 
-allowable deduction in terms of Part III.3A, 
-he may, subject to Subsections (2) and (3) apply to the Commissioner General for a 
-rebate under this section. 
-(2) An application for a rebate under Subsection (1) shall be deemed to be an 
-objection for the purposes of Part V.2 and shall– 
-(a) include full particulars of the taxpayer’s claim; and 
-(b) be lodged in writing with the Commissioner General before 1 March in 
-the year following the fiscal year in which the losses or outgoings were incurred, or within such further time as the Commissioner General may 
-allow. 
-(3) Where the Commissioner General is satisfied that– (a) losses or outgoings to the extent that they exceed K200.00 were 
-necessarily incurred by the taxpayer in the course of his employment; or 
-(b) losses or outgoings of a kind referred to in Subsection (1)(a)(ii) were 
-incurred by the taxpayer, 
-he shall allow a rebate of 25% of the losses or outgoings incurred, provided that a 
-rebate allowed under this section shall not exceed the total salary or wages tax paid 
-during the fiscal year in wh ich the losses or outgoings were incurred, after allowance 
-of any rebate for non-salary or wages loss under Subsection (4). 
-(4) Where in a fiscal year a taxpayer– (a) by virtue of Section 66A(2), incurs a non-salary or wages loss in the 
-course of deriving non salary or wage income; and 
-(b) that income had a source within Papua New Guinea, 
-a rebate shall be allowed being the difference between the gross tax payable on 
-income equivalent to the total of salary or wages derived (but not including income or 
-payments to which Section 1(2) of the Income Tax (Salary or Wages Tax) (Rates) Act 
-1979  applies by reference to Schedule 1 of the Income Tax (Rates) Act  (Consolidated) 
-1976, and the gross tax payable by referenc e to that schedule on the remainder of 
-salary or wages derived (but excluding income or payments to which Section 1(2) of 
-the Income Tax (Salary or Wages Tax) (Rates) Act 1979  applies) after deducting the 
-amount of non-salary or wages loss, provided that– 
-(c) the rebate shall not exceed the total salary or wages tax paid during the 
-fiscal year in which the non-salary or wages loss was incurred after 
-allowance of any rebate by virtue of Subsection (1); and 
-Income Tax 1959  s. 214A
- 
- – 295 –  (d) by virtue of the allowance of an annual deduction of K200.00 in respect 
-of salary or wages income in the Income Tax (Salary or Wages Tax) 
-(Rates) Act 1979 , the rebate shall not further allow that K200.00 or any 
-part thereof; and 
-(e) in any case where the non-salary or wages loss is equal to or exceeds the 
-total of salary or wages derived (including income or payments to which Section 1(2) of the Income Tax (Salary or Wages Tax) (Rates) Act 1979  
-applies), the amount of the rebate sha ll be equal to the salary or wages 
-tax deducted during that fiscal year. 
-(5) An application for a rebate under Subsection (4) shall be made by 
-l o d g e m e n t  o f  a  r e t u r n  o f  i n c o m e  a s  r e q u i r e d  f r o m  y e a r  t o  y e a r  b y  n o t i c e  i n  t h e  National Gazette and shall be deemed an objection for the purposes of Part V.2. 
-214A
-272. [ REPEALED .] 
-214B. REBATE OF EDUCATION EXPENSES. 
-273(1) In this section– 
-“dependent student child”  means a child or student wholly maintained by 
-the taxpayer, in respect of whom he is incurring net education expenses; 
-and 
-“net education expenses”  means amounts of educational fees paid by the 
-taxpayer to any primary or high school, whether within or outside Papua New Guinea, less any subsidy, allowance or assistance received. 
-(2) Where, during a year of income a taxpayer incurs expenses in relation to 
-the education of a dependent student child and he has not been, or will not be, allowed a deduction in respect of those expenses under Section 70A, he is entitled to a rebate equal to the lesser of– 
-(a) 25% of the net education expenses incurred; or 
-(b) K750.00 for that dependent student child. 
-(3) An application for a rebate under Subsection (2) shall be made by 
-l o d g e m e n t  o f  a  r e t u r n  o f  i n c o m e  a s  r e q u i r e d  f r o m  y e a r  t o  y e a r  b y  n o t i c e  i n  t h e  
-National Gazette and shall be deemed to be an objection for the purposes of Part V.2. 
-215
-274. [ REPEALED .] 
-216. REBATE ON DIVIDENDS. 
-(1) Subject to this section, a taxpayer, being a company that is a resident, is 
-entitled to a rebate in its assessment of the amount obtained by applying to that part 
-                                         
-272 Section 214A repealed by No 65 of 1973, s6.  
-273 Section 214B repealed and replaced by No 46 of 2000.  
-274 Section 215 repealed by No 77 of 1969, s11.  
-s. 217  Income Tax 1959  
- 
- – 296 –  of its taxable income that re presents dividends the average rate of tax payable by the 
-company. 
-(2) For the purposes of Subsection (1),  the part of the taxable income of a 
-company that represents dividends shall be deemed to be the amount remaining after deducting from the amount of divide nds included in the assessable income of 
-the company of the year of income such deductions allowed or allowable from the 
-assessable income as relate directly to income from dividends. 
-(3)
-275 [Repealed .] 
-217276. [ REPEALED .] 
-217A. LIABILITY FOR ADDITIONAL AMOUNT. 
-Where a rebate has been allowed under this Act in respect of an amount of tax 
-or salary or wages tax paid by the taxpayer and some or all of that tax is refunded to 
-the taxpayer (whether or not within the same year of income or fiscal year), the 
-taxpayer is liable to pay an additional amou nt of income tax or salary or wages tax 
-equal to the amount so refunded. 
-218. MAXIMUM AMOUNT OF REBATES. 
-Notwithstanding anything contained in this or any other Act, the sum of the 
-rebates allowable under this Act shall not exceed the amount of tax or salary or 
-wages tax which would otherwise be payable by the taxpayer. 
-Division 20. 
-Credits in Respect of Tax Paid. 
-219. CREDITS. 
-(1) Where– 
-(a) the assessable income of a year of income of a taxpayer who is a resident 
-includes income derived from sources in a country outside Papua New 
-Guinea; and 
-(b) the taxpayer has paid, directly or indirectly, income tax payable in 
-respect of the income so derived under the law of that country, being tax for which he was personally liable under that law, 
-the taxpayer is, subject to this Division, entitled to a credit ascertained in accordance 
-with this section. 
-(2) Subject to Subsections (3) and (3A), the credit to which a taxpayer is 
-entitled under this Division is the amount of the income tax referred to in Subsection 
-                                         
-275 Section 216(3) repealed by No 68 of 1996, s37.  
-276 Section 217 repealed by No 49 of 1972.  
-Income Tax 1959  s. 219.
- 
- – 297 –  (1)(b), as reduced by the amount of any refu nd or credit of that income tax to which 
-the taxpayer is entitled in respect of the income to which the tax relates. 
-(3) The credit shall not exceed– (a) in the case of a taxpayer, not being a company–an amount that bears to 
-the Papua New Guinea tax of the taxpayer the same proportion as the 
-non-Papua New Guinea income of the taxpayer bears to the sum of the 
-taxable income and salary or wages in come (but not including income or 
-payments to which Section 1(2) of the Income Tax (Salary or Wages Tax) 
-(Rates) Act 1979  applies) of the taxpayer; 
-(b) in the case of a taxpayer, being a company– 
-(i) an amount ascertained by applying to the non-Papua New Guinea 
-income of the taxpayer, other than dividends included in that 
-income, the average rate of tax payable by the company for the 
-year of tax; or 
-(ii)
-277 [Repealed .] 
-(c) in any case–the amount of the sum of the tax and salary or wages tax 
-payable by the taxpayer under this Act, after the allowance of any rebate by virtue of Section 214, in respect of his taxable income and 
-salary or wages income of the year of income but before the allowance of any credit to which the taxpayer is entitled under this Division. 
-(3A) Where a relevant part of a company’s income of the year of income 
-consists of dividends in respect of which it is entitled to a rebate under Section 216, and income tax referred to in Subsection (1)(b) was payable in respect of those dividends, the credit to which the taxpayer is entitled under Subsection (2) shall be 
-reduced by the amount of such income tax. 
-(4)
-278 In this section– 
-279“income derived from sources in a country outside Papua New 
-Guinea” , in relation to a dividend paid by a company, means a dividend 
-paid by a company that is not a resident of Papua New Guinea but is a 
-resident of a country outside Papua New Guinea for the purposes of a 
-law of that country that imposes a tax upon incomes; 
-“the non-Papua New Guinea income”  in relation to a taxpayer, means the 
-amount of the income derived from sources in a country outside Papua 
-New Guinea in respect of which he has paid, either directly or 
-indirectly, income tax for which he was personally liable under the law 
-of that country, less the sum of such of the deductions allowed or 
-                                         
-277 Section 219(3)(b)(ii) repealed by Act No 64 of 1986, s23(a).  
-278 Section 219(4) (definition of “the adjusted non-Papua Ne w Guinea income”) repealed by No 64 of 1986, s23(b);  
-Section 219(4) (definition of “adjusted taxable income”) repealed by No 117 of 1975, s18(b);  Section 219(4) 
-(definition of “the undistributed amount”) repealed by No 117 of 1975, s23(b).  
-279 Section 219(4) (definition of “the adjusted non-Papua New Guinea income”) repealed by No 64 of 1986, s23(b);  
-Section 219(4) (definition of “adjusted taxable income”) repealed by No 117 of 1975, s18(b);  Section 219(4) 
-(definition of “the undistributed amount”) repealed by No 117 of 1975, s23(b).  
-s. 219A.  Income Tax 1959  
- 
- – 298 –  allowable from the assessable income of the year of income as relates 
-directly to the income so derived; 
-“Papua New Guinea Tax” , in relation to a taxpayer means the sum of his 
-salary or wages tax (including that tax imposed in respect of income or payments to which Section 1(2) of the Income Tax (Salary or Wages Tax) 
-(Rates) Act 1979  applies) and tax payable on income other than salary or 
-wages under Section 46C, after the allowance of any concessional rebate by virtue of Section 213F and in any case after the allowance of any rebate by virtue of Section 214, but before the allowance of any other 
-rebates or credits to which the taxpayer is entitled under this Act; 
-(5)
-280 [Repealed .] 
-219A. CREDITS IN RESPECT OF DE DUCTIONS MADE FROM DIVIDENDS. 
-(1) Where the assessable income of a taxpayer, not being a company (other 
-than a company in its capacity as a trustee of a trust estate or a unit trust for the 
-purposes of Section 136A), includes dividends paid by a resident company upon 
-which that taxpayer, or in the case of a trust estate, the trustee, was liable to 
-dividend (withholding) tax, and such tax has been paid directly or indirectly, the 
-taxpayer is entitled to a credit of an amount equal to the lesser of– 
-(a) the dividend (withholding) tax paid in respect of those dividends; and 
-(b) the amount that bears to the sum of the tax on the taxable income and 
-salary or wages income the same proportion as those dividends bear to 
-the sum of that taxable income and salary or wages income of the taxpayer (but not including income or  payments to which Section 1(2) of 
-the Income Tax (Salary or Wages Tax) (Rates) Act 1979  applies). 
-(2) For the purposes of Subsection (1), the part of the taxable income that 
-represents those dividends shall be deemed to be the amount of those dividends 
-remaining after deducting from the amount of dividends included in the assessable 
-income of the year of income, such deductions allowed or allowable from the 
-assessable income as relate directly to income from those dividends. 
-(3) In this section– 
-“tax on the taxable income and salary or wages income”  has the same 
-meaning as “Papua New Guinea Tax” in Section 219. 
-219B. CREDITS IN RESPECT OF  DEDUCTIONS OF PRESCRIBED 
-PRODUCT (WITHHOLDING) TAX. 
-Where the assessable income of a taxpay er includes income from the sale of 
-any prescribed product upon which that taxpaye r, or in the case of a trust estate, the 
-trustee, was liable to Prescribed Product (Withholding) Tax under Part III.12A, and 
-                                         
-280 Section 219(5) repealed by No 49 of 1972.  
-Income Tax 1959  s. 219BB.
- 
- – 299 –  such tax has been paid directly or indirectly , the taxpayer is entitled to a credit of the 
-Prescribed Product (Withholding) Tax paid. 
-219BB. CREDITS IN RESPECT OF DEDUCTION OF INTEREST 
-(WITHHOLDING) TAX. 
-Where the assessable income of a resident taxpayer includes income from 
-interest upon which that taxpayer was liable to Interest (Withholding) Tax, and such 
-tax has been paid, the taxpayer is entitled to a credit of the Interest (Withholding) 
-Tax paid. 
-219C. CREDITS IN RESPECT OF PRESCRIBED INFRASTRUCTURE 
-DEVELOPMENTS. 
-281(1) In this Section – 
-“eligible taxpayer”  means – 
-(a) a taxpayer engaged in mining, petroleum or gas operations; or 
-(b) a taxpayer engaged in primary production; 
-“Gas Agreement”  means the Gas Agreement between the State, the Bank of 
-Papua New Guinea and the Project De velopers signed in Port Moresby 
-on the 6th of June 2002; 
-“gas project companies”  means the companies defined as gas project 
-companies in Section 1.1 of the Gas Agreement; 
-(2) Where an eligible taxpayer has, in a year of income, incurred expenditure 
-in relation to a prescribed infrastructure development, the amount of such expenditure is, subject to this section, deemed to be income tax paid in respect of that 
-taxpayer’s liability assessed for the year of tax relating to that year of income, 
-limited to the lesser of – 
-(a) for a taxpayer engaged in – 
-(i) mining, petroleum or gas operations – 0.75% of the assessable 
-income derived in the year of income; and 
-(ii) primary production – 1.0% of  the assessable income derived in 
-the year of income 2005 or in subsequent years; or 
-(b) the amount of tax payable. 
-(3) Where in any year the actual expenditure by an eligible taxpayer is less 
-than the maximum amount of expenditure wh ich, under Subsection (2), the taxpayer 
-would be entitled to claimed tax paid, the difference may be carried forward to be 
-expended in the next two years of income. 
-(4) Amounts expended in a year of income pursuant to Subsection (3) shall be 
-in addition to amounts which may be expended under Subsection (2). 
-                                         
-281 Section 219C repealed and replaced by No 46 of 2000; Substituted by No. 22 of 2004, s. 56.  
-s. 219C.  Income Tax 1959  
- 
- – 300 –  (5) Where in any year eligible taxpayer has incurred expenditure greater than 
-the total of the amounts he is entitled to expend under Subsections (2) and (3), for the purposes of this section the amount of the excess shall be deemed to be expenditure of the next succeeding year of income.  
-(6) Where an eligible taxpayer would have been, on 1 January 2001, entitled to 
-expend additional amounts on prescribed  infrastructure development under the 
-provisions of this section as they were in force prior to that date, that entitlement may be expended before 31 December 2003 and shall be in addition to the amounts which may be expended under Subsections (2) and (3). 
-(7) Where an eligible taxpayer incurs, in the year of income  2002 or the year 
-of income 2005, expenditure on the construction, upgrading or repair of a prescribed 
-section of the Highlands Highway, the amount  of such expenditure is, subject to this 
-section, deemed to be income tax paid in respect of that taxpayer’s liability assessed 
-for the year of tax relating to that year of income,  limited to the lesser of – 
-(a) Expenditure incurred or income derived by the taxpayer in the year of 
-income, which shall be additional to the amount provided in Subsection (2)(a); or 
-(b) the amount of tax payable. 
-(8) Expenditure incurred or income tax deemed to be tax paid under 
-Subsection (7) may be carried forward, separately from expenditure deemed to be income tax paid under Subsection (2) and th e provisions of Subsections (3), (4) and 
-(5) shall apply in the same manner they apply to expenditure incurred or tax deemed under the provisions of Subsection (2). 
-(9) Where a gas project company incurs expenditure on behalf of the State on 
-the construction, upgrading or repair of a road defined under the heading ‘State Road 
-Commitments’ in Section 1(a) of Attachment  3 to the Gas Agreement, the amount of 
-such expenditure is, subject to this section, deemed to be income tax paid in respect 
-of that taxpayers liability assessed for the year of tax relating to that year of income, 
-limited to the lesser of – 
-(a) for expenditure on behalf of the State on construction of the other roads 
-defined in the Gas Agreement under the heading “State Road 
-Commitments”, 1.25% of the assessable income derived by the taxpayer 
-at any time following the PNG Gas Project Decision as defined in 
-Section 1.1 of the Gas Agreement, 
-which shall be additional to the amount  provided in Subsection (2)(a); or 
-(b) 50% of the amount of tax payable. 
-(10) Expenditure incurred or income tax deemed to be tax paid under 
-Subsection (9) may be carried forward, separately from expenditure deemed to be income tax paid under Subsection (2) and th e provisions of Subsections (3), (4) and 
-(5) shall apply in the same manner the appl y to expenditure incurred or tax deemed 
-under the provisions of Subsection (2). 
-Income Tax 1959  s. 219D.
- 
- – 301 –  (11) Where an eligible taxpayer incurs, in  the year of income 2003, expenditure 
-on the construction of roads between Gobe-Semberigi-Erave, the amount of such expenditure is, subject to this section, deemed to be income tax paid in respect of that taxpayers liability assessed for the year of tax relating to that year of income, limited 
-to the lesser of – 
-(a) 1.25% of the assessable income derived by the taxpayer in the year of 
-income, which shall be additional to the amount provided in Subsections 
-(2)(a) and (7(a); or 
-(b) the amount of tax payable, 
-and expenditure incurred or income tax deemed to be tax paid under this Subsection 
-may be carried forward, separately from expenditure deemed to be income tax paid under Subsection (2) and the provisions (3), (4) and (5) shall apply in the same manner they apply to expenditure incurred or tax deemed under the provisions of Subsection (2). 
-219D. CREDITS IN RESPECT OF BANK COMMUNITY SERVICE 
-OBLIGATIONS. 
-282(1) In this Section – 
-“agency”  means a banking agency through which banking facilities are 
-provided to the public, not be ing a branch or sub-branch; 
-“area 1”  means an area, as prescribed, adequately supplied with banking 
-facilities; 
-“area 2”  means an area, as prescribed, mo derately supplied with banking 
-facilities; 
-“area 3”  means an area, not falling within area 1 or 2, inadequately supplied 
-with banking facilities; 
-“ATM”  means an automated teller machine dispensing cash, as used in 
-banking; 
-“bank”  means a bank licensed under the Banks and Financial Institutions Act 
-2000  and providing a basic banking product; 
-“basic banking product”  means a banking service being the provision of 
-account facilities to any customer desiring such services with the 
-following characteristics – 
-(a) the customer is able to make deposits into, or withdrawals from, 
-the account; 
-(b) the customer is allowed 52 free transactions per year, transaction 
-fees may be charged only for transactions in excess of that figure; 
-and 
-                                         
-282 Section 219D repealed by No 11 of 1998; Substituted by No. 22 of 2004, s. 56.  
-s. 219D.  Income Tax 1959  
- 
- – 302 –  (c) the customer is allowed access to electronic banking through 
-EFTPOS or ATM machines; 
-(d) there is no minimum account balance required; and 
-(e) there are no other restrictions imposed on the account; 
-“branch”  means a branch of a bank providin g full banking facilities to the 
-public; 
-“CPI”  means the annual consumer price index for Papua New Guinea 
-published by the National Statistician appointed under Statistical 
-Services Act 1980 ; 
-“EFTPOS”  means a machine used for electronic fund transfers at point of 
-sale, enabling transfers electronic ally from one bank account into 
-another bank account; 
-“sub-branch”  means a branch of an bank not providing full banking facilities. 
-(2) Where a bank, is a year of income prior to the year 2002. incurs 
-expenditure for the provision of banking services outside area 1, that expenditure is 
-deemed to be, to the extent set out in Subsec tions (3), (4), (5) and (6), income tax paid 
-in respect of the tax liability of that  taxpayer for that year of income. 
-(3) Subject to Subsection (5), for ba nking services provided in area 2 – 
-(a) for each branch – K175,000.00 as calculated; 
-(b) for each sub-branch – K100,000.00 as calculated; 
-(4) Subject to Subsection (5), for ba nking services provided in area 3 – 
-(a) for each branch – K350,000.00 as calculated; 
-(b) for each sub-branch – K200,000.00 as calculated; 
-(c) for each agency – K25,000.00 as calculated; 
-(d) for the purchase of a new ATM, not to be located within or adjacent to a 
-branch or sub-branch – K30,000.00; 
-(e) for the purchase of a new EFTPOS, not to be located within or adjacent 
-to a branch or sub-branch – K1,000.00; 
-(f) for the provision of an ATM service, not to be located within or adjacent 
-to a branch or sub-branch – K5,000.00; 
-(g) for the provision of an EFTPOS service, not to be located within or 
-adjacent to a branch or sub-branch – K5000.00; 
-(5) in Subsections (3) and (4) “as calculated” means – 
-(a) in the case of a bank that provides a service or facility for the full year of 
-income, the amount set out in those Sections; or 
-(b) in the case of a bank that provides a service or facility for a period being 
-less than a full year of income, an amount, being a proportion of the 
-Income Tax 1959  s. 219E
- 
- – 303 –  amounts set out in those Sections, pr oportionate to the amount of time 
-during which the service or facility was provided; 
-(6) Notwithstanding the provisions of Subsections (3) and (4) – (a) for a branch or sub-branch, expenditure on the provision of banking 
-services is deemed to be income tax paid only if the relevant branch or 
-sub-branch provides a basic banking product; 
-(b) expenditure on the provision of banking services is deemed to be income 
-tax paid only to the extent that such expenditure, as calculated by the provisions of those Subsections, exceeds K1,000,000.00 in a year of 
-income; and 
-(c) the amount set out in Subsections (3) and (4) shall be increased, at the 
-beginning of each year of income commencing in 2003, by the CPI for 
-the previous year of income. 
-(7) If in any year amount deemed to be income tax paid by a taxpayer under 
-this Section (including, for the avoidance of  doubt, an amount deemed to be income 
-tax paid in a year of income under the provisions of this Subsection) exceeds the 
-amount of income tax payable by that taxpayer for that year, the amount of the 
-excess shall be deemed to be income tax paid by that taxpayer in respect of the next 
-succeeding year of income. 
-219E
-283. [ REPEALED .] 
-220. APPLICATION OF CREDIT. 
-(1) The amount of any credit to which a taxpayer is entitled under this 
-Division is, subject to Subsection (2), a debt due and payable to the taxpayer by the 
-Commissioner General on behalf of the State. 
-(2) The Commissioner General may apply th e whole or any part of the credit in 
-total or partial discharge of any liability to  the State of the person entitled to the 
-credit arising under or by virtue of th is Act or any other Act of which the 
-Commissioner General has the general administration. 
-(3) Where the Commissioner General has applied any amount of credit to 
-which a taxpayer is entitled under this Division in discharge of any debt of the taxpayer in respect of income tax or any ot her tax, the taxpayer shall be deemed to 
-have paid to the Commissioner General the amount so applied for the purpose for 
-which, and at the time at which, it has been so applied, 
-(4)
-284 [Repealed .] 
-                                         
-283 Section 219E repealed by No 19 of 1998.  
-284 Section 220(4) repealed by No 64 of 1986, s24.  
-s. 221.  Income Tax 1959  
- 
- – 304 –  221. DETERMINATION OF CLAIMS FOR CREDITS. 
-(1) Where a taxpayer makes a claim for a credit under this Division, the 
-Commissioner General shall determine whether a credit is allowable and, if so, the amount of the credit. 
-(2) A determination under this Division does not form part of an assessment 
-under this Act. 
-(3) As soon as conveniently may be after a determination is made, the 
-Commissioner General shall serve notice in writing of the determination, by post or otherwise, upon the person claiming the credit. 
-(4) The notice in writing under Subsection (3) may be included in a notice of 
-assessment. 
-(5) The production of a notice of a dete rmination, or of a document under the 
-hand of the Commissioner General or an Assistant Commissioner purporting to be a copy of a notice of a determination, is conclusive evidence of the due making of the 
-determination and (except in proceedings on  appeal against the determination) that 
-the determination is correct. 
-(6) Subject to Subsections (7) and (8), the Commissioner General may at any 
-time amend a determination in such manner as he thinks necessary. 
-(7) Where a person claiming a credit ha s made to the Commissioner General a 
-full and true disclosure of all the material facts necessary for the making of a 
-determination and a determination is made after that disclosure, an amendment of 
-the determination decreasing the amount of  a credit shall not be made except to 
-correct an error in calculation or a mist ake of fact or in consequence of an 
-adjustment, credit or refund of income tax or salary or wages tax payable under this 
-Act or of income tax referred to in Section 219(1)(b). 
-(8) An amendment of a determination incr easing the amount of a credit shall 
-not be made except to correct an error in calculation or a mistake of fact or in 
-consequence of an adjustment, credit or refund of income tax or salary or wages tax 
-payable under this Act or income tax referred to in Section 219(1)(b). 
-(9) Nothing in this section prevents the amendment of a determination in 
-order to give effect to the decision upon an appeal or review, or the amendment of a 
-determination increasing the amount of a credit in pursuance of an objection made 
-by the person who claimed the credit or pending an appeal or review. 
-(10) An amended determination shall, for the purposes of this Act, be deemed 
-to be a determination. 
-(11) The provisions of Division V.2 apply to and in relation to determinations 
-under this Division in like manner as they apply to and in relation to assessments and, for the purposes of those provisions as so applying– 
-(a) a reference in Division V.2 to an assessment shall be read as a reference 
-to a determination under this Division; and 
-Income Tax 1959  s. 222.
- 
- – 305 –  (b) the reference in Section 248(2) to th e reduction of an assessment shall 
-be read as a reference to the allowance of a credit or of an increase in the amount of a credit; and 
-(c) the reference in Section 250(b) to the burden of proving that an 
-assessment is excessive shall be read as a reference to the burden of 
-proving that a determination allows insufficient credit; and 
-(d) the references in Section 251 to the reduction of an assessment by the 
-Commissioner General and to the reduced assessment shall be read as references to the amendment of a determination by the Commissioner 
-General and to the amended determination, respectively. 
-(12) The fact that an appeal or reference in respect of a determination is 
-pending does not in the meantime interfere with or affect the determination or an 
-assessment of tax or salary or wages tax ag ainst which a credit is claimed, and tax or 
-salary or wages tax may be recovered on the assessment as if an appeal or reference 
-were not pending. 
-(13) A credit under this Division shall not be allowed unless, within three 
-years after the date upon which the income tax or salary or wages tax payable under this Act against which the credit is claimed became due and payable (or within such 
-further period, not exceeding three years, as the Commissioner General, in special 
-circumstances, determines), the person claiming the credit furnishes to the 
-Commissioner General all the information necessary for the purpose of determining 
-the amount of the credit. 
-222. RECOVERY OF OVERPAYMENT OF CREDITS. 
-Where, by reason of any adjustment, credit or refund of any tax or salary or 
-wages tax or for any other reason, the amount , or the sum of the amounts, applied or 
-paid by the Commissioner General in respec t of a credit under this Division exceeds 
-the amount of the credit to which the taxpay er is entitled, the Commissioner General 
-may recover the amount of the excess as if it were income tax or salary or wages tax due and payable by the taxpayer. 
-s. 223.  Income Tax 1959  
- 
- – 306 –  PART IV. – RETURNS AND ASSESSMENTS. 
-223. ANNUAL RETURNS. 
-(1) Every person shall, if required by the Commissioner General by notice 
-published in the National Gazette, furnish to the Commissioner General in the 
-prescribed manner, within the time specified in the notice, or such extended time as 
-the Commissioner General may allow, a return signed by him setting forth a full and 
-complete statement of the total income derived by him during the year of income, and 
-of any deductions claimed by him. 
-(2) The Commissioner General may, in the notice, exempt from liability to 
-furnish returns such classes of persons as he thinks fit, and any person included in a 
-class of persons so exempted need not furnish a return unless he is required by the Commissioner General to do so. 
-(3) If a taxpayer is absent from Papua Ne w Guinea, or is unable from physical 
-or mental infirmity to make a return required by this section, the return may be 
-signed and delivered by a person duly authorized. 
-224. FURTHER RETURNS, ETC. 
-(1) A person shall, if required by the Commissioner General, whether before or 
-after the expiration of the year of income , furnish to the Commissioner General, in 
-the manner and within the time required by him, a return, or a further or fuller return, of the income or any part of the income derived by him in any year, whether on his own behalf or as agent or trustee, and whether a return has or has not 
-previously been furnished by him for the same period. 
-(2) If no income has been so derived by the person so required to furnish a 
-return, he shall nevertheless furnish a return stating that fact. 
-225. SPECIAL RETURNS. 
-A person, whether a taxpayer or not, if required by the Commissioner General, 
-shall, in the manner and within the time required by him, furnish a return required 
-by the Commissioner General for the purposes of this Act. 
-226. RETURNS DEEMED TO BE DULY MADE. 
-A return purporting to be made or signed by or on behalf of a person shall be 
-deemed to have been, duly made by him or  with his authority until the contrary is 
-proved. 
-227. CERTIFICATE OF SOUR CES OF INFORMATION. 
-(1) A person who charges directly or indi rectly a fee for preparing or assisting 
-in the preparation of a return required by this Act or the regulations or by the 
-Commissioner General shall sign a certificate (in this Act called an “agent’s 
-certificate” ) in the prescribed form to be endorsed on or annexed to the return 
-Income Tax 1959  s. 228.
- 
- – 307 –  setting out such information as to the sources available for the compilation of the 
-return as is prescribed. 
-(2) The agent’s certificate shall, for the purposes of this Act, be deemed to be 
-duly signed, in the case of a partnership or a company that is registered as a tax 
-agent in pursuance of Part VIII, if it is signed in the name of the partnership or 
-company, as the case requires, by a person who is registered as a nominee of that 
-partnership or company for the purposes of that Part, and that person’s name is also appended, and not otherwise. 
-(3) A person carrying on business who does not furnish with his return an 
-agent’s certificate shall furnish particulars in the prescribed form, endorsed on or 
-annexed to the return, setting out such information as to the sources available for the 
-compilation of the return as is prescribed. 
-228. ASSESSMENTS. 
-(1) From the returns, and from any other information in his possession, or 
-from any one or more of these sources, the Commissioner General shall make an 
-assessment of the amount of taxable income or salary or wages income of a taxpayer 
-and of the tax or salary or wages tax payable on that income. 
-(2) For the purposes of this Act, and subject to Sections 46B, 46C and 65F, 
-deduction of tax in accordance with the provisions of the Income Tax (Salary or 
-Wages Tax) (Rates) Act 1979  from salary or wages shall be deemed to be an 
-assessment of salary or wages tax. 
-229. DEFAULT ASSESSMENTS. 
-If– 
-(a) a person makes default in furnishing a return; or 
-(b) the Commissioner General is not satisfied with the return furnished by 
-a person; or 
-(c) the Commissioner General has reason to believe that a person who has 
-not furnished a return has derived taxable income, 
-the Commissioner General may make an asse ssment of the amount upon which in 
-his judgment income tax ought to be levied, and that amount shall be the taxable income of that person for the purpose of Section 228. 
-230. SPECIAL ASSESSMENTS. 
-(1) The Commissioner General may at any time during any year, or after its 
-expiration, make an assessment of the taxable income derived in that year or any 
-part of it by a taxpayer, and of the tax payable on that income. 
-(2) Where the income, other than salary or wages from which tax is deducted, 
-in respect of which an assessment is made under Subsection (1), is derived in a 
-s. 231.  Income Tax 1959  
- 
- – 308 –  period less than one year, the assessment shall be made as if the beginning and end 
-of that period were the beginning and en d respectively of the year of income. 
-231. ASSESSMENTS ON ALL PERSONS LIABLE TO TAX. 
-Where under this Act a person is liable  to pay tax, the Commissioner General 
-may make an assessment of the amount of that tax. 
-232. AMENDMENT OF ASSESSMENTS. 
-(1) The Commissioner General may, subjec t to this section, at any time amend 
-an assessment by making such alterations in, or additions to, the assessment as he 
-thinks necessary, notwithstanding that tax may have been paid in respect of the assessment. 
-(1A) The Commissioner General may only amend an assessment raised 
-pursuant to Section 228(2)– 
-(a) in order to correct an error in accordance with the prescribed 
-Declaration lodged by the taxpayer and the Income Tax (Salary or 
-Wages Tax) (Rates) Act 1979 ; or 
-(b) to correct an error in the calculation of the deduction where the 
-Declaration lodged by the taxpayer is not true and correct in every 
-particular; or 
-(c) in order to allow or partly allow an objection for the purposes of Section 
-214; or 
-(d) in order to apply the provisions of Section 145; or 
-(e) for the purposes of allowing a credit in terms of Part III.20. 
-(2) Where a taxpayer has not made to the Commissioner General a full and 
-true disclosure of all the material facts necessary for his assessment, and there has 
-been an avoidance of tax, the Commissioner General may– 
-(a) where he is of opinion that the avoidance of tax is due to fraud or 
-evasion–at any time; and 
-(b) in any other case–within six years from the date upon which the tax 
-became due and payable under the assessment, 
-amend the assessment by making such alterations in, or additions to, the assessment 
-as he thinks necessary to correct an error in calculation or a mistake of fact, or to 
-prevent avoidance of tax, as the case may be. 
-(3) Where a taxpayer has made to the Commissioner General a full and true 
-disclosure of all the material facts necessary for his assessment, and an assessment 
-is made after that disclosure, an amendment of the assessment increasing the liability of the taxpayer in any particular shall not be made after the expiration of– 
-(a) in the case of a deemed assessment under Section 228(2), six years; or 
-(b) in any other case, three years, 
-Income Tax 1959  s. 232.
- 
- – 309 –  from the date upon which the tax became due and payable under that assessment. 
-(4) An amendment effecting a reduction in the liability of a taxpayer under an 
-assessment shall not be made after the expiration of– 
-(a) in the case of a deemed assessment under Section 228(2), six years; or 
-(b) in any other case, three years, 
-from the date upon which the tax became due and payable under that assessment. 
-(5) Where an assessment has, under this section, been amended in any 
-particular, the Commissioner General may, within three years from the date upon 
-which the tax became due under the amended assessment, make, in or in respect of 
-that particular, such further amendment in the assessment as, in his opinion, is 
-necessary to effect such reduction in the liability of the taxpayer under the 
-assessment as is just. 
-(6) Where an application for an amendment in his assessment is made by a 
-taxpayer within three years from the date upon which the tax became due and 
-payable under that assessment, and the taxpayer has supplied to the Commissioner 
-General within that period all information needed by the Commissioner General for 
-the purpose of deciding the application,  the Commissioner General may amend the 
-assessment when he decides that applicat ion notwithstanding that that period has 
-elapsed. 
-(7) This section does not prevent the amendment of an assessment in order to 
-give effect to the decision upon an appeal or review, or its amendment by way of 
-reduction in any particular in pursuance of an objection made by the taxpayer or 
-pending an appeal or review. 
-(8) Where– 
-(a) a provision of this Act is expressly made to depend in any particular 
-upon a determination, opinion or judgment of the Commissioner 
-General; and 
-(b) an assessment is affected in any particular by that determination, 
-opinion or judgment, 
-then if, after the making of the assessment it appears to the Commissioner General 
-that the determination, opinion or judgme nt was erroneous, he may correct it and 
-amend the assessment accordingly in the same circumstances as he could under this section amend an assessment by reason of a mistake of fact. 
-(9) Notwithstanding anything contained in this section, when the assessment 
-of the taxable income of a year includes an estimated amount of income derived by 
-the taxpayer in that year from an operation or series of operations the profit or loss 
-on which was not ascertainable at the end of  that year owing to the fact that the 
-operation or series of operations extended over more than one or parts of more than 
-one year, the Commissioner General may, at any time within three years after 
-ascertaining the total profit or loss actual ly derived or arising from the operation or 
-s. 233.  Income Tax 1959  
- 
- – 310 –  series of operations, amend the assessment so as to ensure its completeness and 
-accuracy on the basis of the profit or loss so ascertained. 
-(10)285 286This section does not prevent the amendment, at any time, of an 
-assessment for the purpose of giving effect to Sections 12, 12A, 48(3B), 53A, 57A, 78(6), 140(2)(b) or (3). 
-233. WHERE NO NOTICE OF ASSESSMENT SERVED. 
-(1) Where a taxpayer has duly furnished to the Commissioner General a 
-return of income, and no notice of assessment in respect of that return has been 
-served within 12 months after the return has been so furnished, he may in writing by 
-registered post request the Commissioner General to make an assessment. 
-(2) If within three months after the re ceipt by the Commissioner General of 
-the request a notice of assessment is not served upon the taxpayer, an assessment 
-subsequently issued in respect of that in come shall be deemed to be an amended 
-assessment and, for the purpose of determining whether such an amended 
-assessment may be made, the taxpayer shall be deemed to have been served on the 
-last day of the three months with a notice of assessment in respect of which income 
-tax was payable on that day. 
-(3) Where salary or wages tax has been pa id pursuant to Section 228(2), notice 
-of assessment shall be deemed to have been served. 
-234. REFUND OF TAXES OVERPAID. 
-287Where by reason of an amendment the taxpayer’s liability is reduced the 
-Commissioner General shall– 
-(a) apply the credit to any other income tax or withholding tax or salary or 
-wages tax payable by the taxpayer; or 
-(b) refund any tax or salary or wages tax overpaid; or 
-(c) in the case of salary or wages tax, authorize the employer to deduct 
-future deductions at a decreased amount; or 
-288and the Commissioner General may – 
-(d)289 [Repealed .] 
-(e) apply the credit to any customs duty, excise duty, stamp duties and any 
-other duty or impost payable by the taxpayer and charged, levied or 
-imposed under any revenue legislation administered by the 
-Commissioner General. 
-                                         
-285 Section 232 Subsection (10) amended by No. 22 of 2004, s. 57.  
-286 Section 232 Subsection (10) amended by No. 22 of 2004, s. 57.  
-287 Section 234 Amended by No. 22 of 2004, s. 58.  
-288 Section 234 Amended by No. 22 of 2004, s. 58.  
-289 Section 234 Amended by No. 22 of 2004, s. 58.  
-Income Tax 1959  s. 235.
- 
- – 311 –  235. AMENDED ASSESSMENT TO BE AN ASSESSMENT. 
-Except as otherwise provided, an amended assessment shall be deemed to be 
-an assessment for the purposes of this Act. 
-236. NOTICE OF ASSESSMENT. 
-(1) Subject to Subsection (2), the Co mmissioner General shall, as soon as 
-conveniently may be after an assessment is made, serve notice of the assessment in 
-writing by post or otherwise on the person liable to pay the tax. 
-(2) Where salary or wages tax has been pa id pursuant to Section 228(2), notice 
-of assessment shall be deemed to have been served. 
-237. VALIDITY OF ASSESSMENT. 
-The validity of an assessment is not affected by reason that any of the 
-provisions of this Act have not been complied with. 
-238. JUDICIAL NOTICE OF SIGNATURES. 
-All courts and all persons having by law or consent of parties authority to 
-hear, receive and examine evidence shall take judicial notice of the signature of every 
-person who is or has been the Commissioner General or an Assistant Commissioner if the signature is attached or appended to an official document. 
-239. EVIDENCE. 
-(1) The production of a notice of assess ment, or of a document under the hand 
-of the Commissioner General or an Assistant Commissioner purporting to be a copy 
-of a notice of assessment, is conclusive evidence of the due making of the assessment 
-and (except in proceedings on appeal against the assessment) that the amount and 
-all the particulars of the assessment are correct. 
-(2) The production of a National Gazette containing a notice purporting to be 
-issued by the Commissioner General is conclusive evidence that the notice was so issued. 
-(3) The production of a document under the hand of the Commissioner General 
-or an Assistant Commissioner purporting to be a copy of a document issued by either 
-the Commissioner General or an Assistant Commissioner is conclusive evidence that 
-the document was so issued. 
-(4) The production of a document under the hand of the Commissioner General 
-or an Assistant Commissioner purporting to be a copy of or extract from a return or 
-notice of assessment is evidence of the ma tter set forth in the document to the same 
-extent as the original would be if it were produced. 
-s. 240.  Income Tax 1959  
- 
- – 312 –  PART V. – OBJECTIONS AND APPEALS. 
-Division 1. 
-Constitution of Review Tribunal. 
-240. APPOINTMENT OF REVIEW TRIBUNAL. 
-(1) For the purposes of this Act, there shall be a Review Tribunal, which shall 
-be constituted by one person appointed by the Minister. 
-(2) The person constituting the Tribunal shall be appointed for a period of 
-three years, but is eligible for re-appointment. 
-(3) The person constituting the Tribunal– (a) holds office on such terms and conditions; and 
-(b) shall be paid such remuneration, allowances, fees and expenses, 
-as the Minister determines. 
-241. ILLNESS, SUSPENSION OR ABSENCE OF TRIBUNAL. 
-(1) In the event of the absence (through illness or otherwise) or the suspension 
-of the person constituting the Tribunal, the Minister may appoint a person to act in 
-the place of that first-mentioned person during the absence or suspension and the person so appointed, while so acting, has all the powers, and may perform all the duties, of the person constituting the Tribunal. 
-(2) A person appointed under Subsection (1)– 
-(a) shall be appointed on such terms and conditions; and 
-(b) shall be paid such remuneration, allowances, fees and expenses, 
-as the Minister determines. 
-242. TRIBUNAL MAY NOT BE SUED. 
-An action or suit shall not be brought or maintained against a person who 
-constitutes, or has constituted, the Review  Tribunal, or a person who acts or has 
-acted in the place of such a person, for any non-feasance or misfeasance in connection 
-with his duties. 
-243. REMOVAL OR SUSPENSION OF PERSON CONSTITUTING 
-TRIBUNAL. 
-(1) The Minister may remove the person constituting the Tribunal from office 
-on an address praying for his removal being presented to the Minister. 
-(2) The Minister may suspend the person constituting the Tribunal from office 
-for misbehaviour or incapacity. 
-Income Tax 1959  s. 244.
- 
- – 313 –  (3) The Minister shall cause a statement of the cause of the suspension to be 
-laid before the National Parliament within seven sitting days of the House after the suspension. 
-(4) If, within 15 sitting days of the National Parliament after the statement 
-has been laid before the National Parliament an address is presented to the Minister 
-by the National Parliament praying for the restoration of the person to office, the 
-person shall be restored accordingly, but, if no such address is so presented, the Minister may declare the office of the person to be vacant, and the office shall thereupon become and be vacant. 
-244. VACATION OF OFFICE. 
-(1) The person constituting the Tribunal may resign his office by writing under 
-his hand addressed to the Minister. 
-(2) If the person constituting the Tribunal– 
-(a) engages in paid employment outside the duties of his office without the 
-approval of the Minister; or 
-(b) is adjudicated insolvent, applies to take the benefit of an Act for the 
-relief of insolvent debtors, compounds with his creditors or makes an 
-assignment of his salary for their benefit; or 
-(c) except on leave granted by the Minist er, fails to attend to the duties of 
-his office for 14 consecutive days; or 
-(d) becomes permanently incapable of performing his duties, 
-the Minister shall, by notice in the Nation al Gazette, declare that the office of the 
-person is vacant, and thereupon the office shall be deemed to be vacant. 
-Division 2. 
-Reviews and Appeals. 
-245. OBJECTIONS. 
-(1) Subject to Subsection (2), a taxpayer  dissatisfied with an assessment under 
-this Act may, within 60 days after service of the notice of assessment, post to or lodge 
-with the Commissioner General an objection in writing against the assessment 
-stating fully and in detail the grounds on which he relies. 
-(2)
-290 291Where the assessment has been amended in any particular, the right 
-of a taxpayer to object against the amended assessment is limited to a right to object 
-against alterations or additions in respect of  or matters relating to that particular. 
-(3) Where a taxpayer lodges an application for refund of salary or wages tax in 
-accordance with Section 214, that applicatio n shall, for the purposes of this Division, 
-be deemed to be an objection. 
-                                         
-290 Section 245 Subsection (2) substituted by No. 22 of 2004, s. 59.  
-291 Section 245 Subsection (2) substituted by No. 22 of 2004, s. 59.  
-s. 246.  Income Tax 1959  
- 
- – 314 –  246. DECISION OF COMMISSIONER GENERAL. 
-(1) The Commissioner General shall consider the objection, and may either 
-disallow it, or allow it either  wholly or in part, and shall serve the taxpayer by post or 
-otherwise with written notice of his decision. 
-(2)292 293The Commissioner General may, where he considers it necessary, 
-require the taxpayer in writing to furnish information relating to assessment or 
-objection, before making decision on the objections of the taxpayer. 
-247. APPLICATION FOR REVIEW OR APPEAL. 
-294A taxpayer dissatisfied with the decision  may, within 60 days after service 
-of the notice either– 
-(a) make an application to the Review Tribunal for Review in the 
-prescribed form; or 
-(b) file an appeal to the National Co urt in accordance with the National 
-Court Rules. 
-248. REFERENCE TO TRIBUNAL. 
-295An application for Review shall be accompanied by a fee of– 
-(a) where the value of tax in dispute does not exceed K2,000.00 per year of 
-tax–K50.00; or 
-(b) where the value of tax in dispute exceeds K2,000.00 per year of tax–
-K250.00. 
-249296. [ REPEALED .] 
-250. GROUNDS OF OBJECTIO N AND BURDEN OF PROOF. 
-Upon a reference or appeal– 
-(a) the taxpayer is limited to the grounds stated in his objection; and 
-(b) the burden of proving that the assessment is excessive lies upon the 
-taxpayer. 
-251. REDUCED ASSESSMENTS. 
-If the assessment has been reduced by the Commissioner General after 
-considering the objection, the reduced assessment is the assessment to be dealt with on the reference or appeal. 
-                                         
-292 Section 246(2) added by Income Tax (Budget Provisions 2000) Act  1999 (No 19 of 1999), s6.  
-293 Section 246(2) added by Income Tax (Budget Provisions 2000) Act  1999 (No 19 of 1999), s6.  
-294 Section 247 repealed and replaced by Income Tax (Budget Provisions 2000) Act  1999 (No 19 of 1999), s7.  
-295 Section 248 repealed and replaced by Income Tax (Budget Provisions 2000) Act  1999 (No 19 of 1999), s8.  
-296 Section 249 repealed by Income Tax (Budget Provisions 2000) Act  1999 (No 19 of 1999), s9.  
-Income Tax 1959  s. 252.
- 
- – 315 –  252. REVIEW BY TRIBUNAL. 
-The Review Tribunal has power to review such decisions of the Commissioner 
-General or an Assistant Commissioner as are referred to it under this Act. 
-253. POWERS OF TRIBUNAL. 
-(1) For the purpose of reviewing decisions of the Commissioner General or an 
-Assistant Commissioner, the Review Tribunal has, subject to this section, all the 
-powers and functions of the Commissio ner General in making assessments, 
-determinations and decisions under this Act, and the assessments, determinations 
-and decisions of the Tribunal, and its deci sion upon review, shall for all purposes 
-(except for the purpose of objections thereto and review thereof and appeals 
-therefrom) be deemed to be assessments, determinations or decisions of the Commissioner General. 
-(2) The Review Tribunal has no power to review decisions of the Commissioner 
-General relating to the remission of additional tax or penalty, except decisions 
-relating to the remission of additional ta x or penalty imposed by Section 316, where 
-the additional tax or penalty payable, after the making by the Commissioner General 
-of his decision, exceeds– 
-(a) in any case to which Section 316(1)  applies–the greater of the following 
-amounts, namely, the sum of K100.00 for each complete calendar month 
-or part of a calendar month or an amount calculated at the rate of 20% 
-per annum of the tax assessable to the taxpayer, both amounts 
-calculated in respect of the period commencing on the last day allowed 
-for furnishing the return or information and ending on the day upon 
-which the return or information is furnished or the day upon which the 
-assessment is made, whichever first happens; or 
-(b) in any case to which Section 316(2)  applies–the greater of the following 
-amounts, namely, the sum of K100.00 for each complete calendar month 
-or part of a calendar month or an amount calculated at the rate of 20% 
-per annum of the difference between the tax properly payable by the 
-taxpayer and the tax that would be payable if it were assessed on the 
-basis of the return furnished by him, both amounts calculated in respect 
-of the period commencing on the la st day allowed for furnishing the 
-return and ending on the day upon which the assessment or notice in 
-respect of the omitted income or excessive deduction is made. 
-254. DECISION OF TRIBUNAL. 
-(1) Upon a reference to the Review Tribuna l, it shall give a decision in writing 
-and may either confirm, reduce, increase or vary the assessment. 
-(2) Upon the request of the Commissioner General or the taxpayer, made at 
-the hearing, the Tribunal when giving its decision shall state in writing its findings 
-of fact and its reasons in law for the decision. 
-s. 255.  Income Tax 1959  
- 
- – 316 –  255. APPEAL OR REFERENCE TO NATIONAL COURT. 
-(1) The Commissioner General or taxpayer may appeal to the National Court 
-from any decision of the Review Tribunal that involves a question of law. 
-(2) The Tribunal shall, upon the request of the Commissioner General or 
-taxpayer, refer to the National Court any qu estion of law arising before the Tribunal. 
-256. ORDER OF NATIONAL COURT ON APPEAL. 
-The National Court may, on the hearing of an appeal under this Division, 
-make such order as it thinks fit, and may by the order confirm, reduce, increase or 
-vary the assessment. 
-257. PENDING APPEAL NOT TO DELAY PAYMENT OF TAX. 
-The fact that an appeal or reference is pending does not in the meantime 
-interfere with or affect the assessment the subject of the appeal or reference and 
-income tax may be recovered on the assessment as if no appeal or reference were 
-pending. 
-258. ADJUSTMENT OF TAX AFTER APPEAL. 
-If the assessment is altered on the appeal or reference, a due adjustment shall 
-be made, for which purpose amounts paid in excess shall be refunded, and amounts 
-short paid shall be recoverable as arrears. 
-Income Tax 1959  s. 258A.
- 
- – 317 –  PART VI. – COLLECTION AND RECOVERY OF TAX. 
-Division 1. 
-General. 
-258A. INTERPRETATION. 
-For the purposes of this Part, but with out affecting the generality thereof and 
-excepting the purposes of Sections 259, 261, 262, 263 and 264, “tax”  or “income 
-tax”  includes– 
-(a) income tax; and 
-(b) additional taxes imposed by Section 65H, 136E, 136G, 189C, 196F, 
-196T, 196V, 265, 275F, 284, 299G, 304, 311E, 316, 350 or 357; and 
-(c)297 additional profits tax impose d by Division III.10E; and 
-(d) dividend (withholding) tax; and 
-(e) an instalment of royalty tax under Section 357; and 
-(f) salary or wages tax payable under Part III.2B; and 
-(g) management fee withholding tax payable under Part III.14C; and 
-(h) an instalment of notional tax payable under Part VI.1A; and 
-(i)  t a x  i n s t a l m e n t  d e d u c t i o n s  m a d e  p r i o r  t o  1  J a n u a r y  1 9 8 0  u n d e r  P a r t  
-VI.2; and 
-(j) tax deducted from eligible business income and royalty payments under 
-Part VI.2; and 
-(k) tax deducted from salary or wages under Part VI.2A; and 
-(l - m)298 [ Repealed .] 
-(n) training levy payable under Section 196Z; and 
-(o) advance tax payable under Division VI.3B; and 
-(p)299 [Repealed .] 
-(q)300 mining levy payable under Division III.10F; and 
-(r) company provisional tax payable under Division VI.1B. 
-259. WHEN TAX PAYABLE. 
-Subject to this Part, any income tax assessed is due and payable by the person 
-liable to pay the tax on the date specified in the notice as the date upon which tax is 
-                                         
-297 Section 258A(c) amended in consequence of No 68 of 2000.  
-298 Section 248 repealed and replaced by Income Tax (Budget Provisions 2000) Act  1999 (No 19 of 1999), s8.  
-299 Section 258A(p) repealed by No 8 of 1994, s3.  
-300 Section 258A(q) amended in consequence of No 68 of 2000.  
-s. 260.  Income Tax 1959  
- 
- – 318 –  due and payable, not being less than 30 days after the service of the notice, or, if no 
-date is so specified, on the 30th day after the service of the notice. 
-260. TAXPAYER LEAVING PAPUA NEW GUINEA. 
-Where the Commissioner General has reason to believe that a person liable to 
-pay tax may leave Papua New Guinea before the date on which the tax is due and 
-payable, the tax is due and payable on such date as the Commissioner General 
-notifies to that person. 
-261. EXTENSION OF TIME AND PAYMENT BY INSTALMENTS. 
-The Commissioner General may in any case grant such extension of time for 
-payment, or permit payment to be made by  such instalments and within such time, 
-as he considers the circumstances warrant and in any such case the tax is due and payable accordingly. 
-262. PENALTY FOR UNPAID TAX. 
-(1) If any tax remains unpaid after the time when it becomes due and payable, 
-additional tax is due and payable at the rate of 20% per annum on the amount 
-unpaid, computed from that time or, where an extension of time has been granted 
-under Section 261, from such date as the Commissioner General determines, not 
-being a date before the date on which the tax was originally due and payable. 
-(2) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit the additional tax or any part of that tax. 
-(3) Notwithstanding anything contained in this section, the Commissioner 
-General may sue for recovery of any tax unpaid immediately after the expiry of the 
-time when it becomes due and payable. 
-263. TAX A DEBT DUE TO THE STATE. 
-Income tax, when it becomes due and payable, is a debt due to the State and 
-payable, subject to the Mineral Resources Stabilization Fund Act  (Chapter 194), to 
-the Commissioner General in the manner and at the place prescribed. 
-Note The Mineral Resources Stabilization Fund Act  was repealed by No 29 of 2000. 
-264. RECOVERY OF TAX. 
-Any tax unpaid may be sued for and recovered in any court of competent 
-jurisdiction by the Commissioner General suing in his official name. 
-264A. RECOVERY OF COSTS. 
-In any action before a court by the Commissioner General for the recovery of 
-unpaid tax, the Commissioner General may also sue for an additional amount equivalent to the costs incurred by him in prosecuting that action. 
-Income Tax 1959  s. 265.
- 
- – 319 –  265. ISSUE OF TAX CLEARANCE CERTIFICATES. 
-(1) Upon application by or on behalf of a person about to leave Papua New 
-Guinea, the Commissioner General or an Assistant Commissioner may, if he is satisfied– 
-(a) that tax is not payable by that person; or 
-(b) that arrangements have been ma de to the satisfaction of the 
-Commissioner General for the payment of any tax that is or may become payable by that person; or 
-(c) that tax payable by that person is irrecoverable, 
-issue a certificate that there is no objection to the departure of that person from 
-Papua New Guinea. 
-(2) A certificate issued under Subsection (1) remains in force until– 
-(a) the expiration of a period of one month from the date of issue of the 
-certificate or of such other period, if any, as is specified in the certificate; or 
-(b) the certificate is revoked, 
-whichever first occurs. 
-266. TAX CLEARANCE CERTIFICATES TO BE PRODUCED TO 
-SHIPOWNER, ETC. 
-(1) When so required by the Commissioner General, the owner or charterer or 
-an agent or other representative of the owner or charterer, of a ship or aircraft shall not issue or permit the issue of an authority for a person to travel from Papua New 
-Guinea on the ship or ai rcraft unless there has been presented to the owner, 
-charterer, agent or other representative, as the case may be, a certificate issued in 
-respect of that person under Section 265, being a certificate that is in force on the day 
-on which it is presented. 
-(2) A person who, in contravention of Subsection (1), issues, or permits the 
-issue of, an authority for a person to travel on a ship or aircraft is personally liable to 
-p a y  t h e  a m o u n t  o f  t a x ,  i f  a n y ,  t h a t  i s  o r  m a y  b e c o m e  d u e  o r  p a y a b l e  b y  t h a t  l a s t -mentioned person and, in addition, is guilty of an offence punishable upon conviction by a fine of not less than K400.00 and not exceeding K1,000.00. 
-(3) Where a ship or aircraft departs from  a place at which the ship or aircraft 
-has taken on board passengers in respect of whom certificates issued under Section 
-265 have been presented for the purpose of obtaining authorities for those persons to travel from Papua New Guinea in that ship or aircraft, the owner or charterer of the 
-ship or aircraft, or, if the owner or charterer does not have a place of business at that 
-place, the principal agent of the owner or char terer at that place, shall, not later than 
-the first working day after the departure of the ship or aircraft from that place, or as 
-soon thereafter as is practicable, lodge, or cause to be lodged, at the office of the 
-Commissioner General– 
-s. 267.  Income Tax 1959  
- 
- – 320 –  (a) those certificates; and 
-(b) a list showing the name, last-known address in Papua New Guinea and 
-place of destination of every person (other than members of the crew or staff of the ship or aircraft) taken on  board the ship or aircraft at that 
-first-mentioned place. 
-(4) A person who fails to comply with Subsection (3) is guilty of an offence 
-punishable upon conviction by a fine of not less than K400.00 and not more than K1,000.00. 
-(5) This section does not apply in relation to travel by a member of the Defence 
-Force who is certified by a person authorized in that behalf by the Minister for 
-Defence to be travelling in the course of his duty as such a member. 
-267. TEMPORARY BUSINESS. 
-(1) Where the Commissioner General has reason to believe that a person 
-establishing or carrying on business in Pa pua New Guinea intends to carry on that 
-business for a limited period only, or wh ere the Commissioner General for any other 
-reason thinks it proper so to do, he may at any time and from time to time require 
-that person to give security by bond or deposit or otherwise to the satisfaction of the 
-Commissioner General for the due return of, and payment of income tax on, the income derived by that person. 
-(2)
-301 302A person who fails to give security when required to do so under this 
-section is guilty of an offence punishable up on conviction by a fine of not less than 
-K500.00 and not exceeding K5,000.00. 
-268. SUBSTITUTED SERVICE. 
-(1) The Commissioner General may serve any process in proceedings against a 
-person for recovery of income tax or divide nd withholding tax or for the recovery of a 
-pecuniary penalty, without leave of the Court, by posting the process or a sealed copy 
-of the process in a letter addressed to the person at his last known place of business or abode in Papua New Guinea. 
-(2) A person who changes his address and fails to give to the Commissioner 
-General notice of his new address shall not be permitted to plead the change of 
-address as a defence in any proceed ings instituted under this Act. 
-269. LIQUIDATORS, ETC. 
-(1) A person (in this section called “the trustee” )– 
-(a) who is a liquidator of a company that is being wound up; or 
-(b) who is receiver for any debenture holders and has taken possession of 
-any assets of a company; or 
-                                         
-301 Section 267 Subsection (2) amended by No. 22 of 2004, s. 60.  
-302 Section 267 Subsection (2) amended by No. 22 of 2004, s. 60.  
-Income Tax 1959  s. 270.
- 
- – 321 –  (c) who is agent for a non-resident and has been required by his principal to 
-wind up the business or realise the assets of his principal, 
-shall, within 14 days after he has become liquidator, after he has so taken possession 
-of assets or after he has been so required by his principal, as the case may be, give notice thereof to the Commissioner General. 
-(2) The Commissioner General shall, as so on as practicable after receiving that 
-notice, notify to the trustee the amount that appears to the Commissioner General to be sufficient to provide for any tax that then  is or will subsequently become payable 
-by the company or principal, as the case may be. 
-(3) The trustee– 
-(a) shall not without the leave of the Commissioner General part with any 
-of the assets of the company or principal until he has been so notified; 
-and 
-(b) shall set aside, out of the assets available for the payment of the tax, 
-assets to the value of the amount so notified, or the whole of the assets 
-so available if they are of  less than that value; and 
-(c) is, to the extent of the value of the assets that he is so required to set 
-aside, liable as trustee to pay the tax. 
-(4)
-303 304If the trustee fails to comply with a provision of this section (or fails as 
-trustee duly to pay the tax for which he is liable under Subsection (3)), he is, to the 
-extent of the value of the assets of wh ich he has taken possession and which were 
-available at any time for the payment of tax, personally liable to pay the tax, and is guilty of an offence punishable upon conviction by a fine of not less than K500.00 and not exceeding K5,000.00. 
-(5) Where more than one person is the trustee, the obligations and liabilities 
-attaching to the trustee under this section attach to those persons jointly. 
-(6) Upon the winding up of a company, the Commissioner General may, if all 
-other creditors of that company whose debts rank in priority to the costs, charges and expenses incurred by the liquidator agree to do likewise, permit all such costs, 
-charges and expenses that, in the opinion of the Commissioner General, have been 
-properly incurred by the liquidator, including the remuneration of the liquidator, to be paid out of the assets of the compan y in priority to any tax payable by the 
-company. 
-270. WHEN TAX NOT PAID DURING LIFETIME. 
-The following provisions apply in any case where, whether intentionally or not, 
-a taxpayer escapes full taxation in his life time by reason of not having duly made 
-full, complete and accurate returns:– 
-                                         
-303 Section 269 Subsection (4) amended by No. 22 of 2004, s. 61.  
-304 Section 269 Subsection (4) amended by No. 22 of 2004, s. 61.  
-s. 271.  Income Tax 1959  
- 
- – 322 –  (a) The Commissioner General has the same powers and remedies against 
-the trustees of the estate of the taxpayer in respect of the taxable income of the taxpayer as he would have against the taxpayer if the taxpayer were still living. 
-(b) The trustees shall make such returns as the Commissioner General 
-requires for the purpose of an accurate assessment. 
-(c) The trustees are subject to additional tax to the same extent as the 
-taxpayer would be subject to additional tax if he were still living, but the Commissioner General may in any particular case, for reasons that 
-he thinks sufficient, remit the additional tax or any part of that tax. 
-(d) The amount of any tax payable by the trustees is a first charge on all 
-the taxpayer’s estate in their hands. 
-271. PROVISION FOR PAYMENT OF TAX BY TRUSTEES OF DECEASED 
-PERSON. 
-(1) Where at the time of a person’s de ath, tax has not been assessed and paid 
-on the whole of the income derived by that person up to the date of his death, the 
-Commissioner General has the same powers and remedies for the assessment and recovery of tax from the trustees of that person’s estate as he would have had against that person, if that person were alive. 
-(2) The trustees shall furnish a return of any income derived by the deceased 
-person in respect of which no return has been lodged by him. 
-(3) Where the trustees are unable or fail  to furnish a return, the Commissioner 
-General may make an assessment of the amount on which, in his judgment, tax 
-ought to be levied and the trustees are liable to pay tax as if that amount were the 
-taxable income of the deceased. 
-272. COMMISSIONER GENERAL MAY COLLECT TAX FROM PERSON 
-OWING MONEY TO TAXPAYER. 
-(1) The Commissioner General may at any time, or from time to time, by notice 
-in writing (a copy of which shall be forwar ded to the taxpayer at his last place of 
-address known to the Commissioner General), require– 
-(a) any person by whom any money is due or accruing or may become due to 
-a taxpayer; or 
-(b) any person who holds or may subsequently hold money for or on account 
-of a taxpayer; or 
-(c) any person who holds or may subsequently hold money on account of 
-some other person for payment to a taxpayer; or 
-(d) any person having authority from some other person to pay money to a 
-taxpayer, 
-Income Tax 1959  s. 272.
- 
- – 323 –  to pay to the Commissioner General, either forthwith upon the money becoming due 
-or being held or at or within a time specified in the notice (not being a time before the money becomes due or is held)– 
-(e) so much of the money as is suffi cient to pay the amount due by the 
-taxpayer in respect of any tax and of any fines and costs imposed upon 
-him under this Act, or the whole of the money when it is equal to or less 
-than the amount; or 
-(f) such amount as is specified in the notice out of each of any payments 
-that the person so notified becomes liable from time to time to make to 
-the taxpayer, until the amount due by the taxpayer in respect of any tax 
-and of any fines and costs imposed upon him under this Act is satisfied, 
-and may at any time, or from time to time, amend or revoke any such notice, or 
-extend the time for making any payment in pursuance of the notice. 
-(2) A person who fails to comply with a notice under this section is liable to 
-pay– 
-(a) the amount specified in the notice; or 
-(b) the amount due or held an behalf of the taxpayer, 
-whichever is the lesser amount, and any amo unt collected under this subsection shall 
-be applied against the debt of the taxpayer. 
-(2A)
-305 306In addition to any amount that he is liable to pay under Subsection 
-(2), a person who fails to comply with a notice under this section is guilty of an 
-offence punishable upon conviction by a fine of not less than K500.00 and not exceeding K5,000.00. 
-(3) A person making a payment in pursuance of this section shall be deemed to 
-have been acting under the authority of the taxpayer and of all other persons 
-concerned and is, by force of this subsection, indemnified in respect of that payment. 
-(4) If the Commissioner General receives a payment in respect of the amount 
-due by the taxpayer before payment is made by the person so notified he shall forthwith give notice of receipt of the payment to that person. 
-(5) In this section– 
-“tax”  means income tax, salary or wages tax or dividend (withholding) tax, 
-and includes a judgment debt and costs in respect of any such tax; 
-“person”  includes company, partnership, and any public authority constituted 
-by or under a law of Papua New Guinea. 
-(6) A notice to be given under this section to the State may be served upon 
-s u c h  p e r s o n  a s  i s  p r e s c r i b e d  a n d  a  n o t i c e  s o  s e r v e d  s h a l l  b e  d e e m e d  t o  h a v e  b e e n  
-served upon the State. 
-                                         
-305 Section 272 Subsection (2A) amended by No. 22 of 2004, s. 62.  
-306 Section 272 Subsection (2A) amended by No. 22 of 2004, s. 62.  
-s. 273.  Income Tax 1959  
- 
- – 324 –  273. CONSOLIDATION ASSESSMENTS. 
-Where several persons are in receipt of income for or on behalf of a non-
-resident or a person absent from Papua New Guinea, the Commissioner General, if it appears to him to be expedient to do so, may– 
-(a) consolidate all or any of the assessments in respect of that income; 
-(b) declare any one of those persons to be the agent of the non-resident or 
-absent person in respect of the consolidated assessment; and 
-(c) require him to pay income tax on the amount of that assessment, 
-and thereupon the person so declared to be agent is liable to pay the tax. 
-274. WHERE NO ADMINISTRATION. 
-(1) Where– 
-(a) in respect of the estate of a deceased taxpayer, probate has not been 
-granted or letters of administration have not been taken out within six 
-months of his death; and 
-(b) tax has not been assessed and paid on the whole of the income derived 
-by that person up to the date of his death, 
-the Commissioner General may make an assessment of the amount of tax payable in 
-respect of that income. 
-(2) The Commissioner General shall cause notice of the assessment to be 
-published twice in a daily newspaper circulating in Papua New Guinea. 
-(3) A person claiming an interest in th e estate of the taxpayer, may, within 60 
-days of the first publication of notice of the assessment, post to or lodge with the 
-Commissioner General an objection in writing against the assessment stating fully 
-and in detail the grounds on which he relies,  and, upon the posting or lodging of the 
-objection, the provisions of this Act relating to objections and appeals apply in relation to the objection as if the person so claiming an interest were the taxpayer. 
-(4) Subject to any amendment of the assessment by the Commissioner 
-General, by the Review Tribunal or by a Court, the published notice of the 
-assessment so made is conclusive evidence of the indebtedness of the deceased to the Commissioner General. 
-(5) The Commissioner General may issue an order in the prescribed form 
-authorizing a member of the Police Force or any other person named in the order, to 
-levy the amount of tax assessed, with costs, by distress and sale of any property of 
-the deceased. 
-(6) Upon the issue of any such order the member or person so authorized has 
-power to levy that amount accordingly in the prescribed manner. 
-(7) Notwithstanding anything contained in Subsection (4), (5) or (6), if at any 
-time probate of the will of the deceased is granted to, or letters of administration of the estate are taken out by, a person, that person may, within 60 days after the date 
-Income Tax 1959  s. 275.
- 
- – 325 –  on which probate was granted or letters of administration were taken out, lodge an 
-objection against the assessment, stating fully and in detail the grounds on which he relies. 
-(8) The provisions of this Act relating to objections and appeals apply in 
-relation to an objection lodged by a person  u n d e r  S u b s e c t i o n  ( 7 )  a s  i f  h e  w e r e  t h e  
-taxpayer. 
-275. INSOLVENCY AND COM PANIES BEING WOUND UP. 
-(1) A person who is a trustee within the meaning of the Insolvency Act 1951  
-shall, notwithstanding anything contained in that Act, apply the estate of the 
-insolvent in payment of tax due under this Act (whether assessed before or after the 
-date on which he became an insolvent) in priority to all other unsecured debts other 
-than debts of a class specified in Section 37, or in Section 119(c) or  (d), of that Act. 
-(2) The liquidator of a company that is being wound up shall, notwithstanding 
-anything contained in any other Act, apply the assets of the company in payment of 
-tax due under this Act (whether assessed before or after the date of the 
-commencement of the winding up) in priori ty to all other unsecured debts other 
-than– 
-(a) the costs and expenses of the winding up; and 
-(b) debts of a class specified in Section 119(c) or (d) of the Insolvency Act 
-1951 . 
-(3) A person who fails to comply with a provision of this section is guilty of an 
-offence punishable upon conviction by  a fine not exceeding K200.00 or by 
-imprisonment not exceeding six months, or both, and, in addition, the court may 
-order the person to pay to the Commissioner General a sum not exceeding double the 
-amount of tax due by the insolvent estate or company in liquidation, as the case may 
-be, on the date on which the offence occurred. 
-Division 1A. 
-Collection of Tax on Companies by Instalment. 
-275AA. APPLICATION. 
-This Division does not apply, in relation to income derived after 31 December 
-1992, to a company that derives assessable income to which Subdivisions III.10CA or III.10C or Divisions III.10A or III.10B ap ply or holds a special mining lease under 
-the Mining (Bougainville Copper Agreement) Act 1974  or the Mining (Ok Tedi 
-Agreement) Act 1976 . 
-275A. DEFINITIONS. 
-(1) In this Division, unless the contrary intention appears– “income tax”  or 
-“tax”  does not include income tax that a company is liable to pay in the capacity of a 
-trustee. 
-s. 275B.  Income Tax 1959  
- 
- – 326 –  (2) In Sections 261, 262, 263, 264, 268, 272, 355, 356, 359 and 360, but not in 
-any other section, “income tax”  or “tax”  includes an instalment of notional tax 
-payable in accordance with this Division. 
-(3) In Sections 263, 264, 268, 272, 355, 356, 359 and 360, but not in any other 
-section, “income tax”  or “tax”  includes additional tax payable in accordance with 
-Section 275F(6) and (7). 
-(4) The ascertainment of the amount of an y notional tax, or the amount of any 
-instalment of tax, in accordance with this Division, shall not be deemed to be an assessment within the meaning of any of the provisions of this Act. 
-(5) All amounts of instalments of tax shall be calculated to the nearest Kina. 
-275B. LIABILITY TO PAY NOTIONAL TAX. 
-(1) Subject to Subsection (2), for the purpose of securing generally the more 
-expeditious collection of income tax payable by companies, a notional tax, calculated 
-in accordance with Section 275C will fall due on 31 March in the year of tax, but 
-may, at the option of the company, be paid in three equal instalments, payable in 
-accordance with Section 275E. 
-(2) Notional tax is not payable in a year of tax unless an Act declaring the 
-rates of income tax payable for that year of  tax is in force, or  an Act declaring the 
-rates of income tax payable for the year of tax next preceding that year of tax, provides that notional tax is payable in respect of that year  of tax in accordance with 
-the provisions of this Division. 
-275C. AMOUNT OF NOTIONAL TAX. 
-(1) Subject to this section, the notional tax of a company in respect of a year of 
-tax is an amount equal to the tax assessed  in respect of the taxable income of the 
-next preceding year of tax reduced by the amount of company provisional tax payable 
-for that year of tax. 
-(2) Subject to the following provisions of this section, where– (a) the rates of income tax payable by companies for a fiscal year are 
-different from the rates declared by the Parliament for the next 
-succeeding fiscal year; and 
-(b) provision is made by the regulations for varying the amount of notional 
-tax of companies in respect of the year of tax to which the last-
-mentioned rates apply, 
-then, on and after such date as is prescribed, the notional tax of the company in 
-respect of that year of tax is the amount ascertained in accordance with Subsection 
-(1) as varied in accordance with the provisions so made by the regulations. 
-(3) Where– 
-(a) no assessment has been made of the amount of income tax payable by a 
-company in respect of the year of tax; and 
-Income Tax 1959  s. 275C.
- 
- – 327 –  (b) no assessment has been made of the amount of income tax payable by 
-the company in respect of the next preceding year of tax; and 
-(c) the Commissioner General has reason to believe that income tax will be 
-payable by the company in respect of the year of tax, 
-then, subject to Subsection (4), the notional tax of the company in respect of the year 
-of tax is such amount as the Commissioner General estimates to be the amount of income tax that will be so payable by the company. 
-(4) Subject to Subsection (6), where, in relation to the calculation of the 
-notional tax in respect of the year of tax,  the company has estimated in pursuance of 
-Section 275F(1) the amount of income tax th at will be payable in respect of the year 
-of tax and has furnished to the Commissioner General a statement in accordance with that subsection, then– 
-(a) where the amount payable by the company as the notional tax is 
-required to be ascertained under Section 275F(4) on and after the date 
-specified in the notice in respect of  that notional tax served on the 
-company in accordance with Section 275E as the date on which the amount specified in that notice was due and payable, the notional tax of 
-the company in respect of the year of tax is an amount equal to the 
-amount so estimated by the company; or 
-(b) where the amount payable by the company as the notional tax is 
-required to be ascertained under Se ction 275F(5)(b)(i)–on and after the 
-date specified in the notice in respect of that payment of notional tax 
-served on the company in accordance with Section 275E as the date on 
-which the amount specified in that  notice was due and payable, the 
-notional tax of the company in respect of the year of tax is an amount 
-equal to the amount estimated by the Commissioner General under 
-Section 275F(5)(a) as the amount that, in his opinion, should have been 
-the amount estimated by the company in pursuance of Section 275F(1) 
-in respect of the year of tax. 
-(5) Where– 
-(a) a notice is served on a company in accordance with Section 275E; and 
-(b) the amount specified in the notice as the amount payable by the 
-company as notional tax in respect of the year of tax is calculated by 
-reference to a notional tax of the company in respect of the year of tax 
-ascertained accordance wi th Subsection (3); and 
-(c) on or after the date shown on the notice as being the date of issue of 
-notice an assessment is made of the amount of income tax payable by the company in respect of its taxable income of the next preceding year 
-of tax, 
-this section has effect as if that assessment had not been made. 
-(6) Where an assessment has been made of the amount of income tax payable 
-by a company in respect of the year of tax, then, on and after the date shown on the 
-s. 275D.  Income Tax 1959  
- 
- – 328 –  notice of that assessment served on the company as being the date of issue of that 
-notice, the notional tax of the company in respect of the year of tax is an amount equal to the amount of income tax so payable. 
-275D. AMOUNT OF INSTALMENT OF TAX. 
-(1) Subject to Subsections (2) and (3), the amount payable by a company as an 
-instalment of tax in respect of a year of ta x, is an amount equal to one-third of the 
-amount that, on the date shown on the notice in respect of that notional tax served 
-on the company in accordance with Section 275E as being the date of issue of that 
-notice, is the notional tax of the company in respect of that year of tax. 
-(2) The Commissioner General may, havi ng regard to the purpose for which 
-this Division was enacted and to particular circumstances that exist in relation to a company, determine that the amount that, but for this subsection, would be payable 
-by the company as an instalment of tax in respect of a year of tax shall be reduced by such amount as he thinks appropriate or  that an instalment of tax that would 
-otherwise be payable by the company in respect of a year of tax is not payable. 
-(3) Where the Commissioner General has reason to believe that the amount of 
-income tax that will be payable by a comp any in respect of a year of tax will be 
-greater than the notional tax, he may, for the purposes of the notice to be served on 
-the company in respect of that notional tax in accordance with Section 275E 
-determine that the amount that, but for th is subsection, would be payable by the 
-company under Subsection (1) as notional ta x shall be increased by such amount as 
-he thinks appropriate. 
-(4) Where, on the date on which inco me tax becomes due and payable by a 
-company in respect of a year of tax the whole or part of an amount payable as 
-notional tax in respect of that year of ta x has not been paid and there is no other 
-instalment of tax in respect of that year of  tax, the whole or a part of which has not 
-been paid– 
-(a) where no part of the income tax assessed in respect of that year of tax 
-has been paid–so much if any, of th e amount of notional tax unpaid, as 
-exceeds the amount of that income tax assessed, ceases, on that date, to 
-be payable; or 
-(b) where part only of the income tax assessed in respect of that year of tax 
-has been paid–so much, if any, of th e amount of notion al tax unpaid as 
-exceeds the amount of that income tax assessed, ceases, on that date, to be payable; or 
-(c) where the whole of the income tax assessed in respect of that year of tax 
-has been paid–the amount of notional  tax unpaid, ceases, on that date, 
-to be payable. 
-(5) Where, on the date on which inco me tax becomes due and payable by a 
-company in respect of a year of tax, there are two or more instalments of notional tax 
-in respect of that year of tax the whole or  part of each of which has not been paid– 
-Income Tax 1959  s. 275E.
- 
- – 329 –  (a) where no part of the income tax in respect of that year of tax has been 
-paid–the Commissioner General may determine that the whole or any part of all or any of the amounts unpaid in respect of those instalments shall cease, on that date, to be payable; or 
-(b) where the whole of the income tax in respect of that year of tax has been 
-paid–each of the amounts unpaid in respect of those instalments ceases, 
-on that date, to be payable. 
-(6) In making a determination for the purposes of Subsection (5)(a), the 
-Commissioner General shall have regard to the extent, if any, to which the sum of 
-the amounts unpaid in respect of the instalments of tax referred to in that paragraph 
-exceeds the amount of the income tax referred to in that paragraph that has not been paid and to any other relevant matters. 
-275E. WHEN INSTALMENT OF TAX PAYABLE. 
-(1) The Commissioner General may during the year of tax cause a notice in 
-writing to be served on a company specifying– 
-(a) the amount payable by the company as a “notional tax” by the company 
-together with a form of election enabling the company– 
-(i) to pay by three equal instalments; or (ii) pay the full amount by 31 March; and 
-(b) in the case of payment by instalments the dates on which these 
-payments are due. 
-(2) Unless an election to pay by instal ments is received by the Commissioner 
-General prior to 31 March in the year of tax the full “notional tax”, calculated in 
-accordance with Sectio n 275C will be due and payable on that date. 
-(3) Where the taxpayer elects to pay the notional tax by instalment–the 
-instalments will be due and payable– 
-(a) 1st instalment due 31 March; and 
-(b) 2nd instalment due 30 June; and 
-(c) 3rd instalment due 30 September. 
-(4) Where a taxpayer has outstanding taxes payable in respect of an earlier 
-year of tax then the right of electing to pay by instalments will not be available 
-unless the outstanding taxes are paid prior to the date of the first instalment. 
-275F. ESTIMATED INCOME TAX. 
-(1) Subject to Subsections (2) and (3), a company that has been served with a 
-notice under Section 275E(1) may, not later than the date specified in that notice as the date on which the amount of the 1st inst alment of tax specified in that notice is 
-due and payable, make an estimate of the amo unt of income tax, if any, that will be 
-payable by the company in respect of the year  of tax to which the notional tax relates 
-s. 275F.  Income Tax 1959  
- 
- – 330 –  and furnish to the Commissioner Genera l a statement in writing showing the 
-amount so estimated (in this section referred to as the “estimated income tax” ) 
-and the basis on which the estimate has been made. 
-(2) A company is not entitled to make an estimate and furnish to the 
-Commissioner General a statement in purs uance of Subsection (1) if the amount 
-specified in the notice referred to in that  subsection as the amount payable by the 
-company as that notional tax was calculated by reference to an amount of notional tax ascertained under Section 275C(6). 
-(3) Where in relation to the notional tax in respect of a year of tax, the 
-company has made an estimate and furnished to the Commissioner General a 
-statement in pursuance of Subsection (1), the company is not entitled to make a 
-further estimate and furnish to the Commissioner General a further statement in 
-relation to any other instalment of tax in respect of that year of tax. 
-(4) Where a company duly furnishes to the Commissioner General in relation 
-to an instalment of notional tax a statement under Subsection (1), the amount 
-payable by the company as that instalment is, subject to Subsection (5), an amount 
-(in this section and Section 275G referred to as the “adjusted instalment of tax” ) 
-equal to one-third of the estimated income tax. 
-(5) Where, having regard to the information in returns of income lodged by the 
-company and any other information in his possession, the Commissioner General has reason to believe that the amount of income  tax that will be payable by the company 
-in respect of the year of tax is different from the estimated income tax– 
-(a) the Commissioner General may estimate the amount that, in his 
-opinion, should have been the amount estimated by the company in 
-pursuance of Subsection (1) in respect of that year of tax; and 
-(b) the amount payable by the company as the instalment of notional tax in 
-relation to which the statement was furnished under Subsection (1) is– 
-(i) an amount equal to one-third of the amount of notional tax so 
-estimated by the Commissioner General; or 
-(ii) the amount of the instalment of tax as specified in the notice 
-referred to in Subsection (1), 
-whichever is the less. 
-(6) Where the amount of income tax paya ble by the company in respect of the 
-year of tax exceeds the estimated notional  t a x  an d  t h a t a m o u n t o f  i n c o m e  ta x  h as  
-become due and payable, then additional  tax, in respect of the period that 
-commenced on the day immediately following the date specified in the notice referred 
-to in Subsection (1) as the date on which th e amount of the notional tax instalment of 
-notional tax specified in that notice was due and payable and ended on the day on 
-which that amount of income tax became due and payable is due and payable by the 
-company at the rate of 20% per annum on the amount by which– 
-Income Tax 1959  s. 275F.
- 
- – 331 –  (a) the amount payable as the notional tax as specified in the notice 
-referred to in Subsection (1); or 
-(b) an amount equal to one-third of the amount of income tax so payable by 
-the company, 
-whichever is the less, exceeds– 
-(c) the adjusted notional tax; or 
-(d) in a case to which Subsection (5) applies–the amount ascertained in 
-accordance with Subsection (5)(b), 
-whichever is the greater, but the Commission er General may in a particular case, for 
-reasons that he thinks sufficient, remit that additional tax or any part of that 
-additional tax. 
-(7) Where– 
-(a) an amount payable by the company as notional tax in respect of the year 
-of tax was calculated under Section 275D(1) by reference to an amount of notional tax ascertained under Section 275C(4); and 
-(b) the amount of income tax payable by the company in respect of the year 
-of tax exceeds the estimated notional tax; and 
-(c) the amount of income tax referred to in Paragraph (b) has become due 
-and payable, 
-then additional tax, in respect of the period that commenced on the day immediately 
-following the date specified in the notice in respect of that notional tax served on the company in accordance with Section 275E as the date on which the amount payable 
-as that notional tax was due and payable and ended on the day on which the amount 
-of income tax referred to in Paragraph (b) became due and payable, is due and 
-payable by the company at the rate of 20% per annum on the amount by which– 
-(d) the amount that, but for the operation of Section 275C(4) would have 
-been payable as that notional tax under Section 275D(1); or 
-(e) an amount equal to one-third of the amount of income tax referred to in 
-Paragraph (b), 
-whichever is the less, exceeds– 
-(f) the adjusted notional tax; or 
-(g) the amount that was payable by the company as notional tax, 
-whichever is the greater, but the Commissioner General may, in a particular case, for 
-reasons that he thinks sufficient, remit that additional tax or any part of that 
-additional tax. 
-(8) In determining for the purposes of this section whether an amount of 
-income tax has become due and payable by a company and, if an amount of income 
-tax has become due and payable by a company, the day on which that amount 
-became due and payable, the operation of Section 261 shall be disregarded. 
-s. 275G.  Income Tax 1959  
- 
- – 332 –  275G. NOTICE OF ALTERATION OF  AMOUNT OF INSTALMENT. 
-(1) Where– (a) a notice has been served on a company under Section 275E(1) specifying 
-the amount payable by the company as  notional tax in respect of the 
-year of tax; and 
-(b) by reason of– 
-(i) the making of a determination by the Commissioner General 
-under Section 275D(5)(a); or 
-(ii) the operation of Section 275D(5) or (6) or of Section 275F(4) or (5), 
-the amount payable as the notional tax/instalment of 
-notional tax has been reduced or the notional 
-tax/instalment of notional tax is not payable, 
-the Commissioner General shall cause to be served on the company a further notice 
-in writing specifying the reduced amount as the amount payable as the notional 
-tax/instalment of notional tax or stating th at the notional tax/instalment of notional 
-tax is not payable, as the case may be, and, if the further notice so specifies a reduced 
-amount, the reduced amount is payable or sh all be deemed to have been payable, as 
-the case may be, on the date specified in the first-mentioned notice. 
-(2) Where, by reason of the operation of Section 275F(5) the amount payable by 
-a company as notional tax is greater than the adjusted notional tax, the notice served on the company under Subsection (1) continues to have effect but the Commissioner 
-General shall cause to be served on th e company a further notice in writing 
-specifying– 
-(a) the amount of the increase in the notional tax that became payable by 
-reason of Section 275F(5); and 
-(b) a date as the due date for payment of that amount, being a date not less 
-than 14 days after the date of service of the last-mentioned notice, 
-and the amount of the increase in the noti onal tax so specified is, notwithstanding 
-the provisions of Section 275E, due and payable on the date so specified. 
-275H. APPLICATION OF PAYMENTS OF NOTIONAL TAX. 
-(1) Where– (a) a company has been served, in acco rdance with Section 275E(1), with a 
-notice specifying an amount payable as notional tax in respect of a year 
-of tax; and 
-(b) the company has been served, in accordance with Section 275G(1), with 
-a further notice specifying a reduced amount as the amount of the 
-notional tax; and 
-(c) the company has paid, in respect of the notional tax an amount 
-exceeding– 
-Income Tax 1959  s. 275H.
- 
- – 333 –  (i) in a case to which Subparagraph (ii) does not apply–the reduced 
-amount; or 
-(ii) where the company has been served in accordance with Section 
-275G(2) with a further notice specifying an amount of an increase in the notional tax–the sum of the reduced amount of the 
-increase, 
-the Commissioner General shall credit the amount of the excess in payment 
-successively of– 
-(d) any income tax due and payable by the company in respect of that year 
-of tax; and 
-(e) any amount payable by the company as any other instalment of notional 
-tax in respect of the year of tax whether or not that amount is due for 
-payment; and 
-(f) any other income tax or any withholding tax payable by the company 
-whether or not that income tax or withholding tax is due for payment, 
-or any deduction of salary or wages tax payable by the company in its 
-capacity as an employer, 
-and is liable to refund to the company so much of the excess as is not so credited. 
-(2) Where a company has paid the whole or part of its notional tax in respect of 
-its notional tax in respect of a year of tax and– 
-(a) an assessment has been made of th e amount of income tax payable by 
-the company in respect of that year of tax; or 
-(b) the Commissioner General is satisfied that no income tax will be 
-payable by the company in respect of that year of tax, 
-the Commissioner General shall credit the am ount (in this subsection referred to as 
-the “residual amount” ) remaining after deducting from the amount so paid by the 
-company any part of the amount so paid that has been, or is required to be credited or refunded in accordance with Subsection (1), in payment successively of– 
-(c) any income tax payable by the company in respect of that taxable 
-income whether or not that income tax is due for payment; and 
-(d) any other income tax or any withholding tax payable by the company 
-whether or not that income tax or withholding tax is due for payment, 
-or any deduction of salary or wages tax payable by the company in its capacity as an employer, 
-and is liable to refund to the company so much of the residual amount as is not so 
-credited. 
-s. 275I.  Income Tax 1959  
- 
- – 334 –  275I. NOTICE OF NOTIONAL TAX TO BE PRIMA FACIE EVIDENCE. 
-(1) The production of a notice specifying an amount payable by a company, or a 
-paper purporting to be a copy of such a notice, is prima facie  evidence that the 
-amount of the notional tax and all particular s relating to the notional tax are correct. 
-(2) In this section, a reference to an instalment of tax includes a reference to 
-an increase in an instalment of tax. 
-Division 1B. 
-Company Provisional Tax. 
-275J. APPLICATION. 
-This Division does not apply to a company that derives assessable income to 
-which Subdivisions III.10CA or III.10C or Di visions III.10A or III.10B apply or holds 
-a special mining lease under the Mining (Bougainville Co pper Agreement) Act 1974  
-or the Mining (Ok Tedi Agreement) Act 1976 . 
-275K. DEFINITIONS. 
-(1) In this Division unless the contrary intention appears “income tax”  or 
-“tax”  does not include tax that a company is liable to pay in the capacity of a trustee. 
-(2) In Sections 261, 262, 263, 264, 268, 272, 355, 356, 359 and 360, but not in 
-any other section, “income tax”  or “tax”  includes an instalment of company 
-provisional tax payable in accordance with this Division. 
-(3) In Sections 263, 264, 268, 272, 355, 359 and 360, but not in any other 
-section, “income tax”  or “tax”  includes additional tax payable in accordance with 
-Section 275O. 
-(4) The ascertainment of the amount of  any company provisional tax, or the 
-amount of any instalment of tax, in accordance with this Division, shall not be 
-deemed to be an assessment within the meaning of any of the provisions of this Act. 
-(5) All amounts of instalment of tax shall be calculated to the nearest Kina. 
-275L. LIABILITY TO PAY COMPANY PROVISIONAL TAX. 
-In any year a company is liable to pay company provisional tax for the next 
-succeeding year of tax calculated in accordance with Section 275M. 
-275M. AMOUNT OF COMPANY PROVISIONAL TAX. 
-(1) Subject to this section, the provisional tax of a company in respect of a year 
-of tax is an amount equal to the tax assessed in respect of the next preceding year of 
-tax. 
-(2) Subject to the following provisions of this section, where the rates of income 
-tax payable by companies for a fiscal year are different from the rates declared by Parliament for the next succeeding fiscal year, then the amount of provisional tax 
-Income Tax 1959  s. 275N.
- 
- – 335 –  calculated shall be varied in accordance  with the change in company tax rates 
-announced. 
-(3) Where– (a) no assessment has been made of the amount of income tax payable by a 
-company in respect of the year of tax; and 
-(b) no assessment has been made of the amount of income tax payable by 
-the company in respect of the next preceding year of tax; and 
-(c) the Commissioner General has reason to believe that income tax will be 
-payable by the company in respect of the year of tax, 
-then, subject to Section 275N, the provisional tax in respect of the year of tax is such 
-amount as the Commissioner General estimates to be the amount of income tax that 
-will be so payable by the company. 
-275N. NOTICE OF COMPANY PROVISIONAL TAX PAYABLE. 
-(1) Where the Commissioner General ha s determined the company provisional 
-tax for a year of tax he shall issue a notice  setting out the amount of tax payable and 
-this shall be paid in three equal instalments no later than 30 April, 31 July and 31 
-October in the year preceding the year of tax. 
-(2) Where in relation to a year of ta x the Commissioner General has issued a 
-notice setting out the company provisional tax payable, the company may at any time 
-prior to payment of the third instalment, furnish to the Commissioner General an 
-estimate of the company provisional tax payable for the year of tax. 
-(3) At any time the Commissioner General may re-estimate the company 
-provisional tax payable for the year of tax based on an estimate as provided in Subsection (2), or any other information. 
-(4) After making an estimate under Su bsection (3) the Commissioner General 
-shall issue a notice setting out the amended company provisional tax and 
-instalments due. 
-275O. UNDER ESTIMATION OF COMPANY PROVISIONAL TAX. 
-(1) Where the Commissioner General reduces the company provisional tax 
-based on an estimate by the taxpayer and the provisional tax estimated is less than 75% of the income tax ultimately assessed for the year of tax, then additional tax may be charged in accordance with Subsection (2). 
-(2) Additional tax shall be assessed at 20% of the difference between the 
-company provisional tax estimated by the taxpayer and the company provisional tax originally determined by the Commissioner General or the actual income tax payable, whichever is less. 
-(3) The Commissioner General may, where he believes there is sufficient 
-reason, remit the whole or any part of the additional tax charged under Subsection 
-(2). 
-s. 275P.  Income Tax 1959  
- 
- – 336 –  275P. APPLICATION OF PAYMENTS OF PROVISIONAL TAX. 
-(1) Where provisional tax has been redu ced in accordance with re-estimation 
-under Section 275N(3) and the provisional ta x already paid exceeds the full amount 
-subsequently assessed, the Commissioner General shall credit the amount of the excess in payment successively of– 
-(a) any income tax payable by the company in respect of the year of tax 
-whether or not the income tax is due for payment; and 
-(b) any other tax, duty or levy payable to the Commissioner General in 
-respect of any law administered by him, 
-and is liable to refund to the company so much of the excess amount as is not so 
-credited. 
-(2) Where an income tax assessment for a year of tax has been issued and the 
-amount assessed is less than the provisional tax paid in respect of that year of tax, 
-the Commissioner General shall credit the excess tax paid in payment successively of 
-any other tax, duty or levy payable to the Commissioner General in respect of any 
-law administered by him, and is liable to re fund of the excess as is not so credited. 
-275Q. NOTICE OF COMPANY PROVISIONAL TAX TO BE PRIMA FACIE  
-EVIDENCE. 
-The production of a notice specifying an amount payable by a company, 
-purporting to be a copy of such a notice, is prima facie  evidence that the amount of 
-company provisional tax and all particulars relating to the provisional tax are 
-correct. 
-275R. TRANSITIONAL PROVISIONS. 
-For the purposes of this Division, the amount of company provisional tax 
-payable by a company shall be determined in accordance with the following 
-schedule:– 
-(a) for the 2000 year of tax, 25% of the amount determined in accordance 
-with Section 275M; 
-(b) for the 2001 year of tax, 50% of the amount determined in accordance 
-with Section 275M; 
-(c) for the 2002 year of tax, 75% of the amount determined in accordance 
-with Section 275M; 
-(d) for the 2003 and subsequent years of tax, 100% of the amount 
-determined in accordance with Section 275M. 
-Income Tax 1959  s. 276A.
- 
- – 337 –  Division 2. 
-Collection of tax in respect of cert ain payments of business income and 
-royalty payments. 
-276A. APPLICATION. 
-(1) Notwithstanding anything in this Division, the provisions of this Division, 
-to the extent that they would apply to a payment that is a business income payment 
-by virtue of Division IX.2A, shall not apply to such payment made after 31 December 
-1992. 
-(2) Subsection (1) does not affect the application of this Division to a business 
-income payment which is also an eligible payment by virtue of Division IX.2A, where 
-such payment is made to a person who has not obtained a compliance certificate under Section 354L. 
-276. INTERPRETATION. 
-(1)
-307 In this Division, unless the contrary intention appears– 
-“annual reconciliation form” , means a document in a form approved by the 
-Commissioner General for the purposes of Section 280(1)(f)(ii); 
-“business income payee declaration”  means a declaration furnished in 
-accordance with Section 279; 
-“business income payee”  means a person who receives, or is entitled to 
-receive, a business income payment under a contract; 
-“business income payment”  means a payment of a kind declared by the 
-Regulations to be a business income  payment for the purposes of this 
-Division that is made, or is liable  to be made, under a contract the 
-performance of which, in whole or in  part, involves the performance of 
-work (whether or not by the person to whom the payment is made or is 
-liable to be made), but does not include– 
-(a) a payment of salary or wages; or 
-(b) a payment under a contract that is a prescribed contract for the 
-purposes of Division III.14A; or 
-(c) a payment of exempt income; or 
-(d) a payment made to or by a trustee, being the trustee of the estate 
-of a bankrupt or the liquidator of  a company that is being wound 
-up; 
-“contract”  means a contract, whether express or implied, whether or not in 
-writing and whether or not enforceable, or intended to be enforceable, by legal proceedings; 
-                                         
-307 Section 276(1) (definition of “monthly return form”) repealed by No 42 of 1990, s30.  
-s. 277.  Income Tax 1959  
- 
- – 338 –  “eligible payment”  means a business income payment or a prescribed royalty 
-payment; 
-“income tax deduction certificate”  means a certificate issued by a paying 
-authority under Section 280; 
-308“nil deduction authority”  means an authority issued by the 
-Commissioner General under Section 289; 
-“payee”  means business income payee or a person to whom is paid a 
-prescribed royalty payment; 
-“paying authority”  means a person who makes, or is liable to make, an 
-eligible payment and– 
-(a) is not a natural person; or 
-(b) is a natural person and the paym ent is not wholly or principally 
-of a private or domestic nature; 
-“prescribed royalty payment”  means a royalty payment prescribed by the 
-Regulations for the purpose of this Division; 
-“registration form”  means a document in a form that is approved by the 
-Commissioner General for the purposes of Section 277; 
-“work”  includes– 
-(a) services; and 
-(b) the provision of materials or goods in connection with the 
-provision of any services; and 
-(c) work of a professional, techni cal, skilled or artistic kind. 
-(2) A payment made by a natural person sh all be taken not to be of a private or 
-domestic nature if it is made by the person in his capacity as trustee of a trust estate 
-or as a member of a religious, charitable,  social, cultural, recreational or other 
-organisation or body. 
-277. REGISTRATION OF PAYING AUTHORITIES. 
-(1) Subject to Subsection (3), where a person– 
-(a) is, on 1 January 1990, a paying authority in relation to an eligible 
-payment that is liable to be made under a contract; or 
-(b) after 1 January 1990, enters into a contract under which the person is 
-liable to make an eligible payment; or 
-(c) after 1 January 1990 becomes liabl e to make an eligible payment, 
-the person shall (where he is not already registered with the Commissioner General), 
-furnish to the Commissioner General before 15 January 1990 or within 14 days after 
-                                         
-308 Section 276(1) (definition of “monthly return form”) repealed by No 42 of 1990, s30.  
-Income Tax 1959  s. 278.
- 
- – 339 –  the person enters into the contract or becomes liable to make the payment, as the 
-case may be, a registration form. 
-(2) Where, before 1 January 1990 a person is of the opinion that, on that date, 
-h e  w i l l  b e  a  p e r s o n  t o  w h o m  S u b s e c t i o n  ( 1 ) ( a )  a p p l i e s ,  h e  m a y  f u r n i s h  t o  t h e  Commissioner General before that date a registration form. 
-(3) A person is not required under Subsec tion (1) to furnish a registration form 
-to the Commissioner General if the person has previously furnished a registration form to the Commissioner General under th at subsection or under Subsection (2). 
-(4) A person who refuses or fails as and when required by this section to 
-furnish a registration form to the Commissi oner General is guilty of an offence. 
-Penalty: 
-309A fine of not less than K500.00 and not exceeding K5,000.00. 
-278. CANCELLATION OF PAYING AUTHORITY REGISTRATION. 
-(1) The Commissioner General may– 
-(a) upon an application in writing by a paying authority setting out the 
-reasons for seeking cancellation of his registration; or 
-(b) for any other reason, 
-cancel the registration of a paying au thority and the Commissioner General shall 
-notify the paying authority of his decision. 
-(2) A cancellation under Subsection (1) sh all take effect from the date specified 
-in the notice. 
-279310. [ REPEALED .] 
-280. DUTIES OF PAYING AUTHORITY. 
-(1) A person who is registered, or is required to be registered as a paying 
-authority under Section 277 at any time du ring a month (in this subsection referred 
-to as the “relevant month” ) shall– 
-(a) deduct the required amount from each payment; and 
-(b) not later than 14 days after the end of the relevant month– 
-(i)311 [Repealed .] 
-(ii) pay to the Commissioner General the total amount of tax 
-deducted from eligible payments made during that month; and 
-(iii) furnish to the Commissioner General a remittance advice 
-stating– 
-                                         
-309 Section 277 Subsection (4) amended by No. 22 of 2004, s. 63.  
-310 Section 279 repealed by No 68 of 1996, s43.  
-311 Section 280(1)(b)(i) repealed by No 42 of 1990.  
-s. 280.  Income Tax 1959  
- 
- – 340 –  (A) the total amount of eligible payments made during the 
-relevant month; and 
-(B) the total amount of tax deducted from those payments or 
-that there was no tax deducted, if that was the case; and 
-(iv)312 [Repealed .] 
-(c) unless within 60 days after a business income payee completes a 
-contract with the paying authority, the paying authority and the business income payee enter into another contract, issue to that business income payee an income tax deduction certificate (in duplicate) 
-setting out the total amount of business income payments and the 
-amount of tax deducted (if any) from those payments, but not from amounts that have been included in an income tax deduction certificate previously issued to that business income payee; and 
-(d) not later than 21 January in each year issue to each payee an income 
-tax deduction certificate (in duplicate) setting out the total of the 
-amount of eligible payments made by the paying authority to the payee during the year that ended on 31 December preceding and the total amount of tax deducted (if any) from those payments during the year 
-that ended on 31 December preceding, but not for the amounts that 
-have been included in an income tax deduction certificate previously 
-issued to that payee; and 
-(e) u pon  h av in g fur nis hed to him,  by  a business  inc ome payee, an o ffic ia l  
-copy of a nil deduction authority issued to that payee under Section 289 
-where the official copy is so furnished during the period specified in the authority, issue to that business income payee an income tax deduction 
-certificate (in duplicate) setting out the total of the amounts of business 
-income payments made by the paying authority to the payee and the 
-total amount of tax deducted (if any) from those payments, but not for 
-amounts that have been included in an income tax deduction certificate 
-previously issued to that payee; and 
-(f) not later than 21 February in each year, furnish to the Commissioner 
-General– 
-(i) a copy of each income tax deduction certificate issued by him to 
-each payee in respect of eligible payments made by him and the 
-total amount of tax deducted from those payments by him as a 
-paying authority during the 12 months that ended 31 December 
-in the preceding year; and 
-(ii) an annual reconciliation form  signed by the paying authority 
-reconciling the amounts shown on the copies of the income tax 
-deduction certificates with the tax deducted from the payments. 
-                                         
-312 Section 280(1)(b)(iv) repealed by No 8 of 1996, s44.  
-Income Tax 1959  s. 280.
- 
- – 341 –  (2) A paying authority to whom the Commissioner General has supplied any 
-income tax deduction certificate forms in respect of a year of income or has allotted any serial numbers to be marked on income  tax deduction certificate forms in respect 
-of a year of income shall, not later than 21 February next following the end of that 
-year, forward to the Commissioner General any of those forms, and any forms 
-marked with any of those numbers, that have not been issued as income tax 
-deduction certificates. 
-(3) The Commissioner General may, by notice in writing served on a paying 
-authority, vary, in relation to that paying authority, in such instances and to such 
-extent as he thinks fit, any of the requir ements of Subsection (1), and that paying 
-authority shall comply with those requirements as so varied. 
-(4) Where, by reason of a notice given under Subsection (3) an income tax 
-deduction certificate is not required to be issued in respect of a deduction made by a 
-paying authority, the Commissioner General shall apply the provisions of Section 282 
-as if an income tax deduction certificate in  respect of the deduction has been received 
-by him. 
-(5) Where the Commissioner General has credited in payment of tax, or made 
-a payment in respect of, an amount shown in an income tax deduction certificate that is in excess of the amount that the paying authority by whom the certificate was 
-issued has deducted from the eligible payments made to the payee to whom the 
-certificate was issued in respect of the period specified in the certificate– 
-(a) the paying authority shall be liable to pay to the Commissioner General 
-the amount of the excess; and 
-(b) the paying authority may sue for and recover from the payee as a debt 
-due to him any amount paid or recovered by the Commissioner General 
-in pursuance of this subsection. 
-(6) A paying authority who contravenes, or  fails to comply with, a provision of 
-this section that is applicable to him is guilty of an offence. 
-(7)
-313 314The penalty for a failure to comply with any one of the requirements of 
-Subsection (1), or with the requirements of that subsection as varied in pursuance of 
-S u b s e c t i o n  ( 3 ) ,  i s  a  f i n e  o f  n o t  l e s s  t h an K500.00 and not more than K5,000.00 or 
-imprisonment for a term not exceeding six months, and the penalty for any other 
-offence under this Section is a fine of not less than K500.00 and not more than 
-K5,000.00. 
-(8) Where a person is convicted of an o ffence to which Subsection (1)(a) applies 
-in relation to an amount required to be deducted from a payment, the court may, in 
-addition to imposing a penalty under Subsection (7) in respect of the offence, order 
-the person to pay to the Commissioner General as a penalty a sum not exceeding the 
-amount required to be deducted. 
-(9) In Subsection (1), “required amount”  means– 
-                                         
-313 Section 280 Subsection (7) amended by No. 22 of 2004, s. 64.  
-314 Section 280 Subsection (7) amended by No. 22 of 2004, s. 64.  
-s. 281.  Income Tax 1959  
- 
- – 342 –  (a) in the case of a business income payment 10% of the gross amount of the 
-payment; or 
-(b) in the case of a payment of a prescribed royalty payment–5% of the 
-gross amount of the payment. 
-281. PAYEE TO FORWARD INCOME TAX DEDUCTION CERTIFICATE, 
-ETC. 
-A payee shall forward any income tax deduction certificate issued to him in 
-respect of deductions made in any year of income from his eligible income to the 
-Commissioner General with the return that he is required under Section 223 to 
-furnish in respect of that year of income. 
-282. CREDITS IN RESPECT OF DEDUCTIONS. 
-(1) Where– 
-(a) the Commissioner General receives an income tax deduction certificate 
-or income tax deduction certificates in relation to deductions made in a 
-year of income from payments to a person, not being a partnership; and 
-(b) an assessment has been made of the tax payable, or the Commissioner 
-General is satisfied that no tax is pa yable, by the person in relation to 
-the year of income, 
-the person is entitled to a credit of an amount equal to the amount of the deductions 
-recorded in the income tax deduction certificate or income tax deduction certificates. 
-(2) Where– 
-(a) the Commissioner General receives an income tax deduction certificate 
-in relation to deductions made in a year of income from payments to a 
-partnership; and 
-(b) the return of income of the partnership in relation to the year of income 
-has been furnished to the Commissioner General; and 
-(c) an assessment has been made of the tax payable, or the Commissioner 
-General is satisfied that no tax is payable, in relation to the year of 
-income by a partner in the partnershi p whose individual interest in the 
-net income or partnership loss of the partnership is wholly or partly 
-attributable to the payments, 
-the partner is entitled to a credit of an amount equal to so much of the sum of the 
-deductions as bears to that sum the same proportion as so much of that individual 
-interest as is attributable to the payments  bears to so much of the net income or 
-partnership loss as is attributable to the payments. 
-(3) Where the credit to which a person is  entitled under Subsection (1) or (2) 
-exceeds the total tax payable by him under the provisions of this Act, he shall be 
-entitled to a refund of the excess. 
-Income Tax 1959  s. 282.
- 
- – 343 –  (4) Subsections (1) and (2) do not appl y where the Commissioner General is 
-satisfied that an income tax deduction certificate received by him records, as a deduction from a payment, an amount th at was not deducted from a payment. 
-(5) Where, in relation to a deduction that the Commissioner General is 
-satisfied was made from a payment– 
-(a) an income tax deduction certificate has not been received by the 
-Commissioner General; or 
-(b) the Commissioner General is satisfied that particulars contained in an 
-income tax deduction certificate received by him in relation to the 
-deduction (including particulars relati ng to the payee in relation to the 
-payment from which the deduction was made) are incorrect, 
-Subsections (1), (2) and (3) apply as if the Commissioner General had received an 
-income tax deduction certificate in relation to the deduction that recorded particulars 
-in relation to the deduction that the Commissioner General is satisfied are correct. 
-(6) Where a person has become entitled  to a credit under Subsection (5) in 
-relation to an amount deducted from a paym ent in a case to which either Subsection 
-(5)(a) or (b) applies, the person is not entitled to receive any further credit on receipt 
-by the Commissioner General of an income tax deduction certificate in relation to 
-that amount. 
-(7) If the amount credited by the Commissioner General in pursuance of the 
-preceding provisions of this section is less than the amount of tax payable by the 
-payee under any laws administered by the Commissioner General, the Commissioner 
-General may credit in payment or part payment of that tax an amount equal to the 
-amount of any deductions shown in any other income tax deduction certificate 
-received by him from the payee if he is satisfied that it is desirable to do so by reason 
-of special circumstances and that the amount s of the deductions, not so credited, that 
-have been, or will have been, made from a payment to the payee before the close of 
-the year of income to which that other income deduction certificate relates will be 
-sufficient to pay the tax payable by the pa yee in respect of that year of income. 
-(8) If the amount credited by the Commissioner General in pursuance of the 
-preceding provisions of this section is less than the amount of tax payable by the 
-payee– 
-(a) the Commissioner General shall apply the amount so credited in 
-payment, so far as that amount extends, of such tax payable by the 
-payee as the Commissioner General determines and that amount shall 
-be deemed to have been paid by the payee in satisfaction, to that extent, 
-of that tax, and not otherwise; and 
-(b) the payee is liable or continues to be liable (as the case may be) to pay 
-the remainder of the tax payable by the payee on the date or dates 
-specified in the notice or notices of assessment. 
-(9) Where in pursuance of Subsection (7 ), the Commissioner General credits in 
-payment or part payment of any tax payable by the payee part only of the amount of 
-s. 282.  Income Tax 1959  
- 
- – 344 –  any deductions shown in an income tax dedu ction certificate, he shall issue to the 
-payee an interim receipt showing an amount equal to so much of the amount shown in the certificate as is not so credited but, where the amount that would be shown in an interim receipt is less than K2.00 the Commissioner General shall, instead of issuing an interim receipt, pay that amount to the payee. 
-(10) The Commissioner General shall deface all income tax deduction 
-certificates in respect of which he credit s an amount, makes a payment or issues an 
-interim receipt and shall retain them for such period as he thinks fit, after which he shall cause them to be destroyed. 
-(11) If the Commissioner General has reason to believe that an income tax 
-deduction certificate received by him for the purposes of this section is incorrect in 
-any particular, he may retain the certificate for such period as he thinks fit and shall 
-not deal with the certificate as required by the preceding provisions of this section 
-until he is satisfied as to the correctness of that certificate. 
-(12) Notwithstanding anything containe d in this Act, where a person has 
-forwarded to the Commissioner General an income tax deduction certificate issued to him in respect of deductions made in a year from his eligible payments, and the difference between the available deductions and the income tax that would, but for 
-this subsection, be payable by that person in respect of the taxable income derived by 
-him in that year is not more than K2.00, the income tax payable by that person in 
-respect of that taxable income is an amount equal to the available deductions. 
-(13) Subsection (12) does not apply– (a) in relation to a person who is liabl e to pay provisional tax in respect of 
-his income of the year immediately succeeding the year referred to in 
-that subsection; or 
-(b) in any case in which the amount of income tax that would, but for this 
-section, be payable is K2.00 and the available deductions exceed K2.00. 
-(14) In this section, “the available deductions”  means the amount of the 
-deductions specified in an income tax deduction certificate referred to in Subsection 
-(1). 
-(15) Subject to this Division, the provisions of this Division apply in relation to 
-an interim receipt as if it were an income tax deduction certificate issued to the 
-payee in accordance with this Division for an amount of deductions equal to the 
-amount for which the receipt is issued and made from the eligible payment made to 
-the payee in the year of income specified in the receipt. 
-(16) Except in accordance with the provisions of this Division or with the 
-consent of the Commissioner General, a person shall not sell or otherwise dispose of, 
-or purchase or otherwise acquire, an interim receipt. 
-Penalty: A fine not exceeding K1,000.00. 
-(17) If the Commissioner General is sa tisfied that an income tax deduction 
-certificate has been stolen, lost or destroyed,  and is satisfied as to the amount of the 
-deductions that were shown in that certificate, the Commissioner General shall 
-Income Tax 1959  s. 283.
- 
- – 345 –  apply the provisions of this section in the same manner as if the certificate had been 
-received by the Commissioner General. 
-(18) Where the Commissioner General has applied the provisions of Subsection 
-(17) in respect of an income tax deduction certificate, a person is not entitled to receive a further benefit on production of that certificate, and a person who 
-subsequently has that certificate in his possession shall forthwith forward it to the 
-Commissioner General together with a statement of the circumstances of his possession. 
-Penalty: A fine not exceeding K200.00. 
-(19) The Commissioner General, or an o fficer authorized in that behalf by the 
-Commissioner General, may require a person to deliver to him an income tax deduction certificate that is in the person’s possession, and a person so required shall deliver the certificate to the Commissioner General or authorized person accordingly. 
-Penalty: A fine not exceeding K2,000.00. 
-(20) If the Commissioner General suspects that an income tax deduction 
-certificate received by him has been obtained in a manner not authorized by this 
-Division, he may retain that certificate for such period as he thinks fit and shall not 
-grant a benefit in respect of that certificat e unless and until he is satisfied as to the 
-identity of the person who is entitled to receive that benefit. 
-283. FAILURE TO MAKE DEDUCTIONS FROM ELIGIBLE PAYMENTS. 
-(1) Where a paying authority refuses or fails, at the time of making a payment 
-to a payee, to deduct from the payment the amount required to be deducted under 
-this Division, the paying authority is liable to pay to the Commissioner General by way of penalty– 
-(a) an amount (in this subsection referred to as the “undeducted 
-amount” ) equal to the amount that th e paying authority failed to 
-deduct; and 
-(b) an amount equal to 20% per annum of so much of the undeducted 
-amount as remains unpaid, computed from the date on which the paying authority, had the paying  authority deducted the amount 
-required to be deducted under this Division, would have been required 
-to pay the amount of the deduction to the Commissioner General. 
-(2) The paying authority may sue for and recover from the payee as a debt due 
-to him any amount referred to in Subsec tion (1)(a) paid to or recovered by the 
-Commissioner General. 
-284. FAILURE TO PAY AMOUNTS DEDUCTED TO COMMISSIONER 
-GENERAL. 
-(1) Where an amount (in this subsection referred to as the “principal 
-amount” ) payable to the Commissioner General by a paying authority by virtue of 
-s. 285.  Income Tax 1959  
- 
- – 346 –  Section 283 or Section 280(1) remains unpaid after the expiration of the period 
-within which it is required to be paid– 
-(a) the principal amount continues to be payable by the paying authority to 
-the Commissioner General; and 
-(b) the paying authority is liable to pay to the Commissioner General 
-additional tax by way of penalty being– 
-(i) an amount (in this subparagraph referred to as the “relevant 
-penalty amount” ) equal to 20% of the principal amount; and 
-(ii) an amount at the rate of 20% per annum on the sum of so much of 
-the principal amount as remains unpaid and so much of the 
-“relevant penalty amount” as remains unpaid, computed from the 
-expiration of that period. 
-(2) Where– 
-(a) an amount (in this section referred to as the “late payment penalty” ) 
-is payable by a person under Subsection (1)(b)(ii) or Section 283 in 
-relation to another amount that has not been paid (in this section 
-referred to as the “principal amount” ); and 
-(b) the Commissioner General is satisfied that there are special 
-circumstances by reason of which it  would be fair and reasonable to 
-remit the late payment penalty or part of the late payment penalty, 
-the Commissioner General may remit the late payment penalty or part of the late 
-payment penalty. 
-(3) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit the whole or any part of any amount payable by a person under this 
-section or Section 283. 
-285. PAYING AUTHORITY NOT ACCOUNTING FOR DEDUCTIONS. 
-(1) Where a paying authority makes a deduction for the purposes of this 
-Division or purporting to be for those purposes, from the eligible payments paid to a payee and fails to deal with the amount so deducted in the manner required by this Division, he is deemed to be a trustee for such deductions and is liable to pay that 
-amount to the Commissioner General. 
-(2) Where the property of the paying authority has become vested in or where 
-the control of such property has passed to a trustee, then the trustee is liable to pay 
-the amount referred to in Subsection (1) to the Commissioner General. 
-(3) Notwithstanding anything contained in any other Act, an amount payable 
-to the Commissioner General by a trustee in pursuance of this section has priority 
-over all other debts (other than amounts payable under Sections 299K(1) and 
-311K(1)), whether preferenti al, secured or unsecured. 
-Income Tax 1959  s. 286.
- 
- – 347 –  286. PERSON DISCHARGED FROM LIABILITY. 
-Where a person has made a deduction from an eligible payment and that 
-deduction was made, or purports to have been made, for the purposes of Section 280, the person is, by force of this section, disc harged from all liability to pay or account 
-for the deduction to any person other than the Commissioner General. 
-287. RECOVERY OF AMOUNTS BY COMMISSIONER GENERAL. 
-(1) An amount payable to the Commissioner General under this Division is a 
-debt due to the State and payable to the Commissioner General and– 
-(a) that amount may be sued for and recovered in a court of competent 
-jurisdiction by the Commissioner General suing in his official name; or 
-(b) a court before which proceedings are taken against that person for an 
-offence against a provision of this Division may order that person to pay 
-that amount to the Commissioner General. 
-(2) Where– (a) two or more amounts payable to the Commissioner General by a person 
-would, but for this subsection, be debts due to the State under 
-Subsection (1); and 
-(b) an amount (in this subsection referred to as the “relevant payment” ) 
-is paid to the Commissioner General in respect of one or more of those 
-amounts; and 
-(c) the sum of the amounts payable exceeds the relevant payment, 
-the Commissioner General may, notwithstanding any direction to the contrary by or 
-on behalf of the person by whom the amounts are payable or the person making the 
-relevant payment, apply the relevant payment in partial discharge of the sum of the 
-amounts payable and recover as a debt due to the State the amount by which the 
-sum of the amounts payable exceeds the relevant payment. 
-(3) In an action against a person for the recovery of an amount payable to the 
-Commissioner General under the provisions of this Division, a certificate in writing 
-signed by the Commissioner General, an Assistant Commissioner or a prescribed 
-delegate of the Commissioner General, certifying that– 
-(a) the person named in the certificate is, or was on the date specified in the 
-certificate, a paying authority; and 
-(b) the sum specified in the certificate was, at the date of the certificate, 
-due by that person to the State in  respect of amounts payable to the 
-Commissioner General under the provisions of this Division, 
-is evidence of the matters stated in the certificate. 
-s. 288.  Income Tax 1959  
- 
- – 348 –  288. MONEYS RECEIVED UNDER THIS DIVISION FORM PART OF 
-PUBLIC REVENUES, ETC. 
-All moneys received by the Commissioner General in pursuance of this 
-Division form part of the public revenue of Papua New Guinea and there is payable out of the public revenue such amounts as the Commissioner General becomes liable 
-to pay in accordance with the provisions of this Division. 
-289. NIL DEDUCTION AUTHORITY. 
-(1) Subject to this section, on application in writing by a business income payee 
-in a form approved by the Commissioner General for the purposes of this section, the 
-Commissioner General may issue a nil deduction authority and such official copies of 
-the nil deduction authority as the Commissi oner General considers is warranted, to 
-the person in relation to a specified period. 
-(2) Subject to Subsection (3), the Commissioner General shall not issue a nil 
-deduction authority to a person (in this subsection referred to as the “applicant” ) 
-unless the Commissioner General is satisfied– 
-(a) that the applicant has, for a period (in this subsection referred to as the 
-“relevant period” ) of four years immediately preceding the date of the 
-application, been regularly engaged in carrying on a business in Papua New Guinea; and 
-(b) that the applicant has for each business he has carried on during the 
-relevant period– 
-(i) maintained such accounting and taxation records as correctly 
-record and explain the transactions and financial position of the 
-business including a statement of income and expenditure over 
-the relevant period and a statement of assets and liabilities; and 
-(ii) conducted the business at or from established premises that were 
-advertised to the public as being premises from which the business was carried on; and 
-(iii) conducted all financial transactions relating to the business 
-through a bank account or bank accounts that was or were 
-separate from any private or dome stic account maintained by the 
-applicant; and 
-(c) that during that relevant period  the applicant has satisfactorily 
-complied with his obligations under all Acts administered by the 
-Commissioner General; and 
-(d) that the circumstances referred to in Subparagraphs (ii) and (iii) will 
-not change after the nil deduction authority is issued. 
-(3) Where the Commissioner General, having regard to– (a) the purposes of this Division; and 
-Income Tax 1959  s. 289.
- 
- – 349 –  (b) the special circumstances (if any) that exist or existed in relation to the 
-person; and 
-(c) such other matters (if any) as he thinks fit, 
-is of the opinion that it would be unreasonable to issue, or refuse to issue, a nil 
-deduction authority to a person, the Commissioner General may refuse to issue or 
-issue, as the case may be, a nil deduction authority to the person. 
-(4) Subject to Section 290, a nil deduction authority remains in force during 
-the period specified in the authority as th e period during which the authority is to 
-remain in force. 
-(5) Where– 
-(a) if a payment is to be made to a business income payee in person– 
-(i) the payment is to be made during a period that the business 
-income payee is the holder of a nil deduction authority and the nil deduction authority has not been revoked; and 
-(ii) the business income payee has produced to the paying authority 
-an official copy of a nil deduction authority issued to the business 
-income payee and applicable to the time when the payment is to 
-be made; and 
-(iii) the paying authority has no reasonable grounds for believing that 
-the nil deduction authority has been revoked; or 
-(b) if the payment is not to be made to the business income payee in 
-person– 
-(i) the payment is to be made during a period that the business 
-income payee has declared, in a business income payee 
-declaration to be a period during which he is a holder of a nil 
-deduction authority and the nil deduction authority has not been 
-revoked; and 
-(ii) the paying authority has no reasonable grounds for believing that 
-the nil deduction authority has been revoked, 
-the paying authority shall not make any deduction from the payment under Section 
-280. 
-(6) Where– 
-(a) a person has furnished an official copy of a nil deduction authority to a 
-paying authority or has falsely declared himself to be the holder of a nil 
-deduction authority under Subsection 5(b)(i); and 
-(b) after the authority is furnished or the declaration is made, the person 
-received notification of the revocation of the nil deduction authority; and 
-(c) after the receipt of the notification, the person received a payment from 
-the paying authority; and 
-s. 290.  Income Tax 1959  
- 
- – 350 –  (d) the person did not, before receipt of the payment, notify the paying 
-authority of the revocation of  the nil deduction authority, 
-the person is guilty of an offence. 
-Penalty: 315A fine of not less than K500.00 and not exceeding K5,000.00. 
-290. REVOCATION OF CERTIFICATES. 
-(1) The Commissioner General may, at any time, revoke a nil deduction 
-authority, and where he does so, he shall, in writing, notify the person or persons to 
-whom the authority was issued of the revocation. 
-(2) A person who is notified by the Commissioner General under Subsection (1) 
-of the revocation of an authority shall, within 14 days after he receives the notification, return the authority and all official copies of such authority in his possession to the Commissioner General. 
-Penalty: 
-316A fine of not less than K500.00 and not exceeding K5,000.00. 
-291. NOTIFICATION AND R EVIEW OF DECISIONS. 
-(1) Where the Commissioner General makes a decision on an application 
-under Section 289, the Commissioner General shall give notice in writing of his 
-decision to the applicant. 
-(2) Where a person who has been notified of a decision of the Commissioner 
-General made under this Division is dissatisfied with the decision, the person may, 
-within 60 days after service on the person of notice of the decision of the 
-Commissioner General, lodge with the Commissioner General an objection in writing 
-against the decision stating fully and in detail the grounds on which the person 
-relies. 
-(3) The provisions of Division V.2 (other than Section 245) apply in relation to 
-an objection made under Subsection (2) in like manner as those provisions apply in 
-relation to an objection against an assessment. 
-292. OFFENCES. 
-A person who– 
-(a) endeavours to obtain, for his own advantage or benefit, credit with 
-respect to, or payment of, the amount of a deduction made from a 
-payment made to another person; or 
-(b) presents, for the purpose of obtainin g credit, payment or other benefit, 
-an income tax deduction certificate, or document purporting to be an 
-income tax deduction certificate other than an income tax deduction 
-certificate form duly delivered to him; or 
-                                         
-315 Section 289 Subsection (6) amended by No. 22 of 2004, s. 65.  
-316 Section 290 Subsection (2) amended by No. 22 of 2004, s. 66.  
-Income Tax 1959  s. 293.
- 
- – 351 –  (c) alters a nil deduction authority or produces to a paying authority a nil 
-deduction authority or an official copy of a nil deduction authority that has been altered without the authority of the Commissioner General; or 
-(d) without lawful excuse, has in his possession a forgery or colourable 
-imitation of a nil deduction authority; or 
-(e) falsely pretends to be the person named in a nil deduction authority; or 
-(f) by the production of a document other than a nil deduction authority 
-issued to him that is for the time being in force, causes an eligible 
-paying authority to refrain from making a deduction from a business 
-i n c o m e  p a y m e n t  o r  t o  m a k e  a  d e d u c t i o n  f r o m  a  b u s i n e s s  i n c o m e  
-payment of an amount less than the amount required by this Division; or 
-(g) makes, for the purposes of this Division or the Regulations prescribing 
-matters in relation to this Division, a declaration that is false or 
-misleading in a particular, 
-is guilty of an offence. 
-Penalty: 
-317A fine of not less than K1,000.0 0 and not exceeding K50,000.00 or 
-both. 
-293. JOINDER OF CHARGES UNDER THIS DIVISION. 
-(1) Charges against the same person for any number of offences against this 
-Division may be joined in one complaint if those charges are founded on the same 
-facts or forms, or are part of, a series of offences of the same or similar character. 
-(2) Where more than one charge is included in the same complaint in 
-pursuance of Subsection (1), particulars of each offence charged shall be set out in a 
-separate paragraph. 
-(3) All charges so joined shall be tried together unless the court considers it 
-just that any charge should be tried sepa rately and makes an or der to that effect. 
-(4) If a person is found guilty of more than one offence, the court may, if it 
-thinks fit, impose one penalty in respect of  all offences of which the person has been 
-found guilty, but that penalty shall not exceed the sum of the maximum penalties 
-that could be imposed if penalties were imposed for each offence separately. 
-294. POWER OF COMMISSIONER GENERAL TO OBTAIN INFORMATION. 
-Section 366 applies, for the purposes of this Division, as if the reference in 
-Subsection (1)(b) of that section to a pers on’s income or assessment were a reference 
-to a matter relevant to the administra tion or operation of this Division. 
-                                         
-317 Section 292 Amended by No. 22 of 2004, s. 67.  
-s. 295.  Income Tax 1959  
- 
- – 352 –  295. DECLARATIONS. 
-Any form that is approved by the Commissioner General for the purposes of 
-this Division may be required to contain a declaration by the person using the form. 
-296. SPECIAL PROVISIONS RE LATING TO PARTNERSHIPS. 
-(1) Subject to this section, this Division applies in relation to the making and 
-receipt of payments by a partnership as if the partnership were a person. 
-(2) Where, but for this subsection, an obligation would be imposed on a 
-partnership by virtue of the operation of  Subsection (1), the obligation may be 
-discharged by any of the partners. 
-(3) Where, by virtue of the operation of Subsection (1), an amount is payable 
-under this Division by a partnership, the pa rtners are jointly and severally liable to 
-pay that amount. 
-(4) Where, by virtue of the operation of Subsection (1), an offence against this 
-D iv is ion  is deemed to have bee n  c ommitte d by a partnership, that offence shall be 
-deemed to have been committed by each of the partners. 
-297. PROSECUTIONS. 
-A prosecution for an offence against any of the provisions of this Division may 
-be commenced at any time. 
-298318. [ REPEALED .] 
-Division 2A. 
-Collection of Salary or Wages Tax. 
-299A. NON-APPLICATION AND TRANSITIONAL PROVISION. 
-(1) This Division does not apply in respect of salary or wages derived prior to 1 
-January 1980. 
-(2) Where, after 1 January 1993, a taxpayer  receives or is entitled to receive 
-from an employer a lump sum payment being back payment of salary or wages (and 
-not being income or payment to  which Section 1(2) of the Income Tax (Salary or 
-Wages Tax) (Rates) Act 1979  applies) which is calculated by reference to a period in 
-excess of one fortnight in relation to an adjustment of salary or wages for a period 
-which commenced prior to 1 January 1993, the employee is deemed to be entitled to 
-receive such adjusted salary or wages in respect of each fortnight or part thereof in the period to which the payment relates, bu t not exceeding a period of 26 fortnights 
-preceding the date on which the payment is received. 
-(3) The employer shall make a deduction of salary or wages tax from a 
-payment referred to in Subsection (2) and, for the purposes of calculating additional 
-                                         
-318 Section 298 repealed by No 52 of 1960, s31.  
-Income Tax 1959  s. 299A.
- 
- – 353 –  liability to salary or wages tax, shall deduct from the payment the aggregate of the 
-increase in liability for each fortnight or pa rt thereof salary or wages tax at the rate 
-declared by the Income Tax (Salary or Wages Tax) (Rates) Act 1979  for the period to 
-which the payment relates calculated in accordance with the following formula:– 
-A - B = C 
-where– 
-“A” = salary or wages tax in respect of the sum of the previous income 
-per fortnight plus additional salary  or wages income so deemed by 
-virtue of Subsection (2); and 
-“B” = salary or wages tax in respect of the previous salary or wages 
-income; and 
-“C” = increase in liability for salary or wages tax. 
-(3A) Notwithstanding the provisions of Section 299D(2), where a taxpayer 
-receives or is entitled to receive from an employer a lump sum payment, and the 
-payment relates to period of service prior to a change in the rate of tax declared 
-under the Income Tax (Salary or Wages Tax) (Rates) Act 1979 , the employer shall 
-make a deduction of salary or wages tax from the aggregate of the increase in liability for each fortnight or part thereof at the rate declared for the period to which the payment relates calculated in acco rdance with the following formula:– 
-A - B = C 
-where– 
-“A” = salary or wages tax in respect of the sum of the previous income per 
-fortnight plus additional salary or wages income; and 
-“B” = salary or wages tax in respect of the previous salary or wages income; 
-and 
-“C” = increase in liability for salary or wages tax, 
-provided that no change in tax rate shall be  taken into account if  the change occurred 
-more than six years prior to the date of pa yment, in which case the current rate of 
-tax shall apply to the part of the payment to which a disregarded rate would have applied. 
-(4) Where, before 1 January 1993, a taxpayer receives or is entitled to receive 
-from an employer a lump sum payment being advance-payment of salary or wages 
-(and not being income or paymen t to which Section 1(2) of the Income Tax (Salary or 
-Wages Tax) (Rates) Act 1979  applies) which is calculated by reference to a period in 
-excess of one fortnight commencing on a da te prior to 1 January 1993 and continuing 
-beyond 1 January 1993, the employee is deemed to be entitled to receive such salary 
-or wages in respect of each fortnight or part thereof in the period to which the 
-payment relates and the employer shall deduct salary or wages tax at the rate 
-declared by the Income Tax (Salary or Wages Tax) (Rates) Act 1979  for the period to 
-which the payment relates. 
-s. 299B.  Income Tax 1959  
- 
- – 354 –  299B. OBJECT OF DIVISION. 
-The object of this Division is to facilit ate the collection of salary or wages tax 
-and this Division shall be constr ued and administered accordingly. 
-299C. INTERPRETATION. 
-(1) In this Division, unless the contrary intention appears– 
-“deduction”  means a deduction under Section 299D from the salary or wages 
-of an employee; 
-“employer”  means a person who pays or is liable to pay any salary or wages, 
-and includes– 
-(a) in the case of an unincorporated body of persons other than a 
-partnership–the manager or other principal of that body; and 
-(b) in the case of a partnership–each partner, and, except in relation 
-to the imposition of a penalty, also includes the State, an 
-authority of the State or a publ ic authority constituted by or 
-under an Act, a Provincial Government, a Local-level 
-Government, a local government body, or a local level government 
-body by whatever name known established by a provincial law; 
-(c) in the case of the payment of a capital amount of any allowance, 
-gratuity or compensation paid in a lump sum under Section 46B, 
-the payer of that amount; 
-“group employer”  means a person who is registered as a group employer 
-under Section 299G and includes, unless the contrary intention appears, 
-a person who is required to be registered pursuant to that section; 
-“statement of earnings”  means a certificate in a form authorized by the 
-Commissioner General and issued by a group employer, or by or on behalf of an authority with which an  arrangement has been entered into 
-in pursuance of Section 299M, to an employee in accordance with this 
-Division in respect of the salary or wages of the employee. 
-(2) For the purposes of this Division and by virtue of the rate declared by the 
-Income Tax (Salary or Wages Tax) (Rates) Act 1979  in respect of payments made 
-under Section 46B or Part III. 2A, Section 299D(2) and (3) do not have effect with 
-regard to such payments. 
-299D. DEDUCTION BY EMPLOYER FROM SALARY OR WAGES. 
-(1) For the purposes of enabling the collection of salary or wages tax from 
-employees, where an employee receives or is entitled to receive from an employer in 
-respect of a fortnight, or part of a fortnigh t, salary or wages, the employer shall make 
-a deduction from the salary or wages at such rate as is declared by Act. 
-Income Tax 1959  s. 299D.
- 
- – 355 –  Penalty: 319A fine of not less than K500.00 and not exceeding K5,000.00. 
-(2) For the purposes of this section, where an employee receives from an 
-employer salary or wages, the employee, subject to Section 299C(2), shall– 
-(a) where the salary or wages is or are paid in respect of piece work 
-performed by the employee, or in respect of services rendered under a 
-contract that is wholly or substantially for the labour of the employee–
-be deemed to be entitled to receive that salary or those wages in respect of the period of time from the commencement of the performance of the work or services until the completion of the work or services; and 
-(b) where the salary or wages is or are paid in respect of any other service 
-performed or rendered but not in respect of a period of time–be deemed to be entitled to receive that salary or those wages in respect of the period during which the service was performed, but not to exceed a period of 26 fortnights preceding the date on which the payment is 
-received; and 
-(c) if he is entitled, or deemed to be entitled, to receive the salary or wages 
-in respect of a period of time in excess of one fortnight–be deemed to be entitled to receive, in respect of each fortnight or part of a fortnight in 
-that period, an amount of that salary or those wages ascertained by 
-dividing the salary or wages by the number of days in the period and 
-multiplying the resultant amount– 
-(i) in the case of each fortnight–by 14; and 
-(ii) in the case of a part of a fortnight–by the number of days in the 
-part of a fortnight. 
-(3) Subject to Section 299C(2), where sa lary or wages for, or deemed to be 
-received in respect of, a fortnight or part of a fortnight is or are paid in two or more 
-separate sums, all sums so paid shall, for the purpose of computing the amount of the 
-deduction under this section, be deemed as being paid on the last day of a fortnightly 
-pay period and aggregated with any other payment made within that period. 
-(4) Subject to Section 65E, where an employee receives from his employer, in 
-addition to his salary or wages, meals, sust enance or the use of premises or quarters 
-or the use of a motor vehicle as part cons ideration for his services, he shall for the 
-purpose of computing the amounts of deductions under this section be deemed to 
-receive as salary or wages in addition  to any money actually paid to him– 
-(a) in respect of each fortnight or pa rt of a fortnight during which he 
-receives the meals or sustenance–an amount calculated at a rate determined by the Commissioner General in respect of that employee; and 
-(b) in respect of each fortnight or pa rt of a fortnight during which he 
-receives the use of premises or quarters or the use of a motor vehicle–an 
-                                         
-319 Section 299D Subsection (1) amended by No. 22 of 2004, s. 68.  
-s. 299DA.  Income Tax 1959  
- 
- – 356 –  amount calculated at a rate determined by the Commissioner General in 
-respect of that employee. 
-(5)320 [Repealed .] 
-(6) Where an employee derives a benefit by way of paid leave fares to which 
-Section 65E(i)(e) applies and such leave fares are not exempt under Section 40AA, 
-the actual cost of those leave fares shall be deemed to be salary or wages paid in 
-respect of the period during which the leave fares accrued but not to exceed a period of 26 fortnights preceding the date on which the leave fare is paid. 
-299DA. CALCULATION OF DEDUCTION FOR PART OF A FORTNIGHT. 
-(1) This section applies where salary or  wages tax deductions are required to 
-be calculated for a part of a fortnight (being a period of less than 11 days) by reason of a person commencing or ceasing to be employed in Papua New Guinea by a person. 
-(2) In this section:– 
-“notional fortnightly payment”  means the amount ascertained in 
-accordance with the following formula – 
- S x 11  
- N  
-where –   
-“S” equals salary or wages received in 
-relation to the part of a fortnight; and 
-“N” equals the number of days worked during 
-the part of a fortnight. 
- 
-(3) The salary or wages tax to be deducted  in relation to the part of a fortnight 
-shall be such amount as bears the same proportion to the notional fortnightly 
-deduction as N bears to 11. 
-299E. VARIATION OF DEDUCTIONS. 
-(1) Notwithstanding anything contained in Section 299D, the Commissioner 
-General may vary the amount or amounts of salary or wages tax to be deducted from 
-the salary or wages of an employee or class of employees for the purpose of meeting 
-the special circumstances of any case or class of cases. 
-(2) For the purposes of Section 234, the Commissioner General may vary the 
-amount to be deducted from the salary or wages of an employee. 
-(3) For the purposes of Subsection (1), where an employee derives or receives 
-salary or wages income being an allowance or  in the nature of an allowance, and the 
-Commissioner General is satisfied that the al lowance is derived or received by way of 
-                                         
-320 Section 299D(5) repealed by No 34 of 1992, s32(b).  
-Income Tax 1959  s. 299F.
- 
- – 357 –  reimbursement by the employer to the employee for expenditure that is or is likely to 
-be incurred in the course of deriving sala ry or wages and, but for Section 66A, that 
-expenditure would be or would have been an allowable deduction, the Commissioner General may vary the amount of salary or wages tax to be deducted from the allowance, provided that, by virtue of the allowance of an annual deduction of 
-K200.00 in respect of salary or wages income in the Income Tax (Salary or Wages 
-Tax) (Rates) Act 1979 , the amount so varied shall no t further allow that K200.00 or 
-any part thereof. 
-(3A)
-321 [Repealed .] 
-(4) Where the Commissioner General so varies the amounts to be deducted, he 
-shall notify the employer of the employee or  class of employees, in writing, of the 
-variation, and the employer shall thereafter make deductions of salary or wages tax from the salary or wages payable to the employee or employees in accordance with 
-the amount so notified. 
-Penalty: 
-322A fine of not less than K500.00 and not exceeding K5,000.00. 
-299F. CERTIFICATE OF EXEMPTION. 
-(1) The Commissioner General shall issue to an employee whose salary or 
-wages is exempt from tax by virtue of Divi sion III.1 a certificate that no deduction 
-need, during the period specified in that certificate, be made from the salary or wages of that employee. 
-(2) An employee who receives a certific ate under Subsection (1) shall furnish 
-the certificate to his employer who shall hold  such certificate as an authority for the 
-non-application of the salary or wages tax provisions. 
-(3) The Commissioner General may, at any time, cancel a certificate issued 
-under this section, and, within 21 days after the Commissioner General has notified 
-him of any such cancellation, the person named in the certificate shall return the 
-certificate to the Commissioner General. 
-Penalty: 
-323A fine of not less than K500.00 and not exceeding K5,000.00. 
-(4) A person who– (a) alters a certificate issued under this section or exhibits to an employer 
-any such certificate that has been altered without the authority of the 
-Commissioner General; or 
-(b) without lawful excuse, proof of which lies upon him has in his 
-possession a colourable imitation of any such certificate; or 
-(c) falsely pretends to be the person named in any such certificate; or 
-                                         
-321 Section 299E(3A) repealed by No 8 of 1994, s4.  
-322 Section 299E Subsection (4) amended by No. 22 of 2004, s. 69.  
-323 Section 299F Subsection (3) amended by No. 22 of 2004, s. 70.  
-s. 299G.  Income Tax 1959  
- 
- – 358 –  (d) causes an employer to refrain from  making a deduction from his salary 
-or wages by the production of a document other than a certificate issued to him under this section and for the time being in force, 
-is guilty of an offence. 
-Penalty: 
-324A fine of not less than K1,000.00 and not exceeding K50,000.00. 
-299G. GROUP EMPLOYERS. 
-(1) An employer who is not already registered as a group employer and who 
-commences to carry on a business or becomes an employer and who, in consequence 
-of commencing to carry on a business or becoming an employer, has in his 
-employment one or more employees from whose salary or wages he is required to 
-make deductions shall, within seven days after commencing to carry on the business or after becoming an employer, as the case may be, apply to the Commissioner 
-General, in the form approved by the Comm issioner General, for registration as a 
-group employer. 
-(2) The Commissioner General may register as a group employer any 
-employer, or any person acting on behalf of two or more employers, whether or not he 
-is required by this section to apply for registration as a group employer, and shall 
-notify the group employer in writing that he has been so registered, or that his 
-registration has been cancelled as the case may be. 
-(3) An employer registered as a group employer shall remain registered as a 
-group employer until notified by the Commissioner General that his registration has 
-been cancelled. 
-(4) A group employer shall– (a) not later than the seventh day of each month– 
-(i) furnish to the Commissioner General a statement of the total 
-number of employees from whose salary or wages he was required 
-to make deductions or that there were no such employees if that was the case; and 
-(ii) furnish to the Commissioner General a statement of the total 
-salary or wages paid to employees in the preceding month; and 
-(iii) furnish to the Commissioner General a statement of the total 
-amount of deductions made from employees’ salary or wages in 
-the preceding month; and 
-(iv) pay to the Commissioner General the total amount of deductions 
-made in the preceding month; and 
-(b) not later than 14 January in each year, issue to each employee a 
-statement of earnings setting out the total of the amounts of salary or 
-wages of that employee during the period of twelve months ended on 31 
-                                         
-324 Section 299F Subsection (4) amended by No. 22 of 2004, s. 70.  
-Income Tax 1959  s. 299G.
- 
- – 359 –  December in the preceding year, other than amounts that have been 
-included in a statement of earnings previously issued to that employee; 
-and 
-(c) within seven days after an employee ceases to be employed by him, 
-issue to that employee a statement of  earnings setting out the total of 
-the salary or wages of that employee, other than amounts that have 
-been included in a statement of earnings previously issued to that employee; and 
-(d) upon production to him by an employee of a certificate issued to that 
-employee in pursuance of Section 299F, where the certificate is so 
-produced during the period specified in the certificate, issue to that employee a statement of earnings setting out the total of the salary or wages of that employee, other than amounts that have been included in a statement of earnings previously issued to that employee; and 
-(e) at the time of issuing to an employee a statement of earnings, issue to 
-that employee a copy of that statement; and 
-(f) not later than 14 February in each year, furnish to the Commissioner 
-General– 
-(i) a copy of each statement of earnings issued by him to each 
-employee in respect of salary or wages paid by him and the total 
-of the amount of deductions made by him as a group employer 
-during the period of 12 months that ended 31 December in the 
-preceding year; and 
-(ii) a statement in a form approved by the Commissioner General 
-signed by the group employer, reconciling the total of the 
-amounts of the deductions shown in each of those copies of 
-statements of earnings with the total of the amounts paid to the 
-Commissioner General in respect of those deductions; and 
-(g) not later than 14 February in each year, furnish to the Commissioner 
-General a statement in a form appr oved by the Commissioner General 
-signed by the group employer stating the amount of motor vehicle 
-excess benefit tax paid under Division III.14E. 
-(5) A group employer to whom the Commissioner General has supplied any 
-statement of earnings forms in respect of a year of income or has allotted any serial 
-numbers to be marked on statement of earnings forms in respect of a year of income 
-shall, not later than 14 February next follo wing the end of that year, forward to the 
-Commissioner General any of those forms, and any forms marked with any of those numbers, that have not been issued as statements of earnings. 
-(6) The Commissioner General may, by notice in writing served on a group 
-employer, vary, in relation to that group employer, in such instances and to such 
-extent as he thinks fit, any of the requ irements of Subsection (4) and that group 
-employer shall comply with those requirements as so varied. 
-s. 299H.  Income Tax 1959  
- 
- – 360 –  (7) Where the Commissioner General determines that salary or wages tax has 
-not been deducted in accordance with the rates specified by Act and the amount (if 
-any) deducted is less than the amount which should have been deducted– 
-(a) the group employer shall be liable to pay to the Commissioner General 
-the amount of the difference; and 
-(b) the group employer may sue for and recover from the employee as a debt 
-due to him any amount paid to or recovered by the Commissioner General in pursuance of this subsection. 
-(8) Where an amount (in this subsection referred to as the “principal 
-amount” ) payable to the Commissioner General by a group employer under this 
-section remains unpaid after the expiration of  the period within which it is required 
-to be paid– 
-(a) the principal amount continues to be payable by the group employer to 
-the Commissioner General; and 
-(b) the group employer is liable to pay to the Commissioner General 
-additional tax by way of penalty being– 
-(i) an amount (in this subparagraph referred to as the “relevant 
-penalty amount” ) equal to 20% of the principal amount; and 
-(ii) an amount at the rate of 20% per annum of the sum of so much of 
-the principal amount as remains unpaid and so much of the 
-relevant penalty amount as remains unpaid, computed from the expiration of that period, 
-but the Commissioner General may, in any case, for reasons he thinks sufficient, 
-remit any additional tax payable under  the provisions of this section. 
-(9) An employer who contravenes, or fails to comply with a provision of this 
-section that is applicable to him is guilty of an offence. 
-(10)
-325 326The penalty for failure to comply with any one of the requirements of 
-Subsection (4)(a), or with the requirements of that paragraph as varied in pursuance 
-of Subsection (6), is a fine of not less than K500.00 and not exceeding K5,000. 00 or 
-imprisonment for a term not exceeding six months, and the penalty for any other 
-offence under this Section is a fine of not less than K500.00 and not exceeding 
-K5,000.00. 
-299H. STATEMENT OF EARNINGS TO BE FORWARDED WITH RETURN. 
-(1) Where an employee is required to lodge a return under Section 223 he shall 
-include with that return a copy of the statement of earnings issued to him in respect of any salary or wages received. 
-                                         
-325 Section 299G Subsection (10) amended by No. 22 of 2004, s. 71.  
-326 Section 299G Subsection (10) amended by No. 22 of 2004, s. 71.  
-Income Tax 1959  s. 299I.
- 
- – 361 –  (2) The Commissioner General shall deface all statements of earnings in which 
-he credits an amount, makes a payment or allows a rebate and shall retain them for such a period as he thinks fit, after which he shall cause them to be destroyed. 
-(3) Where the Commissioner General has reason to believe that a statement of 
-earnings received by him for the purpose of allowing a rebate under Section 214 is 
-incorrect in any particular, he may retain th at statement of earnings for such period 
-as he thinks fit and shall not deal with the statement or application for rebate until he is satisfied as to the correctness of that statement. 
-(4) Where the Commissioner General in applying the provisions of this 
-Division has allowed any credit or rebate in respect of deductions, a person is not 
-entitled to receive any further benefit in respect of those deductions. 
-299I. POWERS OF COMMISSIONER GENERAL IN RELATION TO 
-CERTIFICATES. 
-The Commissioner General or an officer authorized by him in that behalf, may 
-require an employer to deliver to him a st atement of earnings, and an employer so 
-required shall deliver that statement of earnings to the Commissioner General or 
-authorized person accordingly. 
-Penalty: 
-327A fine of not less than K500.00 and not exceeding K5,000.00. 
-299J. RECOVERY OF AMOUNTS NOT DEDUCTED. 
-(1) Where an employer fails to make a deduction, he is liable, in addition to 
-any penalty for which he may be liable, to pay to the Commissioner General the 
-amount that he has failed to deduct, and the Commissioner General may sue for and 
-recover the amount that the employer is so liable to pay in any court of competent jurisdiction, or the court before which any proceedings for an offence are taken may order the employer to pay that amount to the Commissioner General. 
-(2) The Commissioner General shall apply an amount so recovered by, or paid 
-to, him in or towards payment of the tax payable by the employee. 
-(3) The employer may recover from the employee any amount that he has 
-failed to deduct and that he has paid to the Commissioner General, or that has been 
-recovered from him by the Commissioner General, in pursuance of Subsection (1). 
-299K. EMPLOYER NOT ACCOUNTING FOR DEDUCTIONS. 
-(1) Where an employer makes a deduction for the purposes of this Division or 
-purporting to be for those purposes, from the salary or wages paid to an employee 
-and fails to deal with the amount so deducted in the manner required by this 
-Division, he is deemed to be a Trustee for such deductions and is liable to pay that amount to the Commissioner General. 
-                                         
-327 Section 299I Amended by No. 22 of 2004, s. 72.  
-s. 299L.  Income Tax 1959  
- 
- – 362 –  (2) Where the property of the employer has become vested in or where the 
-control of such property has passed to a trustee, then the trustee is liable to pay the amount referred to in Subsection (1) to the Commissioner General. 
-(3) Notwithstanding anything contained in any other Act, an amount payable 
-to the Commissioner General by a trustee in pursuance of this section has priority 
-over all other debts (other than an amount payable under Sections 285(1) and 
-311K(1)(a)), whether preferenti al, secured or unsecured. 
-299L. RECOVERY OF AMOUNTS BY COMMISSIONER GENERAL. 
-(1) An amount payable to the Commissi oner General under the provisions of 
-this Division is a debt due to the State and payable to the Commissioner General, 
-and may be sued for and recovered in any court of competent jurisdiction by the Commissioner General suing in his official name. 
-(2) In an action against a person for the recovery of an amount payable to the 
-Commissioner General under the provisions of this Division, a certificate in writing 
-signed by the Commissioner General, an Assistant Commissioner or a prescribed 
-delegate of the Commissioner General, certifying that– 
-(a) the person named in the certificate is, or was on the date specified in the 
-certificate, a group employer; and 
-(b) the sum specified in the certificate was, at the date of the certificate, 
-due by that person to the State in  respect of amounts payable to the 
-Commissioner General under the provisions of this Division, 
-is evidence of the matters stated in the certificate. 
-(3) For the purpose of protection of the Revenue, the provisions of Part VI 
-except, by virtue of this Division, those provisions contained in Sections 259, 261, 
-262, 263 and 264, shall have application. 
-299M. PAYMENTS TO AND FROM PUBLIC REVENUE. 
-All moneys received by the Commissioner General in pursuance of this 
-Division form part of the public revenue of Papua New Guinea and there is payable 
-out of the public revenue such amounts as the Commissioner General becomes liable 
-to pay in accordance with the provisions of this Act. 
-299N. OFFENCES. 
-A person who– 
-(a) presents a document under the hand of the Commissioner General for 
-the purpose of obtaining credit with respect to, or a payment of the 
-amount of a deduction made from the salary or wages of a person other 
-than the person named in the document; or 
-Income Tax 1959  s. 299O.
- 
- – 363 –  (b) presents a document under the hand of the Commissioner General and 
-falsely pretends to be the person named in the document for the purpose of obtaining credit or payment or ot her benefit under this Division; or 
-(c) endeavours to obtain for his own advantage or benefit credit with 
-respect to, or a payment of, the amount of a deduction made from the 
-salary or wages of another person; or 
-(d) presents, for the purposes of obtaining credit payment or other benefit, a 
-statement of earnings or a document purporting to be a statement of earnings, other than a statement of earnings duly issued to him in 
-respect of salary and wages derived; or 
-(e) makes for the purposes of any of the regulations prescribing matters in 
-relation to this Division, a declaratio n that is false or misleading in a 
-particular, 
-is guilty of an offence. 
-Penalty: 
-328A fine of not less than K1,000.0 0 and not exceeding K50,000.00 or 
-imprisonment for six months. 
-299O. JOINDER OF CHARGES UNDER THIS DIVISION. 
-(1) Charges against the same person fo r any number of offences against the 
-preceding provisions of this Division may be joined in one complaint if those charges are founded on the same facts or form, or are part of, a series of offences of the same 
-or similar character. 
-(2) Where more than one such charge is included in the same complaint, 
-particulars of each offence charged shall be set out in a separate paragraph. 
-(3) All charges so joined shall be tried together unless the court deems it just 
-that any charge should be tried separately and makes an order to that effect. 
-(4) If a person is found guilty of more than one offence the court may, if it 
-thinks fit, inflict one penalty in respect of  all offences of which he has been found 
-guilty, but that penalty shall not exceed the sum of the maximum penalties that 
-could be inflicted if penalties were imposed for each offence separately. 
-299P. OFFENCES BY PARTNERS. 
-Notwithstanding anything contained in this Division, a member of a 
-partnership shall not be punished for a contravention of any of the preceding 
-provisions of this Division for which another member of that partnership has already 
-been punished. 
-                                         
-328 Section 299N Amended by No. 22 of 2004, s. 73.  
-s. 299Q.  Income Tax 1959  
- 
- – 364 –  299Q. PROSECUTIONS. 
-A prosecution for an offence against any of the provisions of this Division may 
-be commenced at any time. 
-Division 3. 
-Provisional Tax. 
-299R. NON-APPLICATION. 
-(1) This Division does not apply to the ca lculation of liability to provisional tax 
-in respect of a year of income which commenced on 1 January 1980, nor for 
-subsequent years of income, except for the purposes of Section 311AA of Part VI.3A. 
-(2) This Division does not apply, in relation to income derived after 31 
-December 1992, to a taxpayer who derives assessable income to which Division III.10CA, III.10C or III.10A applies or holds a special mining lease under the Mining 
-(Bougainville Copper Agreement) Act 1974  or the Mining (Ok Tedi Agreement) Act 
-1976 . 
-300. INTERPRETATION. 
-(1)
-329 In this Division, unless the contrary intention appears– 
-330“estimated taxable income” , in relation to a year of income, means the 
-amount of the estimated taxable income of the taxpayer for that year of 
-income as shown in a statement furnished to the Commissioner General 
-under Section 304T; 
-“provisional income” , in relation to a year of income, means-– 
-(a) an amount equal to the taxable income of the taxpayer for the 
-year immediately preceding that year of income; or 
-(b) where the taxpayer commenced, during the year immediately 
-preceding that year of income, to derive income from any source–
-such amount as the Commissioner General estimates would have 
-been the taxable income for that preceding year if the taxpayer 
-had commenced, at the beginning of that preceding year, to derive income from that source; 
-“provisional tax”  means any amount payable as provisional tax in 
-accordance with this Division; 
-“taxpayer”  means a taxpayer who is liable, under Section 301, to pay 
-provisional tax under this Division. 
-                                         
-329 Section 300(1) (definition of “estimated chargeable income”) repealed by No 117 of 1975;  Section 300(1) (definition 
-of “salary or wages”) repealed by No 64 of 1966, s24(c).  
-330 Section 300(1) (definition of “estimated chargeable income”) repealed by No 117 of 1975;  Section 300(1) (definition 
-of “salary or wages”) repealed by No 64 of 1966, s24(c).  
-Income Tax 1959  s. 301.
- 
- – 365 –  (1A)331 [Repealed .] 
-(2) In Sections 261, 262, 263, 264, 268, 272, 355, 356, 359 and 360, but not in 
-any other section of this Act, “income tax”  or “tax”  includes provisional tax. 
-(3) The ascertainment of the amount of any provisional tax shall not be 
-deemed to be an assessment within the meaning of any of the provisions of this Act. 
-(4) All amounts of provisional tax shall be calculated to the nearest kina. 
-301. LIABILITY TO PROVISIONAL TAX. 
-(1) For the purpose of enabling the income tax that will be payable by 
-taxpayers to whom this section applies to be collected during the financial year for which the income tax is levied, a taxpayer to whom this section applies is liable to pay provisional tax in accordance with this Division in respect of income of the year 
-of income. 
-(2) Where– (a) a percentage of an amount paid or payable to a person in respect of the 
-carriage by ship of passengers, live stock, mails or goods is, under Division III.14, deemed to be taxable income derived in Papua New 
-Guinea by the person; and 
-(b) the tax in respect of that taxable income has been paid, or the 
-Commissioner General is satisfied that  that tax will be paid, during the 
-year of income in which that amount was paid or became payable; and 
-(c) the person has not, during that year of income, derived any taxable 
-income other than amounts deemed to be taxable income under that 
-Division, 
-the person is not liable to pay provisional tax in respect of his income of the year of 
-income next succeeding that year of income. 
-(3) In this section, “taxpayer to whom this section applies” , in relation to 
-the financial year for which the income tax is levied, means a person (other than a 
-company) or a company in the capacity of a trustee who or which derives assessable 
-income, other than salary or wages, during the financial year. 
-302. AMOUNT OF PROVISIONAL TAX. 
-(1) Subject to this Division, the amount of provisional tax payable by a 
-taxpayer in respect of the income of a year of income is– 
-(a) where the provisional income of the taxpayer is equal to his taxable 
-income for the year immediately preceding that year of income–an 
-amount equal to the income tax assessed in respect of the taxable 
-income of that preceding year; and 
-                                         
-331 Section 300(1A) repealed by No 117 of 1975, s29(c).  
-s. 303.  Income Tax 1959  
- 
- – 366 –  (b) in any other case–an amount equal to the income tax that would have 
-been payable in respect of the taxable income of that preceding year if that taxable income had been equal to the provisional income. 
-(2) Where the assessable income of the taxpayer for the year of income 
-immediately preceding a year of income incl uded salary or wages, the provisional tax 
-payable in respect of the income of that last -mentioned year of income is such part of 
-the provisional tax otherwise payable in accordance with Subsection (1) as the 
-Commissioner General determines. 
-(3) Where the rates of income tax declared by Act for a fiscal year are higher or 
-lower than the rates declared for the immediately preceding fiscal year, the 
-provisional tax otherwise payable in respect of the income to which those first-
-mentioned rates are applicable shall be increased or decreased, as the case may be, 
-accordingly. 
-(4) Where– 
-(a) a taxpayer did not lodge a return of income under Part IV with the 
-Commissioner General in respect of the year immediately preceding the year of income, and that taxpayer has, up to 30 September in the year of income, derived assessable income (other than salary or wages) in 
-excess of K312.00; 
-(b)
-332 [Repealed .] 
-the taxpayer shall, not later than 15 October in the year of income, or within such 
-extended time as the Commissioner Gene ral allows, furnish to the Commissioner 
-General a statement, in the form provided by the Commissioner General for the 
-purpose, showing the amount of assessable income derived by him up to 30 
-September in the year of income and the amount of assessable income that he 
-estimates will be derived by him during the remainder of the year of income, together 
-with such other information as is specified in the form. 
-(5) The amount of provisional tax paya ble by a taxpayer to whom Subsection 
-(4) applies shall be the amount that the Commissioner General estimates, from the 
-statement furnished in pursuance of that subsection or from any other information in 
-his possession, will be the income tax paya ble by the taxpayer in respect of the 
-income (other than salary or wages) of the year of income. 
-303. WHEN PROVISIONAL TAX PAYABLE. 
-(1) The amount of provisional tax pay able by a taxpayer in respect of the 
-income of a year of income may be– 
-(a) notified on the notice of assessment of the income tax (other than tax 
-payable under Division III.7) payable by that taxpayer in respect of the 
-income of the year immediately preceding that year of income, and in 
-that case shall be due and payable on the date specified in that notice as 
-the date on which tax is due and payable; or 
-                                         
-332 Section 302(4)(b) repealed by No 59 of 1967, s9(c).  
-Income Tax 1959  s. 304.
- 
- – 367 –  (b) specified in a notice served by the Commissioner General on the 
-taxpayer, and in that case shall be due and payable on the date specified in the notice, not being less than 30 days after the service of the notice. 
-(2) Where, under Subsection (1), the due date for payment of provisional tax in 
-respect of income of a year of income would be a date before 30 September in that 
-year, that provisional tax shall be due and payable on that last-mentioned date. 
-304. PROVISIONAL TAX ON ESTIMATED INCOME. 
-(1) A taxpayer who receives a notice of assessment on which is notified the 
-amount of provisional tax payable in respect of the income of a year of income 
-(including an accounting period adopted by the taxpayer under this Act) may, not 
-later than– 
-(a) the due date for the payment of the tax notified by that notice; or 
-(b) 30 September in that year of income  or, in the case of an accounting 
-period, the last day of the ninth month of that accounting period, 
-whichever is the later, make an estimate of– 
-(c) the amount of his taxable income for the whole of that year of income; 
-(d) the respective amounts of salary or wages and income other than salary 
-or wages comprised in the estimated taxable income; and 
-(e) the amount of the deductions that have been and will be made from his 
-salary or wages during that year of income in accordance with Section 
-277, 
-and furnish to the Commissioner General a statement showing– 
-(f) the amounts so estimated; and 
-(g) the amount of provisional tax payable in accordance with Subsection (2). 
-(2) Where in relation to a year of income, a taxpayer duly furnishes to the 
-Commissioner General a statement under Subs ection (1), the amount of provisional 
-tax payable by the taxpayer in respect of the income of that year of income is, subject 
-to Subsection (4), an amount ascertained– 
-(a) by calculating the amount of tax that  would be payable in respect of the 
-income of the year of income if the taxable income of that year were an 
-amount equal to the estimated taxable income and consisted of the 
-amou nts  of salar y  or  wag es and of inc ome oth er  than s al ar y or  wages 
-comprised in that estimated taxable income; and 
-(b) by deducting from the amount so calculated the estimated amount of 
-deductions under Section 277 as shown in the statement. 
-(3) Where provisional tax is payable in accordance with Subsection (2), that 
-provisional tax is, notwithstanding the provisions of Subsection (2), due and payable 
-on the date that is the date not later than which a taxpayer is permitted to furnish a 
-statement under Subsection (1). 
-s. 305.  Income Tax 1959  
- 
- – 368 –  (4) Where the Commissioner General has reason to believe that the taxable 
-income that will be or has been derived by a taxpayer in a year of income is greater than the estimated taxable income, the Commissioner General may– 
-(a) estimate the respective amounts that, in his opinion, should have been 
-the amounts estimated by the taxpayer in pursuance of Subsection (1) 
-in respect of that year of income; and 
-(b) calculate the amount of provisional tax that would be payable if the 
-amount so estimated had been shown in a statement duly furnished by the taxpayer under Subsection (1); and 
-(c) serve on the taxpayer notice in writing specifying the amount of 
-provisional tax so calculated, 
-and the amount of provisional tax so specified is the amount of provisional tax 
-payable by the taxpayer. 
-(5) The amount estimated by the Commissioner General in accordance with 
-Subsection (4) as the amount of the taxable income of the taxpayer shall not be greater than the taxable income of the taxpayer for the year immediately preceding 
-the year of income and the amount so esti mated by the Commissioner General as the 
-amount of salary or wages or income other than salary or wages shall not be greater 
-than the amount of the salary or wages or the income other than salary or wages, as 
-the case may be, derived by the taxpayer in  the year immediately preceding the year 
-of income. 
-(6) A notice under Subsection (4) shall state the amount of any additional 
-provisional tax that becomes payable by reason of the operation of that subsection 
-and shall specify a date as the due date  for the payment of that additional 
-provisional tax, being a date not less than 14 days after the date of service of the 
-notice, and the amount of additional provis ional tax so stated is, notwithstanding the 
-provisions of Section 303, due and payable on that date. 
-305. PROVISIONAL TAX IN RESPECT OF FIRST YEAR TO WHICH THIS 
-ACT APPLIES. 
-(1) The Commissioner General may, by notice published in the National 
-Gazette within one month after the commencem ent of this Act, require each person, 
-or each person included in a class of persons, specified in the notice to furnish to the Commissioner General, in the manner and within the time specified in the notice, a statement signed by the person showing– 
-(a) an estimate of the amount of his taxable income for the whole of the 
-first year of income to which this Act applies; and 
-(b) estimates of the respective amounts of salary or wages and income other 
-than salary or wages comprised in the estimate of the taxable income; 
-and 
-Income Tax 1959  s. 305.
- 
- – 369 –  (c) an estimate of the amount of the deductions that have been and will be 
-made from his salary or wages during that year of income in accordance with Section 277; and 
-(d) the amount of provisional tax payable in accordance with Subsection 
-(4)(a). 
-(2) The Commissioner General may extend, for such period as he thinks fit, the 
-time within which a person is required to comply with a notice published under Subsection (1). 
-(3) Subject to Section 302(4), where a person is not required by any notice 
-published under Subsection (1) to comply with such a notice, that person is not liable 
-to pay provisional tax in respec t of the income of the first year of income to which this 
-Act applies. 
-(4) The amount of provisional tax payable by a person in respect of the income 
-of the first year of income to which this Act applies, being a person who is required by 
-a notice published under Subsection (1) to comply with that notice, is– 
-(a) where the person has furnished to the Commissioner General a 
-statement in accordance with th e notice–an amount ascertained– 
-(i) by calculating the amount of tax that would be payable in respect 
-of the income of that year of inco me if the taxable income of that 
-year were an amount equal to the amount shown in the 
-statement as the estimate of the taxable income and consisted of 
-the amounts of salary or wages an d of income other than salary 
-or wages comprised in that estimate; and 
-(ii) by deducting from the amount so calculated the estimated 
-amount of deductions under Section 277 as shown in the 
-statement; or 
-(b) in any other case–such amount as the Commissioner General estimates, 
-from any information in his possession, will be the amount of tax payable by that person in respect of  income of that year of income. 
-(5) The provisional tax payable by a person (being a person to whom 
-Subsection (4) applies) in respect of the income of the first year of income to which this Act applies is payable on or before su ch date (being a date not earlier than 31 
-March 1960) as is specified by the Commissi oner General in a notice served on the 
-person. 
-(6) Where the amount shown in a statement furnished in accordance with a 
-notice published under Subsection (1) as the estimate of the taxable income of a person for the first year of income to which this Act applies is less than three-quarters of the taxable income of the person of that year of income, the Commissioner General may, by notice in writing to the person, require the person to 
-furnish to the Commissioner General, in such manner and within such time as is 
-specified in the notice, a return signed by him setting forth a full and complete statement of the income derived by him du ring the year immediately preceding that 
-s. 305.  Income Tax 1959  
- 
- – 370 –  year of income and such other particulars as, by the notice, the Commissioner 
-General requires to be furnished for the purpose of enabling him to determine whether a penalty is payable by the person under Section 306 and the amount of that 
-penalty, if any. 
-(7) If a person is absent from Papua Ne w Guinea, or is unable from physical or 
-mental infirmity to furnish to the Commissioner General– 
-(a) a statement in accordance with a notice published under Subsection (1); 
-or 
-(b) a return in accordance with a notice given to the person under 
-Subsection (6), 
-the statement or return, as the case may be, may be signed and furnished on his 
-behalf by a person duly authorized by him. 
-(8) In the application of Section 306 in respect of the first year of income to 
-which this Act applies– 
-(a) a reference in that section to the estimated taxable income shall be read 
-as a reference to the amount shown in the statement furnished by the 
-taxpayer in accordance with a notice published under Subsection (1) as 
-the estimate of his taxable income for that year of income; and 
-(b) the reference in that section to the provisional income shall be read as a 
-reference to– 
-(i) such amount as, in the opinion of the Commissioner General 
-(having regard to any return furnished to him by the taxpayer in accordance with a notice given to the taxpayer under Subsection (6) and any other information in his possession) would have been 
-the taxable income of the taxpayer of the year immediately 
-preceding the first year of income to which this Act applies if this 
-Act had commenced to have effect at the commencement of that preceding year and had applied to income of that year and the rates of income tax for that year had been declared by Act to be 
-rates the same as the rates specified in the Income Tax (Rates) 
-Act 1959 ; or 
-(ii) where the taxpayer commenced, during that preceding year, to 
-derive income from any source–such amount as the Commissioner General estimates (having regard to any return furnished to him 
-by the taxpayer in accordance with a notice given to the taxpayer 
-under Subsection (6) and any other information in his possession) would have been the taxable income of the taxpayer of that preceding year if the taxpayer had commenced, at the beginning 
-of that preceding year, to derive income from that source and this 
-Act had commenced to have effect at the commencement of that 
-year and had applied to income of that year and the rates of 
-income tax for that year had been declared by Act to be rates the 
-Income Tax 1959  s. 306.
- 
- – 371 –  same as the rates specified in the Income Tax (Rates) Act 1959 ; 
-and 
-(c) the reference in that section to the taxpayer’s taxable income for the 
-year immediately preceding the year of income in respect of which 
-provisional tax is payable shall be read as a reference to such amount 
-as, in the opinion of the Commission er General (having regard to any 
-return furnished to him by the taxpayer in accordance with a notice given to the taxpayer under Subsection (6) and any other information in his possession) would have been the taxable income of the taxpayer for 
-the year immediately preceding the fi rst year of income to which this 
-Act applies if this Act had commenced to have effect at the commencement of that preceding year and had applied to income of that 
-year and the rates of income tax for that year had been declared by Act to be rates the same as the rates specified in the Income Tax (Rates) Act 
-1959 ; and 
-(d) a reference in that section to four-fifths shall be read as a reference to 
-three-quarters; and 
-(e) the reference in Subsection (5) of that section to the date not later than 
-which the taxpayer was permitted by Section 304 to furnish a statement 
-of estimated taxable income shall be read as a reference to the date not later than which the taxpayer was required by a notice published under Subsection (1) to furnish a statement. 
-(9) The production of a certificate unde r the hand of the Commissioner General 
-or an Assistant Commissioner stating that an amount is due for provisional tax 
-under this section is evidence that the amount of provisional tax so specified and all 
-particulars relating to that amount of provisional tax are correct. 
-306. PENALTY WHERE INCOME UNDERESTIMATED. 
-(1) Where, in respect of a year of inco me, the estimated taxable income is less 
-than four-fifths of the provisional income and is also less than four-fifths of the 
-taxable income, the taxpayer is liable to pay to the Commissioner General, by way of 
-penalty, an amount equal to one-fifth of– 
-(a) the amount by which the amount of tax that would be payable in respect 
-of a taxable income equal to four-fift hs of the taxpayer’s taxable income 
-exceeds the amount of provisional tax payable in respect of the 
-estimated taxable income; or 
-(b) the amount by which the amount of tax that would be payable in respect 
-of a taxable income equal to four-fift hs of the taxpayer’s taxable income 
-for the year immediately preceding that year of income exceeds the 
-amount of provisional tax payable in respect of the estimated taxable 
-income, 
-whichever is the less. 
-s. 307.  Income Tax 1959  
- 
- – 372 –  (2) In the application of Subsection (1)– 
-(a) the reference in Paragraph (a) to the amount of provisional tax payable 
-in respect of the estimated taxable income shall be read, in the case of a taxpayer whose income for the year of income includes salary or wages, as a reference to an amount equal to the sum of that provisional tax and 
-an amount equal to four-fifths of th e amount of the deductions made in 
-accordance with Section 277 from that salary or wages; and 
-(b) the reference in Paragraph (b) to the amount of provisional tax payable 
-in respect of the estimated taxable income shall be read, in the case of a 
-taxpayer whose income for the year immediately preceding the year of 
-income included salary or wages, as a reference to an amount equal to the sum of that provisional tax and an amount equal to four-fifths of the amount of the deductions made in accordance with Section 277 from that salary or wages. 
-(3) An amount that becomes payable to the Commissioner General under 
-Subsection (1) is a debt due to the State an d may be sued for and recovered in a court 
-of competent jurisdiction by the Commissi oner General suing in his official name. 
-(4) In an action against a person for the recovery of such an amount, a 
-certificate in writing, signed by the Commissioner General or an Assistant 
-Commissioner, certifying that the sum specifie d in the certificate was, at the date of 
-the certificate, due by that person to the State under the provisions of this section is evidence of the matters stated in the certificate. 
-(5) Where the Commissioner General is satisfied that a penalty under this 
-section became payable by a taxpayer in relation to provisional tax for a year of 
-income by reason of circumstances affecting his taxable income of that year of which 
-circumstances he was not aware at the date not later than which he was permitted 
-by Section 304 to furnish a statement of estimated taxable income, the Commissioner 
-General may remit the penalty or a part of the penalty. 
-307. REDUCTION OF PROVISIONAL TAX. 
-Where, by reason of the provisions of Division III.20, the amount of income tax 
-that a person will be liable to pay in respect of the income of a year of income is likely 
-to be less than the amount of provisional tax that, but for this section, would be payable in respect of that income, the Commissioner General may reduce the provisional tax by such amount as he thinks reasonable in the circumstances. 
-308. PROVISIONAL TAX TO BE CREDITED AGAINST TAX ASSESSED. 
-Where a taxpayer has paid provisional tax in respect of income of a year of 
-income, and an assessment of income tax in respect of that income has been made, or the Commissioner General is satisfied that no income tax (other than income tax payable under Division III.7) will be pa yable in respect of that income, the 
-Commissioner General shall credit the amount of that provisional tax in payment 
-successively of– 
-Income Tax 1959  s. 309.
- 
- – 373 –  (a) such income tax (if any) as is payable by the taxpayer in respect of that 
-income (not being income tax payable under Division III.7); 
-(b) any provisional tax notified to the taxpayer in respect of income of the 
-year next succeeding that year of income; and 
-(c) any other income tax payable by the taxpayer, 
-and is liable to refund to the taxpayer the amount of that provisional tax not so 
-credited. 
-309. PROVISIONAL TAX NOT TO BE NOTIFIED WHERE INCOME TAX 
-ASSESSED. 
-Notwithstanding anything contained in this Division, provisional tax shall not 
-be notified to a taxpayer in respect of the income of any year of income where the 
-Commissioner General has made an assessment in respect of that income. 
-310. ALTERATION OF NOTICE OF PROVISIONAL TAX. 
-(1) Where an alteration of the amount of provisional tax notified as payable by 
-a taxpayer is, in the opinion of the Commissioner General, necessary, by reason of 
-the amendment of any assessment of inco me tax or otherwise, the Commissioner 
-General may make the necessary alteration and shall notify the taxpayer in writing 
-of the altered amount. 
-(2) Upon the service of a notice under Subsection (1)– 
-(a) if the amount of provisional tax payable is increased, the additional 
-amount shall become due and payable on the date specified in the notice, not being less than 30 days after service of the notice; or 
-(b) if the amount of provisional tax payable is reduced, the Commissioner 
-General shall credit any provisional tax overpaid in payment of any 
-income tax payable by the taxpayer and refund to the taxpayer any amount of provisional tax overpaid not so credited. 
-311. NOTICE OF PROVISIONAL TAX TO BE EVIDENCE. 
-The production of a notice of assessment or other notice on which an amount of 
-provisional tax payable by any person is specified, or of a document under the hand 
-of the Commissioner General or an Assistant Commissioner purporting to be a copy 
-of any such notice of assessment or other notice, is evidence that the amount of 
-provisional tax and all particulars relating to that amount of provisional tax are 
-correct. 
-s. 311AA.  Income Tax 1959  
- 
- – 374 –  Division 3A. 
-Provisional Tax from 1 January 1980. 
-311AA. NON-APPLICATION AND TRANSITIONAL PROVISION. 
-(1) This Division applies to the calculation of provisional tax in respect of a 
-year of income which commenced on 1 January 1980 and for subsequent years of 
-income. 
-(2) For the purposes of the calculation of provisional tax on estimated income 
-and for any reason as he thinks fit, the Commissioner General may have regard to 
-Division 3 in order to ascertain liability to provisional tax, penalty where income has 
-been underestimated, reduction of provisional tax or the application of credit for 
-provisional tax against tax assessed, in respect of any matter relating to provisional tax for the income year to 31 December, 1980. 
-311AB. INTERPRETATION. 
-(1) In this Division, unless the contrary intention appears– 
-“business income payment”  means an eligible payment as defined in 
-Section 276(1); 
-“estimated taxable income” , in relation to a year of income, means the 
-amount, subject to Sections 46B, 46C and 65F, of income of the taxpayer 
-other than salary or wages for that year of income as shown in a 
-statement furnished to the Commissioner General under Section 311AF; 
-“income tax”  means tax on income other than salary or wages, subject to 
-Sections 46B, 46C and 65F, after the allowance of any rebates under 
-Section 214 or credit by virtue of Section 219; 
-“provisional income” , in relation to a year of income, means– 
-(a) an amount equal to the taxable income of the taxpayer for the 
-year immediately preceding that year of income; or 
-(b) where the taxpayer commenced, during the year immediately 
-preceding that year of income, to derive income from any source–
-such amount as the Commissioner General estimates would have been the taxable income for that preceding year if the taxpayer had commenced, at the beginning of that preceding year, to derive 
-income from that source; 
-“provisional tax”  means any amount payable as provisional tax in 
-accordance with this Division; 
-“taxable income”  means, subject to Sections 46B, 46C and 65F, taxable 
-income of the taxpayer but does not include income by way of salary or 
-wages; 
-“taxpayer”  means a taxpayer who is liable under Section 311AC, to pay 
-provisional tax. 
-Income Tax 1959  s. 311AC.
- 
- – 375 –  (2) In Sections 261, 262, 263, 264, 268, 272, 354A, 355, 356, 359, 360 and 361, 
-but not in any other section, of this Act, “income tax”  or “tax”  includes provisional 
-tax. 
-(3) The ascertainment of the amount of provisional tax shall not be deemed to 
-be an assessment within the meaning of any of the provisions of this Act. 
-(4) All amounts of provisional tax shall be calculated to the nearest kina. 
-311AC. LIABILITY TO PROVISIONAL TAX. 
-(1) For the purpose of enabling the income tax that will be payable by 
-taxpayers to whom this section applies to be collected during the fiscal year for which 
-the income tax is levied, a taxpayer to whom this section applies is liable to pay 
-provisional tax in accordance with this Divi sion in respect of income of the year of 
-income. 
-(2) Where– 
-(a) a percentage of an amount paid or payable to a person in respect of the 
-carriage by ship of passengers, live stock, mail or goods, is, under Part 
-III.14 deemed to be taxable income derived in Papua New Guinea by the 
-person; and 
-(b) the tax in respect of that taxable income has been paid, or the 
-Commissioner General is satisfied that  that tax will be paid, during the 
-year of income in which that amount was paid or became payable; and 
-(c) the person has not, during that year of income, derived any taxable 
-income other than amounts deemed to be taxable income under that 
-Division, 
-the person is not liable to pay provisional tax in respect of his income of the year of 
-income next succeeding that year of income. 
-(3) In this section, “taxpayer to whom this section applies” , in relation to 
-the fiscal year for which the income tax is levied, means a person (other than a 
-company) or a company in the capacity of a trustee who or which derives assessable 
-income, other than salary or wages, during the fiscal year. 
-311AD. AMOUNT OF PROVISIONAL TAX. 
-(1) Subject to this Division, the amount of provisional tax payable by a 
-taxpayer in respect of the taxable income of a year of income is– 
-(a) where the provisional income of the taxpayer is equal to his taxable 
-income for the year immediately preceding that year of income–an amount equal to the income tax assessed in respect of the taxable income of that preceding year; and 
-(b) in any other case–an amount equal to the income tax that would have 
-been payable in respect of the taxable income of that preceding year if 
-that taxable income had been equal to the provisional income. 
-s. 311AE.  Income Tax 1959  
- 
- – 376 –  (2) Where the rates of income tax declared by Act for a fiscal year are higher or 
-lower than the rates declared for the immediately preceding fiscal year, the provisional tax otherwise payable in respect of the income to which those first-mentioned rates are applicable shall be increased or decreased, as the case may be, accordingly. 
-(3) Where a taxpayer did not lodge a return of income under Part IV with the 
-Commissioner General in respect of the year immediately preceding the year of income, and that taxpayer has, up to 30 September in the year of income, derived taxable income (other than salary or wages) in excess of K312.00, the taxpayer shall, 
-not later than 15 October in the year of income, or within such extended time as the 
-Commissioner General allows, furnish to the Commissioner General a statement in 
-the form provided by the Commissioner General for the purpose, showing the amount 
-of assessable income derived by him up to  30 September in the year of income and 
-the amount of assessable income that he es timates will be derived by him during the 
-remainder of the year of income, together with such other information as is specified 
-in the form. 
-(4) The amount of provisional tax paya ble by a taxpayer to whom Subsection 
-(3) applies shall be the amount that the Commissioner General estimates, from the 
-statement furnished in pursuance of that subsection or from any other information in 
-his possession, will be the income tax paya ble by the taxpayer in respect of the 
-income (other than salary or wages) of th e year of income, less the amount that the 
-Commissioner General estimates will be the sum of any amounts deducted under 
-S e c t i o n  2 8 0 ( 1 ) ( a )  f r o m  e l i g i b l e  p a y m e n t s  t h a t  h a v e  b e e n ,  o r  w i l l  b e ,  m a d e  t o  t h e  
-taxpayer during the year of income. 
-311AE. WHEN PROVISIONAL TAX PAYABLE. 
-(1) The amount of provisional tax payable by a taxpayer in respect of income of 
-a year of income may be– 
-(a) notified on the notice of assessment  of the income tax payable by that 
-taxpayer in respect of the income of the year immediately preceding 
-that year of income, and in that case shall be due and payable on the 
-date specified in that notice as the date on which tax is due and payable; 
-or 
-(b) specified in a notice served by the Commissioner General on the 
-taxpayer, and in that case shall be due and payable on the date specified in the notice, not being less than 30 days after the service of the notice. 
-(2) Where, under Subsection (1), the due date for payment of provisional tax in 
-respect of income of a year of income would be a date before 30 September in that 
-year, that provisional tax shall be due and payable on that last-mentioned date. 
-311AF. PROVISIONAL TAX ON ESTIMATED INCOME. 
-(1) A taxpayer who receives a notice of assessment on which is notified the 
-amount of provisional tax payable in respect of the taxable income of a year of income 
-Income Tax 1959  s. 311AF.
- 
- – 377 –  (including an accounting period adopted by the taxpayer under this Act) may, not 
-later than– 
-(a) the due date for the payment of the tax notified by that notice; or 
-(b) 30 September in that year of income  or, in the case of an accounting 
-period, the last day of the ninth month of that accounting period, 
-whichever is the later, make an estimate of– 
-(c) the amount of his taxable income for the whole of that year of income; 
-and 
-(d) the amount of the eligible payments from which deductions have been or 
-will be made in accordance with Di vision VI.2 during that year of 
-income; and 
-(e) the amount of the deductions that have been or will be made under 
-Division VI.2 from eligible payments that have been and will be made to the taxpayer during the year of income, 
-and furnish to the Commissioner General a statement showing– 
-(f) the amounts as estimated; and 
-(g) the amount of provisional tax, 
-payable in accordance with Subsection (2). 
-(2) Where in relation to a year of income, a taxpayer duly furnishes to the 
-Commissioner General a statement under Subsection (1) the amount of provisional tax payable by the taxpayer in respect of the income of that year of income is, subject to Subsection (4), an amount ascertained by  calculating the amount of tax that would 
-be payable in respect of the taxable income of the year of income if the taxable 
-income of that year were an amount equal to the estimated taxable income and 
-consisted of income other than salary or wages comprised in that estimated taxable 
-income and by deducting from the amount so calculated the estimated amount of 
-deductions under Division VI.2 as shown in the statement. 
-(3) Where provisional tax is payable in accordance with Subsection (2) that 
-provisional tax is, notwithstanding the provisions of Section 311AE, due and payable 
-on the date that is the date not later than which a taxpayer is permitted to furnish a 
-statement under Subsection (1). 
-(4) Where the Commissioner General has reason to believe that the taxable 
-income that will be or has been derived by a taxpayer in a year of income is greater than the estimated taxable income, the Commissioner General may– 
-(a) estimate the respective amounts that, in his opinion, should have been 
-the amounts estimated by the taxpayer in pursuance of Subsection (1) 
-in respect of that year of income; and 
-(b) calculate the amount of provisional tax that would be payable if the 
-amount so estimated had been shown in a statement duly furnished by the taxpayer under Subsection (1); and 
-s. 311AG.  Income Tax 1959  
- 
- – 378 –  (c) serve on the taxpayer notice in writing specifying the amount of 
-provisional tax so calculated, 
-and the amount of provisional tax so specified is the amount of provisional tax 
-payable by the taxpayer. 
-(5) The amount estimated by the Commissioner General in accordance with 
-Subsection (4) as the amount of the taxable income of the taxpayer shall not be 
-greater than the taxable income of the taxpayer for the year immediately preceding the year of income. 
-(6) A notice under Subsection (4) shall state the amount of any additional 
-provisional tax that becomes payable by reason of the operation of that subsection 
-and shall specify a date as the due date  for the payment of that additional 
-provisional tax, being a date not less than 14 days after the date of service of the notice, and the amount of additional provisional tax so stated is, notwithstanding the provisions of Section 311AE, due and payable on that date. 
-311AG. PENALTY WHERE INCOME UNDERESTIMATED. 
-(1) Where, in respect of a year of inco me, the estimated taxable income is less 
-than four-fifths of the provisional income and is also less than four-fifths of the 
-taxable income, the taxpayer is liable to pay to the Commissioner General, by way of 
-penalty, an amount equal to one-fifth of– 
-(a) the amount by which the amount of tax that would be payable in respect 
-of a taxable income equal to four-fift hs of the taxpayer’s taxable income 
-exceeds the amount of provisional tax payable in respect of the 
-estimated taxable income; or 
-(b) the amount by which the amount of tax that would be payable in respect 
-of a taxable income equal to four-fift hs of the taxpayer’s taxable income 
-for the year immediately preceding that year of income exceeds the 
-amount of provisional tax payable in respect of the estimated taxable income, 
-whichever is the lesser. 
-(1A) In the application of Subsection (1)– 
-(a) the reference in Subsection (1)(a)  to the amount of provisional tax 
-payable in respect of the estimated ta xable income shall be read, in the 
-case of a taxpayer whose income for the year of income includes eligible 
-payments, as a reference to an amount equal to the sum of that 
-provisional tax and an amount equal to four-fifths of the amount of the 
-deductions made in accordance with Section 280(1)(a) from those 
-eligible payments; and 
-(b) the reference in Subsection 1 (b) to the amount of provisional tax 
-payable in respect of the estimated ta xable income shall be read, in the 
-case of a taxpayer whose income for the year immediately preceding the 
-year of income, included eligible payments, as a reference to an amount 
-Income Tax 1959  s. 311AH.
- 
- – 379 –  equal to the sum of that provisional tax and an amount equal to four-
-fifths of the amount of the deductions made in accordance with Section 280(1)(a) from those eligible payments. 
-(2) An amount that becomes payable to the Commissioner General under 
-Subsection (1) is a debt due to the State an d may be sued for and recovered in a court 
-of competent jurisdiction by the Commissi oner General suing in his official name. 
-(3) In an action against a person for the recovery of such an amount, a 
-certificate in writing, signed by the Commissioner General or an Assistant Commissioner, certifying that the sum specifie d in the certificate was, at the date of 
-the certificate, due by that person to the State under the provisions of this section is 
-evidence of the matters stated in the certificate. 
-(4) Where the Commissioner General is satisfied that a penalty under this 
-section became payable by a taxpayer in relation to provisional tax for a year of income by reason of circumstances affecting his taxable income of that year of which 
-circumstances he was not aware at the date not later than which he was permitted 
-by Section 311AF to furnish a statemen t of estimated taxable income, the 
-Commissioner General may remit the penalty or a part of the penalty. 
-311AH. REDUCTION OF PROVISIONAL TAX. 
-Where, by reason of the provisions of Pa rt III.20 the amount of income tax that 
-a person will be liable to pay in respect of the income of a year of income is likely to 
-be less than the amount of provisional tax, that, but for this section, would be 
-payable in respect of that income, the Commissioner General may reduce the 
-provisional tax by such amount as he thinks reasonable in the circumstances. 
-311AI. PROVISIONAL TAX TO BE CREDITED AGAINST TAX 
-ASSESSED. 
-Where a taxpayer has paid provisional tax in respect of income of a year of 
-income, and an assessment of income tax in respect of that income has been made, or 
-the Commissioner General is satisfied that no income tax will be payable in respect 
-of that income, the Commissioner General sh all credit the amount of that provisional 
-tax in payment successively of– 
-(a) such income tax (if any) as is payable by the taxpayer in respect of that 
-income; and 
-(b) any provisional tax notified to the taxpayer in respect of income of the 
-year next succeeding that year of income; and 
-(c) any other income tax or salary or wages tax payable by the taxpayer, 
-and is liable to refund to the taxpayer the amount of that provisional tax not so 
-credited. 
-s. 311AJ.  Income Tax 1959  
- 
- – 380 –  311AJ. PROVISIONAL TAX NOT TO BE NOTIFIED WHERE INCOME 
-TAX ASSESSED. 
-Notwithstanding anything contained in this Division, provisional tax shall not 
-be notified to a taxpayer in respect of the taxable income of any year of income where the Commissioner General has made an assessment in respect of that income. 
-311AK. ALTERATION OF NOTICE OF PROVISIONAL TAX. 
-(1) Where an alteration of the amount of provisional tax notified as payable by 
-a taxpayer is, in the opinion of the Commissioner General necessary, by reason of the 
-amendment of any assessment of income tax or otherwise, the Commissioner General 
-may make the necessary alteration and sha ll notify the taxpayer in writing of the 
-altered amount. 
-(2) Upon the service of a notice under Subsection (1)– 
-(a) if the amount of provisional tax payable is increased, the additional 
-amount shall become due and payable on the date specified in the 
-notice, not being less than 30 days after service of the notice; or 
-(b) if the amount of provisional tax payable is reduced, the Commissioner 
-General shall credit any provisional tax overpaid in payment of any 
-income tax or salary or wages tax payable by the taxpayer and refund to the taxpayer any amount of provisional tax overpaid not so credited. 
-311AL. NOTICE OF PROVISIONAL TAX TO BE EVIDENCE. 
-The production of a notice of assessment or other notice on which an amount of 
-provisional tax payable by any person is specified, or of a document under the hand 
-of the Commissioner General or an Assistant Commissioner purporting to be a copy 
-of any such notice of assessment or other notice, is evidence that the amount of 
-provisional tax and all particulars relating to that amount of provisional tax are 
-correct. 
-Division 3B. 
-Collection of Tax on Income from Mining and Petroleum Operations. 
-311AM. OBJECT. 
-333The object of this Division is to enable the collection of tax in the year of 
-income on income derived by a taxpay er from mining operations, petroleum 
-operations or gas operations to which Divi sion III.10 applies, or who holds a special 
-mining lease under the Mining (Bougainville Copper Agreement) Act 1974  or the 
-Mining (Ok Tedi Agreement) Act 1976 . 
-                                         
-333 Section 311AM amended in consequence of No 68 of 2000.  
-Income Tax 1959  s. 311AN.
- 
- – 381 –  311AN. INTERPRETATION. 
-In this Division– 
-“additional tax”  means income tax or tax and for the purposes of Sections 
-261, 262, 263, 264, 268, 272, 355, 356, 359 and 360, but not in any other section, includes additional tax payable in accordance with Section 
-311AT; 
-334“tax”  means income tax and for the purposes of Sections 261, 262, 263, 264, 
-268, 272, 355, 356, 359, and 360, bu t not in any other section, includes 
-an instalment of income tax determined by the Commissioner General 
-as being payable under this Division by a taxpayer who derives 
-assessable income from mining oper ations, petroleum operations or gas 
-operations to which Division III.10 applies, or who holds a special mining lease under the Mining (Bougainville Copper Agreement) Act 
-1974  or the Mining (Ok Tedi Agreement) Act 1976 ; 
-“year of income”  in relation to a taxpayer liable to pay a tax instalment 
-under Division, means the fiscal year or the accounting period adopted 
-under this Act. 
-311AO. TAXPAYER TO ESTIMATE INCOME. 
-(1)
-335 336A taxpayer who derives assessable income from mining operations, 
-petroleum operations or gas operations to which Division III.10 applies or who 
-derives assessable income to which a special mining lease granted under the Mining 
-(Bougainville Copper Agreement) Act 1974  or the Mining (Ok Tedi Agreement) Act 
-1976  applies shall, by 31 March of the year of income, furnish the Commissioner 
-General with an estimate of the taxable income  likely to be derived during the year of 
-income by the taxpayer and the basis on which the estimate is made. 
-(2) Where a taxpayer has not by the due date furnished the estimate required 
-under Subsection (1), the Commissioner General, relying on any information that he 
-deems appropriate, shall make an estimate of the taxable income in respect of that 
-taxpayer. 
-(3) Where, in relation to the esti mate furnished by the taxpayer, the 
-Commissioner General is of the opinion that the estimate does not reflect the taxable 
-income likely to be derived by the taxpayer, the Commissioner General may, on the 
-basis of any information he has in his posse ssion or obtains for the purpose, make an 
-estimate of the taxable income as he deems reasonable. 
-311AP. DETERMINATION OF TAX PAYABLE. 
-Where a taxpayer furnishes an estimate of taxable income, the Commissioner 
-General shall determine the amount of tax payable taking into account– 
-                                         
-334 Section 311AN (definition of “tax”) amended in consequence of No 68 of 2000.  
-335 Section 311AO(1) amended in consequence of No 68 of 2000.  
-336 Section 311AO(1) amended in consequence of No 68 of 2000.  
-s. 311AQ.  Income Tax 1959  
- 
- – 382 –  (a) the estimate furnished by the taxpayer and any other information 
-accompanying the estimate; or 
-(b) where no estimate is furnished, or where the estimate furnished does 
-not fairly reflect the taxable income of the taxpayer, the estimate 
-determined by him. 
-311AQ. PAYMENT OF TAX. 
-(1) An amount determined by the Commissioner General to be the estimated 
-taxable income liable to tax under this Division shall be taxed at the rates declared 
-by the Income Tax, Dividend (Withholding) Tax and Interest (Withholding) Tax Rates 
-Act 1984  and shall be payable in three instalments, falling due on 30 April, 31 July, 
-and 31 October. 
-(2) Where the Commissioner General has determined the amount of tax 
-payable, he shall notify the taxpayer of the determination and the date due for payment. 
-(3) For the purposes of this Division, a determination by the Commissioner 
-General of tax payable by a taxpayer is no t an assessment within the meaning of any 
-of the provisions of this Act. 
-(4) All amounts of instalment tax shall be calculated to the nearest kina. 
-311AR. RECOVERY OF AMOUNTS BY COMMISSIONER GENERAL. 
-(1) An amount payable to the Commission er General under this Division by a 
-person is a debt due to the State and payable to the Commissioner General and– 
-(a) that amount may be sued for and recovered in a court of competent 
-jurisdiction by the Commissioner General suing in his official name; or 
-(b) a court before which proceedings are taken against that person for an 
-offence against this Division may order that person to pay that amount to the Commissioner General. 
-(2) The provisions of this Act apply to proceedings for the recovery of amounts 
-payable to the Commissioner General under this Division in the same way as those 
-provisions apply in proceedings for the recovery of a pecuniary penalty under this Act. 
-(3) The provisions of Section 339 apply to an order for the payment of a sum of 
-money to the Commissioner General made under Subsection (1)(b) in the same way 
-as those provisions apply in proceedings for the recovery of a pecuniary penalty under this Act. 
-311AS. VARIATION OF ESTIMATE. 
-(1) Where, as a result of any change as to the basis upon which an estimate of 
-taxable income and a determination of tax payable was made, the Commissioner 
-General is of the opinion that an increase in the amount of tax is warranted, he may 
-Income Tax 1959  s. 311AT.
- 
- – 383 –  vary the amount of tax previously determin ed as payable and issue a notice of the 
-increase to the taxpayer. 
-(2) A taxpayer required to furnish an estimate of taxable income under this 
-Division may apply to the Commissioner Gene ral, on payment of the instalment due, 
-for review of the estimate of taxable income previously furnished. 
-(3) Where the Commissioner General receives an application under Subsection 
-(2) and he is satisfied that a change in circumstances justifies a review of the estimated taxable income likely to be deri ved by the taxpayer, he shall revise the 
-amount previously determined as payabl e and notify the taxpayer of the revised 
-determination. 
-(4) Where the amount of tax or instalment  of tax is varied under Subsection (1) 
-or (2), the Commissioner General shall issu e a further notice in writing specifying 
-the varied amount as the tax or instalment  of tax payable, and the amount specified 
-in the notice shall be deemed to have been payable, as the case may be, on the date 
-specified in the first mentioned notice. 
-311AT. INCREASED TAX. 
-Where by reason of the operation of Section 311AS the amount payable by a 
-taxpayer as tax is greater than the adjusted tax, the notice served on the taxpayer 
-under Section 311AS(1) contin ues to have effect but the Commissioner General shall 
-cause to be served on the taxpayer a further notice in writing specifying– 
-(a) the amount of the increase in the tax that becomes payable by reason of 
-Section 311AS(1); and 
-(b) a date as the due date for payment of the amount, being a date not less 
-than 14 days after the date of service of the last mentioned notice, 
-and the amount of the increase in the ta x so specified is, notwithstanding the 
-provisions of Section 311AQ(1), due and payable on the date so specified. 
-311AU. REFUNDS. 
-(1) Where– 
-(a) a company has been served, in accordance with Section 311AO(3), with 
-a notice specifying an amount payable as tax in respect of a year of 
-income; and 
-(b) the company has been served, in accordance with Section 311AS(4), 
-with a further notice specifying a reduced amount as the amount of tax 
-instalment; and 
-(c) the company has paid, in respect of the instalment an amount 
-exceeding– 
-(i) in a case to which Subsection (ii) does not apply–the reduced 
-amount; or 
-s. 311AV.  Income Tax 1959  
- 
- – 384 –  (ii) where the company has been served in accordance with Section 
-311AT with a further notice specifying an amount of an increase in tax–the sum of the amount of the increase, 
-the Commissioner General shall credit the amount of the 
-excess in payment successively of– 
-(iii) any income tax due and payable by the company in respect of that 
-year of income; and 
-(iv) any amount payable by the company as any other instalment of 
-tax in respect of the year of income whether or not that amount is 
-due for payment; and 
-(v) any other income tax or any withholding tax payable by the 
-company whether or not that income tax or withholding tax is due for payment, or any deduction of salary or wages tax payable by the taxpayer in his capacity as an employer, 
-and is liable to refund to the taxpayer so much of the 
-excess as is not so credited. 
-(2) Where a taxpayer has paid the whole or part of the tax in respect of a year 
-of income and– 
-(a) an assessment has been made of th e amount of income tax payable by 
-the taxpayer in respect of that year of income; or 
-(b) the Commissioner General is satisfied that no income tax will be 
-payable by the taxpayer in respect of that year of income, 
-the Commissioner General shall credit the am ount (in this subsection referred to as 
-the “residual amount” ) remaining after deducting the amount so paid that has 
-been, or is required to be credited or refunded in accordance with Subsection (1), in 
-payment successively of– 
-(c) any income tax payable by the taxpayer in respect of that taxable 
-income whether or not that income tax is due for payment; and 
-(d) any other income tax or any withholding tax payable by the taxpayer 
-whether or not that income tax or withholding tax is due for payment, or any deduction of salary or wages tax payable by the taxpayer in his 
-capacity as an employer, 
-and is liable to refund to the taxpayer so much of the residual amount as is not so 
-credited. 
-311AV. UNPAID INSTALMENTS. 
-(1) Where, on the date on which inco me tax becomes due and payable by a 
-taxpayer in respect of a year of tax, the wh ole or part of an amount payable as an 
-instalment in respect of that year of income has not been paid and there is no other 
-Income Tax 1959  s. 311AW.
- 
- – 385 –  instalment of tax in respect of that year of  tax, the whole or a part of which has not 
-been paid– 
-(a) where no part of the income tax assessed in respect of that year of tax 
-has been paid–so much if any, of the amount of instalment unpaid as exceeds the amount of that income tax assessed, ceases, on that date, to 
-be payable; or 
-(b) where part only of the income tax assessed in respect of that year of tax 
-has been paid–so much, if any, of the amount of instalment unpaid as exceeds the amount of that income tax assessed, ceases, on that date, to 
-be payable; or 
-(c) where the whole of the income tax assessed in respect of that year of tax 
-has been paid–the amount of instalment unpaid, ceases, on that date, to be payable. 
-(2) Where, on the date on which inco me tax becomes due and payable by a 
-taxpayer in respect of a year of tax, there are two or more instalments of tax in respect of that year of tax the whole or part of each of which has not been paid– 
-(a) where no part of the income tax assessed in respect of that year has 
-been paid–the Commissioner Genera l may determine that the whole or 
-any payment of all of any of the amounts unpaid in respect of those 
-instalments shall cease, on that date, to be payable; or 
-(b) where the whole of the income tax in  respect of that tax has been paid–
-each of the amounts unpaid in respect of those instalments ceases, on that date, to be payable. 
-311AW. PENALTY FOR LATE PAYMENT. 
-(1) Where an amount or amounts of tax determined as payable by a taxpayer 
-is not paid on the due date, the taxpayer sh all, in addition to the payment of the tax 
-due, be liable to a penalty tax at the rate of 20% per annum of the amount of unpaid tax. 
-(2) The Commissioner General may, where he believes there is sufficient 
-reason, remit the whole or any part of the penalty tax charged under Subsection (1). 
-311AX. TRANSITIONAL ARRANGEMENTS. 
-For the purposes of this Division the am ount of tax determined as payable on 
-the estimated taxable income for the years 1993, 1994 and 1995, shall be paid in 
-accordance with the following schedule:– 
-(a) in addition to any tax assessed for the year of tax 1993, an amount 
-equal to 60% of the total amount dete rmined as payable for the year of 
-income 1993, and payable in three in stalments on the dates specified in 
-Section 311AQ(1); 
-s. 311A.  Income Tax 1959  
- 
- – 386 –  (b) in addition to any tax assessed for the year of tax 1994, an amount 
-equal to 80% of the total amount dete rmined as payable for the year of 
-income 1994, and payable in three in stalments on the dates specified in 
-Section 311AQ(1); 
-(c) in addition to any tax assessed for the year of tax 1995, an amount 
-equal to 100% of the total amount determined as payable for the year of 
-income 1995, and payable in three in stalments on the dates specified in 
-Section 311AQ(1). 
-Division 4. 
-Collection of Dividend (Withholding) Tax. 
-311A. OBJECT OF DIVISION 4. 
-The object of this Division is to facilitate the collection of dividend 
-(withholding) tax, and this Division shall be construed and administered accordingly. 
-311B. INTERPRETATION. 
-(1) In this Division, unless the contrary intention appears, “dividend”  
-includes a part of a dividend. 
-(2) A reference in this Division to a company shall, in relation to distributions 
-by a liquidator of the company or by any other person that, by virtue of Section 48, 
-are deemed to be dividends paid by the comp any, be read as including a reference to 
-the liquidator or that other person. 
-311C. DEDUCTIONS FROM DIVIDENDS. 
-(1) A company that is a resident shall, subject to this section and to Section 
-3 1 1 D ,  b e f o r e  o r  a t  t h e  t i m e  w h e n  a  d i v i d e n d  o f  t h e  c o m p a n y  i s  p a i d ,  m a k e  a  
-deduction from the dividend of an amount determined in accordance with the 
-Regulations. 
-(1A) For the purposes of this section, an amount which, by virtue of Part 
-III.7.B is deemed to be a dividend, shall be  deemed to have been paid by the company 
-on the last day of the year of income of– 
-(a) the company in which the transactions relating to that deemed dividend 
-were made; or 
-(b) the person deemed to have derived the deemed dividend, 
-whichever is the earlier. 
-(2) Subject to this section and to Section 311D, where– 
-(a) a dividend of a company that is a resident is paid to– 
-(i) the State (excluding a corporat ion or body, other than a local 
-government body, established by an Act); or 
-Income Tax 1959  s. 311C.
- 
- – 387 –  (ii) a Provincial Government or provincial government body 
-excluding a corporation or body, other than a local level government body, established by a provincial law as defined in Section Sch. 1.2(1) of the Constitution ); or 
-(iii) a Local-level Government; or 
-(iv) a local level government body, by whatever name known, 
-established by a provincial law, 
-(in this subsection referred to as “the payee” ); and 
-(b) another person who is entitled– 
-(i) to receive the dividend or a part of the dividend, or the amount of 
-the dividend or of a part of the dividend, from the payee; or 
-(ii) to have the dividend or a part of the dividend, or the amount of 
-the dividend or of a part of the dividend, credited to him, or otherwise dealt with on his behalf or as he directs, by the payee, 
-the payee shall, except as provided by the regulations, forthwith make a deduction 
-from the dividend, or the part of the dividend, of an amount determined in 
-accordance with the regulations. 
-(3) A person is not required to make a deduction from a dividend under this 
-section– 
-(a) if dividend (withholding) tax is not payable in respect of the dividend; or 
-(b) if an amount has, or amounts have, previously been deducted from the 
-dividend under this section and that amount, or the sum of those 
-amounts, is not less than the dividend (withholding) tax payable in 
-respect of the dividend. 
-(4) Notwithstanding anything contained in the regulations made for the 
-purposes of this section, a person is not required to make a deduction from a dividend 
-under this section of an amount that exceeds the dividend (withholding) tax payable 
-in respect of the dividend. 
-(5) This section does not apply in relation to a dividend that is not paid in 
-money or is not credited to a person. 
-(6)
-337 338A person, other than the State or an authority of the State, who does 
-not make a deduction from a dividend as required by this section is guilty of an 
-offence against this Act punishable upon convic tion by a fine of not less than K500.00 
-and not exceeding K5,000.00. 
-(7) In this section, “money”  includes postal orders, money orders, bills of 
-exchange, promissory notes, drafts and letters of credit. 
-                                         
-337 Section 311C Subsection (6) amended by No. 22 of 2004, s. 74.  
-338 Section 311C Subsection (6) amended by No. 22 of 2004, s. 74.  
-s. 311D.  Income Tax 1959  
- 
- – 388 –  311D. EXEMPTIONS AND VARIATIONS. 
-The Commissioner General may, for the purpose of meeting the special 
-circumstances of a case or of the cases included in a class of cases, by notice in writing to a person– 
-(a) exempt that person from an obligation imposed on him by Section 311C; 
-or 
-(b) vary the amount to be deducted unde r that section by that person from 
-a dividend or from the dividends included in a class of dividends. 
-311E. DEDUCTIONS TO BE FO RWARDED TO THE COMMISSIONER 
-GENERAL. 
-(1) Where a person has made a deduction from a dividend and that deduction 
-was made, or purports to have been made, under Section 311C that person shall 
-within 21 days after the end of the month in which the deduction was made– 
-(a) pay to the Commissioner General an amount equal to the deduction; 
-and 
-(b) furnish to the Commissioner General a statement in the form 
-authorized by the Commissioner General signed by or on behalf of the 
-person who made the deduction. 
-(2)
-339 340A person, other than the State, or an authority of the State, who fails 
-to comply with of Subsection (1)(a) is guil ty of an offence against this Act punishable, 
-upon conviction, by a fine of not less th an K500.00 and not exceeding K5,000.00 or 
-imprisonment for a period not exceeding six months. 
-(3)341 342A person, other than the State, or an authority of the State, who fails 
-to comply with of Subsection (1)(b) is guilty of an offence against this Act punishable, 
-upon conviction, by a fine of not less than K500.00 and not exceeding K5,000.00. 
-(4) Where an amount payable to the Commissioner General by a person under 
-this section remains unpaid after the expiration of the period within which, by this 
-section, it is required to be paid– 
-(a) that amount continues to be payable by that person to the 
-Commissioner General; and 
-(b) an additional amount is, in addition  to any other penalty to which that 
-person may be liable, payable by that person to the Commissioner 
-General at the rate of 20% per annum on the amount unpaid, computed 
-from the expiration of that period. 
-                                         
-339 Section 311E Subsection (2) amended by No. 22 of 2004, s. 75.  
-340 Section 311E Subsection (2) amended by No. 22 of 2004, s. 75.  
-341 Section 311E Subsection (3) amended by No. 22 of 2004, s. 75.  
-342 Section 311E Subsection (3) amended by No. 22 of 2004, s. 75.  
-Income Tax 1959  s. 311F.
- 
- – 389 –  (5) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit any additional amount pay able under Subsection (4) or any part of 
-such an additional amount. 
-311F. DIVIDENDS NOT IN MONEY NOT TO BE PAID UNTIL PAYMENT 
-MADE TO COMMISSIONER GENERAL ON ACCOUNT OF TAX. 
-(1) Where– 
-(a) a dividend is to be paid by a company to a person; and 
-(b) the company would, but for Section 311C(5), be required to make a 
-deduction under that section from the dividend, 
-the company shall not pay, credit or distribute the dividend to any person until an 
-amount equal to the amount that, but for th at subsection, would have been required 
-to be deducted has been paid to the Commissioner General in respect of the dividend. 
-(2) Where– (a) a dividend is paid to the State, an authority of the State or a person in 
-Papua New Guinea (in this section referred to as “the payee” ); and 
-(b) the payee would, but for Section 311C(5), be required to make a 
-deduction under that section from a dividend or a part of the dividend, 
-the payee shall not pay, credit or distribute the dividend, or the part of the dividend, 
-to any person until an amount equal to the amount that, but for that subsection, 
-would have been required to be deducted has been paid to the Commissioner General 
-in respect of the dividend. 
-(3) A person who has paid an amount to  the Commissioner General in respect 
-of a dividend for the purposes of this section may, in writing, request the 
-Commissioner General to inform the company by which the dividend is to be paid, or 
-any person to whom the dividend has been paid, that that amount has been so paid 
-in respect of that dividend, and, upon receipt of such a request, the Commissioner 
-General shall, in writing, inform that other person accordingly. 
-(4) A person other than the State or an authority of the State who fails to 
-comply with a provision of this section is guilty of an offence. 
-Penalty: 
-343A fine not less than K500.00 and not exceeding K5,000.00. 
-311G. LIABILITY OF PERSON WHO FAILS TO MAKE DEDUCTIONS, ETC. 
-(1) Where a person has failed to make a deduction from a dividend in 
-accordance with Section 311C or has contravened Section 311F(1) or (2) in relation to 
-a dividend, that person is liable, in additi on to any other penalty to which he may be 
-liable, to pay to the Commissioner General– 
-(a) an amount equal to any unpaid di vidend (withholding) tax payable in 
-respect of that dividend; and 
-                                         
-343 Section 311F Subsection (4) amended by No. 22 of 2004, s. 76.  
-s. 311H.  Income Tax 1959  
- 
- – 390 –  (b) an amount equal to any unpaid additional tax payable under Section 
-189C(3) in respect of that dividend (withholding) tax. 
-(2) Where a person has paid to the Commissioner General an amount payable 
-by virtue of Subsection (1)(a), that person may recover an amount equal to that amount from the person liable to pay the dividend (withholding) tax to which that 
-first-mentioned amount relates. 
-(3) Where an amount payable under Su bsection (1) has been paid to the 
-Commissioner General, the person liable to pay the dividend (withholding) tax to which the amount relates is entitled to a credit equal to that amount. 
-(4) Where a person has paid to the Commissioner General an amount payable 
-by virtue of Subsection (1)(b) and the additional tax or any part of the additional tax to which the amount relates is remitted by the Commissioner General under Section 189C(4)– 
-(a) any credit under Subsection (3) that relates to the amount shall be 
-reduced by an amount equal to the additional tax that is remitted; and 
-(b) the Commissioner General shall pay to the person who paid the amount 
-to the Commissioner General an amount  equal to the additional tax that 
-is remitted. 
-311H. RECOVERY OF AMOUNTS BY COMMISSIONER GENERAL. 
-(1) An amount payable to the Commission er General under this Division by a 
-person is a debt due to the State and payable to the Commissioner General and– 
-(a) that amount may be sued for and recovered in a court of competent 
-jurisdiction by the Commissioner General suing in his official name; or 
-(b) a court before which proceedings are taken against that person for an 
-offence against this Division may order that person to pay that amount 
-to the Commissioner General. 
-(2) The provisions of Section 333 apply in proceedings for the recovery of an 
-amount payable to the Commissioner General under this Division in the same way as 
-those provisions apply in proceedings for the recovery of a pecuniary penalty under 
-this Act. 
-(3) The provisions of Section 339 apply to an order for the payment of a sum of 
-money to the Commissioner General made under Subsection (1)(b) in the same way 
-as they apply to an order for the payment of a sum of money to the Commissioner 
-General made under Part VII. 
-311I. CREDITS IN RESPECT OF DE DUCTIONS MADE FROM DIVIDENDS. 
-(1) A person who is liable, under Sectio n 189B, to pay dividend (withholding) 
-tax on a dividend from which a deduction has been made, or purports to have been 
-made, under Section 311C is entitled to a credit– 
-Income Tax 1959  s. 311IA
- 
- – 391 –  (a) where the whole of the deduction has been borne by that person–of an 
-amount equal to the deduction; or 
-(b) where part only of the deduction has been borne by that person–of an 
-amount equal to that part. 
-(2) A person who is liable, under Sectio n 189B, to pay dividend (withholding) 
-tax on a dividend in respect of which an amount has been paid to the Commissioner General for the purposes of Section 311F is entitled to a credit– 
-(a) where the whole of that amount has been met by that person–of an 
-amount equal to that amount; or 
-(b) where part only of that amount has been met by that person–of an 
-amount equal to that part. 
-311IA. [ REPEALED .] 
-311J. APPLICATION OF CREDITS. 
-(1) Subject to this section, the amount of a credit to which a person is entitled 
-under this Division is a debt due and payable to that person by the Commissioner General on behalf of the State. 
-(2) The Commissioner General may apply the whole or a part of a credit to 
-which a person is entitled under this Division in total or partial discharge of any 
-liability to the State of the person entitled to the credit arising under, or by virtue of, 
-this Act or any other Act of which th e Commissioner General has the general 
-administration. 
-(3) Where, under Subsection (2), the Commissioner General has applied an 
-amount of credit in discharge of a liability of a person to the State, that person shall 
-be deemed to have paid the amount so applied– 
-(a) for the purposes for which it has been so applied; and 
-(b) at the time at which it has been so applied or at such earlier time as the 
-Commissioner General determines. 
-(4) Where the amount, or the sum of the amounts, applied or paid by the 
-Commissioner General as a credit to which a person is entitled under this Division 
-exceeds the amount of the credit to wh ich that person is so entitled, the 
-Commissioner General may recover the amount of the excess as if it were income tax 
-due and payable by that person. 
-311K. LIABILITY OF TRUSTEE TO PAY DEDUCTIONS TO COMMISSIONER 
-GENERAL. 
-(1) Where– (a) an amount deducted from a dividend is payable to the Commissioner 
-General under this Division by a person; and 
-s. 311L.  Income Tax 1959  
- 
- – 392 –  (b) the property of that person has become vested in, or the control of the 
-property of that person has passed to, a trustee, 
-the trustee is liable to pay that amount to the Commissioner General. 
-(2) Notwithstanding anything contained in any other Act, an amount payable 
-to the Commissioner General by a trustee under this section has priority over all 
-other debts (other than debts payable to the Commissioner General), whether 
-preferential, secured or unsecured. 
-(3) Where a trustee, being the trustee of the estate of a bankrupt or the 
-liquidator of a company that is being wound up, is liable to pay an amount to the 
-Commissioner General under this section, Subsection (2) does not operate so as to 
-make that amount payable in priority to any costs, charges or expenses of the administration of the estate or of the winding-up of the company (including costs of a creditor or other person upon whose petition the sequestration order or the winding-up order, if any, was made and remunera tion of the trustee) that are lawfully 
-payable out of the assets of the estate or of the company except where, in the case of 
-the winding-up of a company, any creditor is entitled to payment of a debt by the liquidator in priority to all or any of th ose costs, charges and expenses and has not 
-waived that priority. 
-311L. PERSONS DISCHARGED FROM LIABILITY IN RESPECT OF 
-DEDUCTIONS. 
-Where a person has made a deduction from a dividend, being a deduction 
-made, or purporting to have been made, under Section 311C, the person is, by force of 
-this section, discharged from all liability to pay or account for the deduction to any 
-person other than the Commissioner General. 
-311M. PAYMENTS TO AND FROM GENERAL REVENUE. 
-(1) All moneys received by the Commissioner General under this Division shall 
-be paid into the General Revenue of Papua New Guinea. 
-(2) An amount that the Commissioner General is liable to pay under this 
-Division is payable out of the General Revenue of Papua New Guinea, which, is to the necessary extent, appropriated accordingly. 
-311N. TIME FOR PROSECUTIONS. 
-A prosecution for an offence against any provision of this Division may be 
-commenced at any time. 
-311O. JOINDER OF CHARGES UNDER THIS DIVISION. 
-(1) Charges against the same person for any number of offences against this 
-Division may be joined in one complaint if those charges are founded on the same 
-facts or form, or are part of, a series of o ffences of the same or a similar character. 
-Income Tax 1959  s. 312A.
- 
- – 393 –  (2) Where more than one charge is included in the same complaint in 
-pursuance of Subsection (1), particulars of each offence charged shall be set out in a separate paragraph. 
-(3) All charges so joined shall be tried together unless the court deems it just 
-that any charge should be tried separate ly and makes an order to that effect. 
-(4) If a person is found guilty of more than one offence, the court may, if it 
-thinks fit, inflict one penalty in respect of  all offences of which he has been found 
-guilty, but that penalty shall not exceed the sum of the maximum penalties that could be inflicted if penalties were imposed for each offence separately. 
-Division 5. 
-Collection of Prescribed Product (Withholding) Tax. 
-312A. OBJECT OF DIVISION 5. 
-The object of this Division is to facilitate the collection of Prescribed Product 
-(Withholding) Tax, and this Division shall be construed and administered 
-accordingly. 
-312B. INTERPRETATION. 
-In this Division unless the contrary appears– 
-“authorized dealer”  includes any person authorized by the law of Papua 
-New Guinea to acquire or act as central marketing agent in respect of 
-any prescribed product; 
-“gross income”  means the total consideration paid or payable by an 
-authorized dealer for a prescribed product; 
-“person”  includes a company and a trust estate; 
-“prescribed product”  means any product prescribed for the purposes of Part 
-III.12A. 
-312C. DEDUCTION FROM GROSS INCOME. 
-(1) A person who is an authorized dealer shall before or at the time when gross 
-income or consideration is paid to the vendor of a prescribed product, make a deduction from the gross income of an amount as prescribed. 
-(2) A person, other than the State, who does not make a deduction of 
-Prescribed Product (Withholding) Tax as required by this section is guilty of an offence. 
-Penalty: 
-344A fine of not less than K500.00 and not exceeding K5,000.00. 
-                                         
-344 Section 312C Subsection (2) amended by No. 22 of 2004, s. 77.  
-s. 312D.  Income Tax 1959  
- 
- – 394 –  312D. EXEMPTIONS AND VARIATIONS. 
-The Commissioner General may, for the purpose of meeting the special 
-circumstances of a case or of the cases included in a class of cases, by notice in writing to a person– 
-(a) exempt that person from an obligation imposed on him by Section 312C; 
-or 
-(b) vary the amount to be deducted unde r that section by that person from 
-the gross income from sale of a particular prescribed product. 
-312E. DEDUCTIONS TO BE FO RWARDED TO THE COMMISSIONER 
-GENERAL. 
-(1) Where a person has made a deduction of Prescribed Product (Withholding) 
-Tax and that deduction was made, or purports to have been made, under Section 
-312C, that person shall– 
-(a) within 21 days after the end of the month in which the deduction was 
-made, pay to the Commissioner Ge neral an amount equal to the 
-deduction; and 
-(b) subject to Subsection (2), before the expiration of two months after the 
-end of the financial year in which the deduction was made, furnish to the Commissioner General a statement with respect to the deduction, in 
-a form authorized by the Commissioner General, signed by or on behalf 
-of the person who made the deduction. 
-(2) The Commissioner General may by written notice– 
-(a) allow further time for the furnishing of; or 
-(b) waive the requirement to furnish, 
-a statement under Subsection (1)(b). 
-(3) A person, other than the State, who fails to comply with Subsection (1)(a) is 
-guilty of an offence. 
-Penalty: 
-345A fine not exceeding K500.00 and not exceeding K5,000.00 or 
-imprisonment for a period not exceeding six months. 
-(4) A person, other than the State, who fails to comply with Subsection (1)(b) is 
-guilty of an offence. 
-Penalty: 346A fine of not less than K500.00 and not exceeding K5,000.00. 
-(5) Where an amount payable to the Commissioner General by a person under 
-this section remains unpaid after the expiration of the period within which, by this 
-section, it is required to be paid– 
-                                         
-345 Section 312E Subsection (3) amended by No. 22 of 2004, s. 78.  
-346 Section 312E Subsection (4) amended by No. 22 of 2004, s. 78.  
-Income Tax 1959  s. 312F.
- 
- – 395 –  (a) that amount continues to be payable by that person to the 
-Commissioner General; and 
-(b) an additional amount is, in addition  to any other penalty to which that 
-person may be liable, payable by that person to the Commissioner 
-General at the rate of 20% per annum on the amount unpaid, computed 
-from the expiration of that period. 
-(6) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit any additional amount pay able under Subsection (5) or any part of 
-such an additional amount. 
-312F. LIABILITY OF PERSON WHO FAILS TO MAKE DEDUCTIONS, ETC. 
-(1) Where a person has failed to ma ke a deduction of Prescribed Product 
-(Withholding) Tax in accordance with Section 312C, that person is liable, in addition 
-to any other penalty to which he may be liable, to pay the Commissioner General– 
-(a) an amount equal to any unpaid Prescribed Product (Withholding) Tax 
-payable in respect of that gross income; and 
-(b) an amount equal to any unpaid additional tax payable under Section 
-185D(3) in respect of that Prescribed Product (Withholding) Tax. 
-(2) Where a person has paid to the Commissioner General an amount payable 
-by virtue of Subsection (1)(a), that pers on may recover an amount from the person 
-liable to pay the Prescribed Product (Withho lding) Tax to which that first-mentioned 
-amount relates. 
-(3) Where an amount payable under Su bsection (1) has been paid to the 
-Commissioner General, the person liable to pay the Prescribed Product (Withholding) 
-Tax to which the amount relates is entitled to a credit equal to that amount. 
-(4) Where a person has paid to the Commissioner General an amount payable 
-by virtue of Subsection (1)(b) and the additi onal tax or part of the additional tax to 
-which the amount relates is remitted by the Commissioner General under Section 
-185D(4)– 
-(a) any credit under Subsection (3) that relates to the amount shall be 
-reduced by an amount equal to the additional tax that is remitted; and 
-(b) the Commissioner General shall pay to the person who paid the amount 
-to the Commissioner General an amount  equal to the additional tax that 
-is remitted. 
-312G. RECOVERY OF AMOUNTS BY COMMISSIONER GENERAL. 
-(1) An amount payable to the Commission er General under this Division by a 
-person is a debt due to the State and payable to the Commissioner General and– 
-(a) that amount may be sued for and recovered in a court of competent 
-jurisdiction by the Commissioner General suing in his official name; or 
-s. 312H.  Income Tax 1959  
- 
- – 396 –  (b) a court before which proceedings are taken against that person for an 
-offence against this Division may order that person to pay that amount to the Commissioner General. 
-(2) The provisions of Section 333 apply in proceedings for the recovery of an 
-amount payable to the Commissioner General under this Division in the same way as 
-those provisions apply in proceedings for the recovery of a pecuniary penalty under 
-this Act. 
-(3) The provisions of Section 339 apply to an order for the payment of a sum of 
-money to the Commissioner General made under Subsection (1)(b) in the same way 
-as they apply to an order for the payment of a sum of money to the Commissioner 
-General made under Part VII. 
-312H. CREDITS IN RESPECT OF DEDUCTIONS FROM GROSS INCOME. 
-A person who is liable, under Section 185C to pay Prescribed Product 
-(Withholding) Tax on gross income from which a deduction has been made, or 
-purports to have been made, under Section 312C is entitled to a credit– 
-(a) where the whole of the deduction has been borne by that person–of an 
-amount equal to the deduction; or 
-(b) where part only of the deduction has been borne by that person–of an 
-amount equal to that part. 
-Division 5A. 
-Collection of Interest (Withholding) Tax. 
-312AA. OBJECT OF DIVISION 5A. 
-The object of this Division is to facilitate the collection of Interest 
-(Withholding) Tax levied under Section 186 and this Division shall be construed and 
-administered accordingly. 
-312AB. INTERPRETATION. 
-In this Division unless the contrary intention appears– 
-“financial institution”  shall have the meaning assigned to it in Section 
-35(1); 
-“person”  includes a company, a trust and a financial institution. 
-312AC. DEDUCTION FROM GROSS INCOME. 
-(1) Every person shall before crediting or paying interest to any resident 
-person make a deduction from the gross interest income of an amount as prescribed. 
-(2) Every person shall at the time when interest is credited to the account of or 
-paid to any non resident person make a deduction from the gross interest income of 
-an amount as prescribed. 
-Income Tax 1959  s. 312AD.
- 
- – 397 –  (3) A person, who does not make a deduct ion of Interest (Withholding) Tax as 
-required by this section is guilty of an offence. 
-Penalty: 347A fine of not less than K500.00 and not exceeding K5,000.00. 
-312AD. EXEMPTIONS AND VARIATIONS. 
-The Commissioner General may, for the purpose of meeting the special 
-circumstances of a case or of the cases included in a class of cases, by notice in 
-writing to a person– 
-(a) exempt that person from an obligation imposed on him by Section 
-312AC; or 
-(b) vary the amount to be deducted unde r that section by that person from 
-the gross interest income. 
-312AE. DEDUCTIONS TO BE FORWARDED TO THE COMMISSIONER 
-GENERAL. 
-(1) Where a person has made a deduction of Interest (Withholding) Tax and 
-that deduction was made, or purports to have been made, under Section 312AC, that 
-person shall– 
-(a) within 21 days after the end of the month in which the deduction was 
-made– 
-(i) pay to the Commissioner General an amount equal to the 
-deduction; and 
-(ii) furnish to the Commissioner General a remittance advice in the 
-form authorized by the Commissioner General and signed by or on behalf of the person who made the deduction; and 
-(b) subject to Subsection (2), before the expiration of two months after the 
-end of the financial year in which the deduction was made, furnish to the Commissioner General a statement with respect to the deduction, in 
-a form authorized by the Commissioner General, signed by or on behalf 
-of the person who made the deduction. 
-(2) The Commissioner General may by written notice– 
-(a) allow further time for the furnishing of; or 
-(b) waive the requirement to furnish, 
-a statement under Subsection (1)(b). 
-(3) A person, who fails to comply with Subs ection (1)(a) is guilty of an offence. 
-Penalty: 
-348A fine of not less than K500.00 and not exceeding K5,000.00 or 
-imprisonment for a period not exceeding six months. 
-                                         
-347 Section 312AC Subsection (3) amended by No. 22 of 2004, s. 79.  
-348 Section 312AE Subsection (3) amended by No. 22 of 2004, s. 80.  
-s. 312AF.  Income Tax 1959  
- 
- – 398 –  (4) A person, who fails to comply with Subs ection (1)(b) is guilty of an offence. 
-Penalty: 349A fine of not less than K500.00 and not exceeding K5,000.00. 
-(5) Where an amount payable to the Commissioner General by a person under 
-this section remains unpaid after the expirati on of the period within which, by this 
-section, it is required to be paid– 
-(a) that amount continues to be payable by that person to the 
-Commissioner General; and 
-(b) an additional amount is, in addition  to any other penalty to which that 
-person may be liable, payable to the Commissioner General at the rate 
-of 20% per annum on the amount unpai d, computed from the expiration 
-of that period. 
-(6) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit any additional amount pay able under Subsection (5) or any part of 
-such an additional amount. 
-312AF. LIABILITY OF PERSON FAILING TO MAKE DEDUCTION. 
-350(1) Where a person has failed to make a deduction of Interest (Withholding) 
-Tax in accordance with Section 312AC, that person is liable, in addition to any other 
-penalty to which he may be liable, to pay to the Commissioner General an amount equal to any unpaid Interest (Withholding) Tax payable in respect of gross interest income. 
-(2) Where a person has paid to the Commissioner General an amount payable 
-by virtue of Subsection (1), that person may recover an amount from the person liable 
-to pay the Interest (Withholding) Tax to wh ich that first-mentioned amount relates. 
-312AG. RECOVERY OF AMOUNTS BY COMMISSIONER GENERAL. 
-(1) An amount payable to the Commissioner General under Division 5A by a 
-person is a debt to the State and payable to the Commissioner General and– 
-(a) that amount may be sued for and recovered in a court of competent 
-jurisdiction by the Commissioner General suing in his official name; and 
-(b) a court before which proceedings are taken against that person for an 
-offence against this Division may order that person to pay that amount 
-to the Commissioner General. 
-(2) The provisions of Section 333 apply in proceedings for the recovery of an 
-amount payable to the Commissioner General under this Division in the same way as 
-those provisions apply in proceedings for the recovery of a pecuniary penalty under 
-this Act. 
-                                         
-349 Section 312AE Subsection (4) amended by No. 22 of 2004, s. 80.  
-350 Section 312AF amended by Income Tax (Budget Provisions 2000) Act  1999 (No 19 of 1999), s10.  
-Income Tax 1959  s. 312AG.
- 
- – 399 –  (3) The provisions of Section 339 apply to an order for the payment of a sum of 
-money to the Commissioner General made under Subsection (1)(b) in the same way as they apply to an order for the payment of a sum of money to the Commissioner General made under Part VII. 
-s. 312.  Income Tax 1959  
- 
- – 400 –  PART VII. – PENAL PROVISI ONS AND PROSECUTIONS. 
-312. TAXATION PROSECUTION. 
-In this Part, “taxation prosecution”  means a proceeding instituted in the 
-name of the Commissioner General, in pursuance of Section 323, for the recovery of a 
-pecuniary penalty under this Act. 
-313. FAILURE TO FURNISH RETURNS OR INFORMATION, ETC. 
-(1) A person who fails duly to furnish an y return or information or comply with 
-any requirement of the Commissioner General as and when required by this Act or 
-the regulations or by the Commissioner General is guilty of an offence. 
-Penalty: 351A fine of not less than K500.00 and not exceeding K5,000.00 plus 
-K50.00 for each day during which the failure continues. 
-(2) A prosecution for an offence against this section may be commenced at any 
-time. 
-314. REFUSAL TO GIVE EVIDENCE. 
-A person who refuses or neglects duly to attend and give evidence when 
-required by the Commissioner General or an officer duly authorized by him, or truly 
-and fully to answer any questions put to him by, or to produce any book or paper 
-required of him by, the Commissioner General or any such officer, is, unless just cause or excuse for the refusal or neglect is shown by him, guilty of an offence. 
-Penalty: 
-352A fine of not less than K500.00 and not exceeding K5,000.00 plus 
-K50.00 for each day during which th e refusal or neglect continues. 
-315. ORDER TO COMPLY WITH REQUIREMENT. 
-(1) Upon the conviction of a person for an offence against Section 313 or 314 or 
-a Group Employer against Section 299(9) or Section 284, as the case may be, the 
-court may order him within a time specified in the order to do the act that he has 
-failed or refused or neglected to do, and a person who does not duly comply with such 
-an order is guilty of an offence. 
-Penalty: 353A fine of not less than K500.00 and not exceeding K5,000.00 plus 
-K50.00 for each day during which the failure, refusal or neglect 
-continues. 
-(2) An order under this section may be made orally by the court to the 
-defendant, or may be served in the manner prescribed. 
-                                         
-351 Section 313 Subsection (1) amended by No. 22 of 2004, s. 81.  
-352 Section 314 Amended by No. 22 of 2004, s. 82.  
-353 Section 315 Subsection (1) amended by No. 22 of 2004, s. 83.  
-Income Tax 1959  s. 316.
- 
- – 401 –  316. ADDITIONAL TAX IN CERTAIN CASES. 
-(1) Notwithstanding anything contained in  Section 313, 314 or 315, a taxpayer 
-who fails duly to furnish as and when required by this Act or the regulations, or by the Commissioner General, a return or any information in relation to a matter affecting either his liability to tax or the amount of the tax, is liable to pay as 
-additional tax or penalty an amount equal to the tax assessable to him or the amount 
-of K100.00 for each complete calendar month or part of a month calculated in respect 
-of the period commencing on the last day that return or information was due to be 
-furnished and ending on the day on which that return or information is furnished, 
-whichever is the greater. 
-(2) A taxpayer who– (a) omits from his return any assessable income; or 
-(b) fails to disclose income derived by way of salary or wages for the 
-purposes of Section 46C; or 
-(c) includes in his return as a deductio n for expenditure incurred by him an 
-amount in excess of the expenditure actually incurred by him; or 
-(d) makes an application for a rebate under Section 214 which includes a 
-deduction for expenditure incurred by him in excess of the expenditure 
-actually incurred by him; or 
-(da) is assessed under the provisions of  Division III.15, dealing with the 
-determination of the source of certain income; or 
-(db) is assessed under the provisions of Section 361, dealing with contracts 
-or arrangements to evade tax; or 
-(dc) is assessed under any other provision of this Act which requires the 
-Commissioner General to form an opinion or determine a taxable 
-income other than that declared, 
-is liable to pay as additional tax or penalty either– 
-(e) an amount equal to double the difference between the tax or salary or 
-wages tax properly payable by him and the tax or salary or wages tax 
-that would be payable if it were assessed or made subject to rebate on 
-the basis of the return or application for rebate furnished by him, or the 
-disclosure of income made by him; or 
-(f) the amount of K100.00 for each complete calendar month or part of a 
-calendar month, calculated in respect of the period commencing on the last day allowed for furnishing the return or application for rebate, as 
-the case may be, and ending on the day on which the assessment or 
-notice in respect of the omitted income, excessive deduction or rebate is 
-made, 
-whichever is the greater. 
-s. 317.  Income Tax 1959  
- 
- – 402 –  (3) The Commissioner General may in an y case, for reasons that he thinks 
-sufficient, and either before or after ma king an assessment or notice, remit the 
-additional tax or penalty or any part of that tax or penalty. 
-(4) If in any case in which a taxpayer is liable to pay additional tax or penalty 
-under this section a taxation prosecution is instituted in respect of the same subject 
-matter, the penalty awarded by such prosecution will reduce any additional tax or 
-penalty otherwise determined by this section. 
-317. FALSE RETURNS OR STATEMENTS. 
-(1) A person who makes or delivers a return that is false in any particular, or 
-makes a false answer whether orally or in writing to a question duly put to him by 
-the Commissioner General or an officer duly authorized by him, is guilty of an offence. 
-Penalty: 
-354A fine of not less than K1,000.00 and not exceeding K50,000.00 
-and, in addition, the court may order the person to pay to the 
-Commissioner General a sum not exceeding double the amount of 
-income tax or dividend (withholding) tax that would have been 
-avoided if the return or answer had been accepted as correct. 
-(2) In a prosecution for an offence under this section of a person who has not 
-previously been convicted of an offence ag ainst this Act, it is a defence if the 
-defendant proves– 
-(a) that the return or answer to which the prosecution relates was prepared 
-or made by him personally; and 
-(b) that the false return or false answer was made through ignorance or 
-inadvertence. 
-(3) A prosecution for an offence against this section may be commenced at any 
-time. 
-318. FAILURE TO SIGN OR FALSE CERTIFICATE. 
-(1) A person required by this Act to sign an agent’s certificate who fails to do so 
-or who signs an agent’s certificate that is  false in any particular is guilty of an 
-offence. 
-Penalty: 355Not less than K1,0000.00 an d not exceeding K50,000.00. 
-(2) A prosecution for an offence against this section may be commenced at any 
-time within six years after the commission of the offence. 
-                                         
-354 Section 317 Subsection (1) amended by No. 22 of 2004, s. 84.  
-355 Section 318 Subsection (1) amended by No. 22 of 2004, s. 85.  
-Income Tax 1959  s. 319.
- 
- – 403 –  319. FALSE DECLARATIONS. 
-A person who, in a declaration made under, or authorized or prescribed by, 
-this Act or the regulations, knowingly and wilfully declares to any matter or thing 
-that is  fal se, s hall be deemed to be gu ilty of wilfu l and c or r upt per ju r y, and, u pon conviction, is liable to imprisonment for a period not exceeding four years. 
-320. UNDERSTATING INCOME. 
-(1) A person who, or a company on whose behalf the public officer, or a 
-director, servant or agent of the company, in any return knowingly and wilfully 
-understates the amount of any income or makes a misstatement affecting the 
-liability of any person to income tax or dividend (withholding) tax or the amount of 
-income tax or dividend (withholding) tax is guilty or an offence. 
-Penalty: 
-356A fine not less than K1,000.00 and not exceeding K50,000.00 and, 
-in addition, the court may order the person to pay to the 
-Commissioner General a sum not exceeding double the amount of 
-income tax or dividend (withholding) tax that would have been 
-avoided if the statement in the return had been accepted as correct. 
-(2) A prosecution for an offence against this section may be commenced at any 
-time within six years after the commission of the offence. 
-321. FRAUDULENT AVOIDANCE OF TAX. 
-(1) A person who, or a company on whose behalf the public officer, or a 
-director, servant or agent of the company, by any wilful act, default or neglect, or by 
-any fraud, art or contrivance whatever, avoids or attempts to avoid assessment or 
-taxation (which includes salary or wages tax) is guilty of an offence. 
-Penalty: 357A fine of not less than K1,000.00 and not exceeding K50,000.00 
-and, in addition, the court may order the person to pay to the 
-Commissioner General a sum not exceeding double the amount of tax 
-or salary or wages tax that has been avoided or attempted to be 
-avoided and imprisonment for a term not exceeding five years. 
-(2) A prosecution for an offence against this section may be commenced at any 
-time within six years after the commission of the offence. 
-322. OBSTRUCTING OFFICERS. 
-A person who obstructs or hinders an officer acting in the discharge of his duty 
-under this Act or the regulations is guilty of an offence. 
-Penalty: 358A fine of not less than K500.00 and not exceeding K5,000.00. 
-                                         
-356 Section 320 Subsection (1) amended by No. 22 of 2004, s. 86.  
-357 Section 321 Subsection (1) amended by No. 22 of 2004, s. 87.  
-358 Section 322 Amended by No. 22 of 2004, s. 88.  
-s. 323.  Income Tax 1959  
- 
- – 404 –  323. TAXATION PROSECUTIONS. 
-(1) A proceeding for the recovery of a pecuniary penalty under this Act may be 
-instituted in the name of the Commissioner General by action in the National Court. 
-(2) Where the penalty sought to be reco vered does not exceed K1,000.00, or the 
-excess is abandoned, the proceeding may be instituted in the name of the 
-Commissioner General by information in a court of summary jurisdiction. 
-324. DEFENDANT TO HAVE RIGHT OF TRIAL IN NATIONAL COURT. 
-In a taxation prosecution instituted in  a court of summary jurisdiction, where 
-the penalty exceeds K400.00 and the excess is not abandoned, the defendant within 
-seven days after service of process may elect in manner prescribed to have the case 
-tried in the National Court, and, upon the defendant so electing, the prosecution 
-shall stand removed to the National Court and shall be conducted as if it had been 
-originally instituted in the National Court. 
-325. MODE OF TRIAL. 
-In a taxation prosecution in the National Court, the case shall be tried and the 
-penalty, if any, adjudged by a judge of the Court. 
-326. APPEAL. 
-In a taxation prosecution in a court of  summary jurisdiction, an appeal lies 
-from a conviction or order of dismissal to such court and in such manner as is 
-provided by the law of Papua New Guinea for appeals from convictions or orders of 
-dismissal. 
-327. PROSECUTION IN ACCORDANCE WITH PRACTICE RULES. 
-A taxation prosecution in the National  Court may be commenced, prosecuted 
-and proceeded with in accordance with any rules of practice established by the Court 
-for Crown suits in revenue matters or in accordance with the usual practice and 
-procedure of the Court in civil cases or in accordance with the directions of the Court 
-or a judge. 
-328. INFORMATION, ETC., TO BE VALID IF IN WORDS OF ACT. 
-All informations, summonses, convictions and warrants shall suffice if the 
-offence is set forth as nearly as may be in the words of this Act. 
-329. NO OBJECTION FOR INFORMALITY. 
-(1) An objection shall not be taken or allowed to any information or summons 
-for any alleged defect in the information or summons in substance or in form or for any variance between the information or summons and the evidence adduced at the hearing in support of the information or summons, and the court shall at all times 
-Income Tax 1959  s. 330.
- 
- – 405 –  make any amendment necessary to determine the real question in dispute or which 
-may appear desirable. 
-(2) If any such defect or variance appe ars to the court to be such that the 
-defendant has been deceived or misled, it is lawful for the court, upon such terms as it thinks just, to adjourn the hear ing of the case to a future day. 
-330. CONVICTION NOT TO BE QUASHED. 
-A conviction, warrant of commitment or other proceeding, matter or thing 
-done or transacted in relation to the execution or carrying out of any taxation act 
-shall not be held void, quashed or set aside by reason of any defect or want of form, 
-and a party is not entitled to be discharged out of custody on account of that defect. 
-331. PLACE WHERE OFFENCE COMMITTED. 
-Any of the following offences, namely:– 
-(a) failure duly to furnish any return or information; 
-(b) making or delivering a return that is false in any particular, or making 
-a false answer; 
-(c) failure to comply with any requirement, 
-shall be deemed to have been committed– 
-(d) at the place where the return or information was furnished, or should, 
-in accordance with this Act, the regulations or a requirement of the 
-Commissioner General, have been furnished, or where the answer was made, or where the requirement should have been complied with; or 
-(e) at the usual or last known place of business or abode of the defendant, 
-and may be charged as having been committed at either of those places. 
-332. PROTECTION TO WITNESSES. 
-A witness on behalf of the Commissioner General in a taxation prosecution 
-shall not be compelled to disclose the fact that he received any information or the 
-nature of the information or the name of the person who gave the information, and 
-an officer appearing as a witness shall not be compelled to produce any reports made or received by him confidentially in his o fficial capacity or containing confidential 
-information. 
-333. AVERMENT OF PROSECUTOR SUFFICIENT. 
-(1) In a taxation prosecution, an aver ment of the prosecutor or plaintiff 
-contained in the information, complaint, declaration or claim is evidence of the 
-matter averred. 
-(2) This section applies to any matter so averred although– 
-s. 334.  Income Tax 1959  
- 
- – 406 –  (a) evidence in support or rebuttal of the matter averred or of any other 
-matter is given; or 
-(b) the matter averred is a mixed question  of law and fact, but in that case 
-the averment is evidence of the fact only. 
-(3) Any evidence given in support or rebuttal of a matter so averred shall be 
-considered on its merits, and the credibility and probative value of that evidence shall be neither increased nor diminished by reason of this section. 
-(4) This section does not apply to– (a) an averment of the intent of the defendant; or 
-(b) proceedings for an indictable offence or an offence directly punishable by 
-imprisonment. 
-(5) This section does not lessen or affect any onus of proof otherwise falling on 
-the defendant. 
-334. EVIDENCE OF AUTHORITY TO INSTITUTE PROCEEDINGS. 
-(1) Where a taxation prosecution has been instituted by an officer in the name 
-of the Commissioner General, the prosecution shall, unless the contrary is proved, be 
-deemed to have been instituted by the authority of the Commissioner General. 
-(2) The production of a telegram purp orting to have been sent by the 
-Commissioner General and purporting to authorize an officer to institute a taxation 
-prosecution is sufficient evidence of the authority of the officer to institute the 
-prosecution in the name of the Commissioner General. 
-335. APPEARANCE BY COMMISSIONER GENERAL. 
-(1) In an action, prosecution or other pr oceeding in any court by or against the 
-Commissioner General, he may appear either personally or by a barrister or solicitor, or by an officer in the Public Service. 
-(2) The appearance of such an officer and his statement that he appears by 
-authority of the Commissioner General are sufficient evidence of that authority. 
-336. MINIMUM PENALTIES. 
-(1) Subject to Subsection (2), a minimum penalty imposed by this Act is not 
-liable to reduction under any power of mitigation that would, but for this section, be 
-possessed by the court. 
-(2) Where, in proceedings to prosecute a person for an offence against this Act– (a) the Act specifies that an amount in excess of K50.00 shall be the 
-minimum penalty in relation to that offence; and 
-(b) prior to the matter being heard by a court, an application is made in 
-writing by or on behalf of the person specifying that, pursuant to this 
-Income Tax 1959  s. 337.
- 
- – 407 –  section, a penalty of an amount less than the minimum penalty should 
-be imposed in relation to that prosecution for the offence; and 
-(c) the court determines that exceptional circumstances apply which justify 
-the imposition of a lesser penalty, 
-the court may impose a penalty of an amount not less than K50.00. 
-337. TREATMENT OF CONVICTED OFFENDERS. 
-(1) Where a pecuniary penalty is adjudged  to be paid by a convicted person, 
-the court shall– 
-(a) commit the offender to a correctional institution until the penalty is 
-paid; or 
-(b) release the offender upon his giving security for the payment of the 
-penalty; or 
-(c) exercise for the enforcement and recovery of the penalty any power of 
-distress or execution possessed by the court for the enforcement and 
-recovery of penalties or money adjudged to be paid in any other case. 
-(2) Where the court makes an order committing the offender to a correctional 
-institution under Subsection (1) the court may, at any time before the offender is imprisoned in pursuance of the order, allow the offender a specified time for payment 
-of’ the penalty or allow him to pay the pena lty by specified instalments and, in that 
-case– 
-(a) the order committing the offender to a correctional institution shall not 
-be executed unless the offender fails to pay the penalty within that time 
-or fails to pay any instalment at the time when it is payable, as the case 
-may be; and 
-(b) if the offender pays the penalty within that time or pays all the 
-instalments, as the case may be–the order committing the offender to a 
-correctional institution shall be deemed to have been discharged; and 
-(c) if the offender is imprisoned in pursuance of the order but, before being 
-so imprisoned, has paid part of the penalty–Section 338 shall apply in relation to him as if the amount of  the penalty were that part of the 
-penalty remaining unpaid immediately before his being so imprisoned. 
-338. RELEASE OF OFFENDERS. 
-(1) The officer-in-charge of a correctional institution to which a person has 
-been committed for non-payment of a pena lty under this Act shall discharge him– 
-(a) on payment to the officer-in-charge of the penalty adjudged; or 
-(b) on a certificate by the Commissioner General or an Assistant 
-Commissioner that the penalty has been paid or released; or 
-s. 339.  Income Tax 1959  
- 
- – 408 –  (c) if the penalty adjudged to be paid is not paid or released–according to 
-the following table:– 
-Amount of Penalty  Period after 
-commencement of 
-imprisonment on the 
-expiration of which 
-defendant is to be 
-discharged  
-Not more than K50.00 7 days. 
-More than K50.00 and not more 
-than K100.00 14 days. 
-More than K100.00 and not more 
-than K200.00 1 month. 
-More than K200.00 and not more 
-than K400.00 2 months. 
-More than K400.00 and not more 
-than K500.00 3 months. 
-More than K500.00 and not more 
-than K1,000.00 6 months. 
-More than K1,000.00 1 year. 
- 
-(2) Where a person is committed to a co rrectional institution for non-payment 
-of more than one penalty– 
-(a) his imprisonment for the period specified in Subsection (1) in respect of 
-any one of those penalties does not relieve him from liability to 
-imprisonment for the period so specified in respect of the amount of any 
-other of’ those penalties; and 
-(b) the last-mentioned period of imprisonment commences at the expiration 
-of the first-mentioned period of imprisonment. 
-339. ENFORCEMENT OF ORDERS FOR PAYMENT. 
-(1) Where an order for the payment of a sum of money by a person to the 
-Commissioner General is made under this Part by a court of summary jurisdiction, a certificate of that order in the prescrib ed form and containing the prescribed 
-particulars (which certificate the clerk or other proper officer of the court is hereby 
-required to grant) may, in the prescribed manner and subject to the prescribed 
-conditions, be registered in any court having jurisdiction to entertain civil 
-proceedings to the amount of the order. 
-(2) From the date of registration the certificate is a record of the court in which 
-it is registered and has the same force and effect in all respects as a judgment of that 
-Income Tax 1959  s. 340.
- 
- – 409 –  court and, subject to the prescribed conditions, the like proceedings (including 
-proceedings in solvency) may be taken upon the certificate as if the order had been a judgment of that court in favour of the Commissioner General. 
-(3) The Commissioner General’s costs of registration of the certificate and 
-other proceedings under this section shall, subject to the prescribed conditions, be 
-deemed to be payable under the certificate. 
-340. COSTS. 
-In all taxation prosecutions the court may award costs against any party, and 
-the provisions of this Act relating to the re covery of penalties, except commitment to 
-gaol, extend to the recovery of any costs adjudged to be paid. 
-341. PENALTIES NOT TO RELIEVE FROM TAX. 
-The adjudgment or payment of a penalty under this Act does not relieve a 
-person from liability to assessment and payment of any income tax or dividend 
-(withholding) tax for which he would otherwise be liable. 
-s. 342.  Income Tax 1959  
- 
- – 410 –  PART VIII. – REGISTRATION OF TAX AGENTS. 
-342. DEFINITIONS. 
-In this Part, unless the contrary intention appears– 
-“application”  means an application to the Registrar in pursuance of this 
-Part; 
-“registered tax agent”  means a person or partnership who or which is 
-registered as a tax agent in pursuance of this Part; 
-“the Registrar”  means the Registrar of Tax Agents referred to in Section 343. 
-343. REGISTRAR OF TAX AGENTS. 
-For the purposes of this Part, there shall be a Registrar of Tax Agents. 
-344. REGISTRAR NOT TO BE SUED. 
-An action or suit shall not be brought or  maintained against a person who is or 
-has been the Registrar of Tax Agents fo r any non-feasance or misfeasance in 
-connection with his duties. 
-345. SUMMONING OF WITNESSES, ETC. 
-The Registrar has such powers as are prescribed with respect to the taking of 
-evidence, the administration of oaths or affirmations, the summoning of witnesses 
-and the production of documents. 
-346. REGISTRATION OF TAX AGENTS. 
-(1) A person or partnership desiring to be registered as a tax agent of a certain 
-class may make application to the Registrar fo r registration as an agent of that class. 
-(2) An application under this section shall be accompanied by a lodgment fee 
-of– 
-(a) where the applicant is an individual–K50.00; and 
-(b) where the applicant is a partnership or company–K100.00, 
-which the Registrar shall pay to the Commissioner General. 
-(3) If the applicant satisfies the Registrar that– 
-(a) in the case of an individual–the applicant; or 
-(b) in the case of a partnership–a member of the partnership specified in 
-the application; or 
-(c) in the case of a company–a person, specified in the application, 
-employed by the company, 
-Income Tax 1959  s. 346.
- 
- – 411 –  is a fit and proper person to prepare income tax returns and transact business on 
-behalf of taxpayers of a kind permitted to be prepared or carried out by a person registered as a tax agent of a class in re spect of which the application is made and 
-that– 
-(d) in the case of a partnership–every member of the partnership; or 
-(e) in the case of a company–every director, and every manager or other 
-administrative officer, of the company, 
-is over the age of 21 years at the date on  which the application is made, and is of 
-good fame, integrity and character, the Registrar shall register the applicant as a tax 
-agent of that class. 
-(3A) For the purposes of this Part the cl asses of tax agents and their respective 
-permitted functions are as follows:– 
-Class A-the preparation of tax returns 
-declaring income from salaries 
-and wages only, and the 
-transaction of business relating 
-to such returns. 
-Class B-the preparation of tax returns 
-(other than partnership, trust 
-and company returns) declaring income as for Class A 
-registration and investment 
-income, and the transaction of 
-business relating to such 
-returns. 
-Class C-the preparation of tax returns 
-(other than partnership, trust 
-and company returns) declaring 
-income as for Class B 
-registration and income from a 
-business, and the transaction of 
-business relating to such 
-returns. 
-Class D-the preparation of tax returns 
-declaring income as for Class C 
-registration and the preparation 
-of partnership or trust returns, 
-and the transaction of business 
-relating to such returns. 
-s. 346.  Income Tax 1959  
- 
- – 412 –  Class E-the preparation of tax returns of 
-any kind declaring income of any kind, and the transaction of business relating to such returns. 
- 
-(4) When a partnership or company is registered as a tax agent, the member or 
-person referred to in Subsection 3(b) or (c) shall be registered by the Registrar as a nominee of the tax agent for the purposes of this Part. 
-(5) A partnership or a company may, eith er in an application for registration 
-as a tax agent or, if it is already so registered, in an application made for the 
-purpose, request the Registrar to register as additional or substituted nominees of’ 
-the partnership or company for the purposes of this Part any other members of the 
-partnership or persons employed by the company, and shall pay, in respect of each 
-proposed nominee, a lodgment fee of K50. 00, which the Registrar shall pay to the 
-Commissioner General. 
-(6) If the Registrar is satisfied that a person in respect of whom a request is 
-made under Subsection (5) is a fit and proper person to prepare income tax returns and transact income tax business of a kind permitted to be prepared or carried out by 
-a person registered as a tax agent of a cl ass in respect of which the application is 
-made, he may register that person as an a dditional or substituted nominee of the tax 
-agent for the purposes of this Part. 
-(7) Every partnership that is registered  as a tax agent shall forthwith notify 
-the Registrar of any change in the cons titution of the partnership, and every 
-company that is registered as a tax agent shall forthwith notify the Registrar if any 
-person who is a nominee of the company for the purposes of this Part ceases to be 
-employed by the company or if a person becomes a director, or a manager or other 
-administrative officer, of the company. 
-Penalty: K100.00. 
-(8) A person shall cease to be a nominee of a partnership or company– 
-(a) in the case of a partnership–if he ceases to be a member of the 
-partnership; or 
-(b) in the case of a company–if he ceases to be employed by the company; or 
-(c) upon notification by the partnership or company to the Registrar that it 
-no longer desires that person to be its nominee; or 
-(d) if the Registrar serves upon the partnership or company a notice that in 
-his opinion that person is no longer a fit and proper person to be a nominee of the partnership or company, as the case may be. 
-(9) Where– 
-(a) an application under this section has not been granted or has been 
-withdrawn; or 
-Income Tax 1959  s. 347.
- 
- – 413 –  (b) the registration of a person or a partnership as a tax agent, or as the 
-nominee of a tax agent, has ceased, 
-in circumstances that, in the opinion of th e Registrar, justify the repayment of the 
-lodgment fee paid under Subsection (2) or (5), the Registrar shall notify the Commissioner General in writing accordin gly, and the Commissioner General shall 
-repay the lodgment fee. 
-347. ANNUAL NOTICE BY TAX AGENTS. 
-Where– 
-(a) the Registrar has registered a person as a tax agent; and 
-(b) that registration is in force on any first day of April after the 
-registration; and 
-(c) that person desires that the regi stration shall continue in force, 
-that person shall, within seven days after that first day of April, or within such 
-further time as the Registrar allows– 
-(d) notify the Registrar, in a form approved by the Registrar, that he 
-desires to continue to be registered; and 
-(e) furnish to the Registrar such particulars as are specified in the form; 
-and 
-(f) pay a renewal fee of– 
-(i) where the applicant is an individual–K10.00; and (ii) where the applicant is a partnership or company–K20.00. 
-348. CANCELLATION OF REGISTRATION OF TAX AGENTS. 
-(1) Registration as a tax agent remains in force until cancelled in accordance 
-with this Act. 
-(2) The Registrar may cancel the regi stration of a tax agent upon being 
-satisfied that– 
-(a) a return that has been prepared by or on behalf of the tax agent is false 
-in any material particular, unless the tax agent establishes to the 
-satisfaction of the Registrar that he  had no knowledge of the falsity or 
-that the falsity was due to his inadvertence; or 
-(b) the tax agent– 
-(i) has neglected the business of a principal; or 
-(ii) has been guilty of misconduct as a tax agent; or 
-(iia) has prepared a tax return of a type or transacted business of a 
-kind not permitted to be prepared or transacted by a tax agent of 
-a class in respect of which he is registered; or 
-s. 349.  Income Tax 1959  
- 
- – 414 –  (iii) is not a fit and proper person to remain registered; or 
-(c) in the case of a partnership or company–a nominee of the tax agent is 
-not a fit and proper person to be such a nominee, or that a person who has become a member of the partnership, or a director, or manager or other administrative officer, of the company is under the age of 21 years 
-or is not of good fame, integrity and character. 
-(3) The Registrar shall cancel the registration of a tax agent if the tax agent 
-fails to give notice, and furnish particular s, to the Registrar in accordance with 
-Subsection (2). 
-(4) The Registrar shall cancel the registra tion of an individual as a tax agent 
-upon his death, insolvency or his permanen tly ceasing to carry on business as a tax 
-agent. 
-(5) The Registrar shall cancel the registration of a tax agent that is a 
-partnership or a company– 
-(a) if there is no nominee registered in respect of the tax agent; or 
-(b) in the case of a company, if the company goes into liquidation or, in the 
-case of a partnership, if any partner is adjudicated insolvent; or 
-(c) if it permanently ceases to carry on business as a tax agent. 
-(6) Where the registration of a tax agent is cancelled, an appeal lies to the 
-National Court and the decision of the Na tional Court on the appeal is final and 
-conclusive. 
-(7) The regulations may prescribe the practice and procedure in connection 
-with appeals under Subsection (6) and may make provision for the suspension of the 
-cancellation during any period before the appeal is finally disposed of. 
-(8) If an individual who is registered as a tax agent is adjudicated insolvent or 
-permanently ceases to carry on business as a tax agent, he shall forthwith notify the 
-Registrar of that fact. 
-Penalty: 
-359A fine of not less than K500.00 and not exceeding K5,000.00 
-(9) A registered tax agent that is a partnership or a company shall forthwith 
-notify the Registrar of any event or matter specified in Subsection (5) that occurs in 
-relation to the partnership or company. 
-Penalty: 360A fine of not less than K500.00 and not exceeding K5,000.00. 
-349. UNREGISTERED TAX AGENTS NOT TO CHARGE FEES. 
-(1) A person, other than a person exempted under this section, shall not 
-demand or receive a fee for or in relation to the preparation of an income tax return or objection, or for or in relation to the transaction of any business on behalf of a 
-                                         
-359 Section 348 Subsection (8) amended by No. 22 of 2004, s. 89.  
-360 Section 348 Subsection (9) amended by No. 22 of 2004, s. 89.  
-Income Tax 1959  s. 350.
- 
- – 415 –  taxpayer in income tax matters, unless he is a registered tax agent of a class 
-permitted to prepare that return or objection or transact that business. 
-Penalty: 361A fine of not less than K500.00 and not exceeding K5,000.00. 
-(2) The Registrar may, in his discretion, exempt a person from the operation of 
-this section upon being satisfied that the total income derived by that person as a tax 
-agent during the period of 12 months immediately preceding the date of his 
-application for such an exem ption did not exceed K100.00. 
-(3) An exemption under this section may, in the discretion of the Registrar, be 
-renewed every 12 months, and lapses at the expiration of 12 months from the date of 
-the grant of the exemption or, if it ha s been renewed, of the last renewal. 
-(4) Subsection (1) does not apply to a solicitor or counsel acting in the course of 
-his profession in the preparation of an objection, in any litigation or in any 
-proceedings before the Review Tribunal, or so acting in an advisory capacity either in connection with the preparation of an income tax return or with any income tax 
-matter. 
-(5) A person is not entitled to sue for,  recover or set-off a fee that he is 
-prohibited by this section from demanding. 
-(6) A prosecution for an offence against this section may be commenced at any 
-time within six years after the commission of the offence. 
-350. NEGLIGENCE OF REGISTERED TAX AGENTS, ETC. 
-(1) If, through the negligence of a registered tax agent or of a person exempted 
-under Section 349, a taxpayer becomes liable to pay a fine or other penalty or any 
-additional tax, the registered tax agent, or the person, as the case may be, is liable to pay to the taxpayer the amount of that fine or other penalty or additional tax, and that amount may be sued for and recovered by the taxpayer in a court of competent jurisdiction. 
-(2) Nothing in this section exonerat es the taxpayer from his liability. 
-351. PREPARATION OF RETURNS, ETC., ON BEHALF OF REGISTERED 
-TAX AGENT. 
-(1) A registered tax agent or a person exempted under Section 349 shall not 
-allow any person, not being his employee, a registered tax agent or, in the case of a 
-partnership that is registered as a tax agent, a member of that partnership– 
-(a) to prepare on his behalf, either di rectly or indirectly, his own or any 
-other income tax return or objection; or 
-(b) to conduct on his behalf, either di rectly or indirectly, any business of 
-himself or any other person relating to any income tax return or income tax matter. 
-                                         
-361 Section 349 Subsection (1) amended by No. 22 of 2004, s. 90.  
-s. 352.  Income Tax 1959  
- 
- – 416 –  Penalty: 362A fine of not less than K500.00 and not exceeding K5,000.00. 
-(2) A partnership or company that is registered as a tax agent shall not allow 
-any person to do anything specified in Subsection 1(a) or (b) except under the supervision and control of a nominee of the partnership or company. 
-Penalty: 
-363A fine of not less than K500.00 and not exceeding K5,000.00. 
-(3) Nothing in this section shall be construed as prohibiting the employment 
-by a registered tax agent, or a person exempted under Section 349, or solicitor or counsel to act in the course of his profession in the preparation of any objection, in any litigation or in any proceedings before  the Review Tribunal, or in an advisory 
-capacity either in connection with the prep aration of any such return or the conduct 
-of any such business. 
-352. ADVERTISING, ETC., BY PERSONS OTHER THAN REGISTERED 
-TAX AGENTS. 
-A person, not being a registered tax agent or a person exempted under Section 
-349, shall not, directly or indirectly– 
-(a) describe himself as or represen t himself to be a tax agent; or 
-(b) advertise in any manner that income tax returns will be prepared by 
-him or that any other matter in connection with income tax will be attended to by him. 
-Penalty: 
-364A fine of not less than K500.00 and not exceeding K5,000.00. 
-353. OFFENCES BY PARTNERSHIPS. 
-Where, under a provision of this Part, an obligation is imposed on a 
-partnership to do, or refrain from doing, anything, every partner is, upon the failure 
-of the partnership to comply with the obligation, unless he proves that he had no 
-knowledge of the failure, guilty of an offenc e, and is liable to the penalty provided in 
-respect of the obligation but not more than one partner shall be punished for one offence. 
-                                         
-362 Section 351 Subsection (1) amended by No. 22 of 2004, s. 91.  
-363 Section 351 Subsection (2) amended by No. 22 of 2004, s. 91.  
-364 Section 352 Amended by No. 22 of 2004, s. 92.  
-Income Tax 1959  s. 354.
- 
- – 417 –  PART IX. – MISCELLANEOUS. 
-Division 1. 
-Public Officer of Company. 
-354. PUBLIC OFFICER OF COMPANY. 
-(1) A company carrying on business in Papua New Guinea, or deriving income 
-in Papua New Guinea, shall at all times, unless exempted by the Commissioner 
-General, be represented for the purposes of this Act by a public officer being a person 
-residing in Papua New Guinea and duly appointed by the company or by its duly 
-authorized agent or attorney. 
-(2) The following provisions apply with respect to every such company:– 
-(a) The company shall appoint a public officer within three months after 
-the company commences to carry on business or derive income in Papua 
-New Guinea, or, if the company is carrying on business or deriving 
-income in Papua New Guinea on the date of commencement of this Act, within three months after that date. 
-(b) The company shall keep the office of the public officer constantly filled. 
-(c) An appointment of a public officer shall be deemed not to have been 
-duly made until after notice of the appointment in writing, specifying 
-the name of the officer and an address for service upon him has been 
-given to the Commissioner General. 
-(d) If the company fails duly to appoint a public officer when and as often as 
-such an appointment becomes necessary, it is guilty of an offence 
-punishable upon conviction by a penalty not exceeding K20.00 for every 
-day during which the failure continues. 
-(e) Service of a document at the address for service, or on the public officer 
-of the company, is sufficient service upon the company for all the 
-purposes of this Act or the regulations, and, if at any time there is no 
-public officer, then service upon any person acting or appearing to act in 
-the business of the company is sufficient. 
-(f) The public officer is answerable for the doing of all such things as are 
-required to be done by the company under this Act or the regulations 
-and, in case of default, is liable to the same penalties. 
-(g)  E v e r y t h i n g  d o n e  b y  t h e  p u b l i c  o f f i c e r  t h a t  h e  i s  r e q u i r e d  t o  d o  i n  h i s  
-representative capacity shall be deemed to have been done by the company and the absence or non-appointment of a public officer does not excuse the company from the necessity of complying, or from any 
-penalty for failure to comply, with any of the provisions of this Act or 
-the regulations, but the company is liable to the provisions of this Act as if there were no requirement to appoint a public officer. 
-s. 354A.  Income Tax 1959  
- 
- – 418 –  (h) A notice given to or requisition made upon the public officer shall be 
-deemed to be given to or made upon the company. 
-(i) Any proceedings under this Act taken against the public officer shall be 
-deemed to have been taken against the company, and the company is 
-liable jointly with the public officer for any penalty imposed upon him. 
-(j) Notwithstanding anything contained in this section, and without in any 
-way limiting, altering or transferring the liability of the public officer of 
-a company, every notice, process or proceeding that, under this Act or 
-the regulations, may be given to, served upon or taken against the 
-company or its public officer may, if the Commissioner General thinks 
-fit, be given to, served upon or taken against any director, secretary or other officer of the company or any attorney or agent of the company and that director, secretary, office r, attorney or agent has the same 
-liability in respect of that notice, process or proceeding as the company 
-or public officer would have had if it  had been given to, served upon, or 
-taken against the company or public officer. 
-Division 2. 
-Exchange Control-Taxation Certificates. 
-354A. INTERPRETATION. 
-In this Division unless the contrary intention appears– 
-“Central Bank”  or “Bank”  means the Central Bank of Papua New Guinea; 
-“tax”  for the purposes of this Division includes income tax, additional taxes 
-imposed by Sections 65H, 265, 275F, 299G or 316, dividend 
-(withholding) tax, instalment deductions from salary or wages in 
-accordance with Part VI.2, salary or wages tax under Part III.2B or Part 
-VI.2A, and provisional tax imposed in accordance with Part VI.3A; 
-“tax clearance certificate”  or “certificate”  means a certificate issued 
-under Section 354C. 
-354B. APPLICATION FOR I SSUE OF CERTIFICATE. 
-(1) Where– (a) a person proposes to do an act or thing the doing of which, without the 
-authority of the Central Bank, is pr ohibited by regulations made under 
-Section 97 or saved under Section 105 of the Central Banking Act 2000 ; 
-and 
-(b) by virtue of Section 81(1)(a) of that Act, the Bank is not permitted to 
-grant that authority unless there is produced to the Bank, in respect of 
-that act or thing, a certificate issu ed under Section 354C, or the Bank 
-has, under Section 81(1)(b) of the Central Banking Act 2000 , refused to 
-Income Tax 1959  s. 354C.
- 
- – 419 –  grant that authority unless there is produced to the Bank such a 
-certificate, 
-the person may apply in writing to the Commissioner General for the issue of a tax 
-clearance certificate under Section 354C in respect of that act or thing. 
-354C. ISSUE OF CERTIFICATES. 
-(1) Where– 
-(a) application is made to the Commis sioner General under Section 354B 
-for the issue of a tax clearance certif icate in respect of an act or thing 
-proposed to be done by the applicant; and 
-(b) the Commissioner General is not authorized by Section 354D to refuse 
-to issue the certificate or, if he is so authorized, he is of the opinion that 
-it is not necessary, for the purpose of protecting the revenue of the State 
-to withhold the issue of the certificate, 
-then, subject to Subsection (2), the Commi ssioner General shall issue the certificate. 
-(2) The Commissioner General may, before issuing a certificate under 
-Subsection (1), require the applicant, or any other person or persons, to give to the 
-Commissioner General such undertaking or such undertakings in relation to the 
-proposed act or thing as the Commissioner General considers necessary for the purpose of protecting the revenue of the State being an undertaking or undertakings which the Commissioner General is satisfied will be carried out. 
-(3) The Commissioner General may require any person who gives, or any 
-persons who give, an undertaking for the purposes of Subsection (2) to agree to pay to 
-the State in the event of a breach of the un dertaking such amount as is specified in 
-or is to be ascertained in accordance with, the undertaking, and, if a court is satisfied that a breach of the undertaking given for the purposes of Subsection (2) has 
-occurred, the court may order the person, or all or any of those persons, as the case 
-may be, to pay to the State as a debt due to the State such amount, not exceeding the amount so specified or to be ascertained, as the court determines to be appropriate 
-having regard to all relevant matters, incl uding the nature and extent of the breach, 
-the circumstances in which the breach took place and the nature and extent of any 
-benefit or advantage in relation to the appl ication or operation of this Act which will 
-be, or may reasonably be expected to be, received or obtained, or has been, or could reasonably have been expected to have been, received or obtained, by that person, by one or more of those persons, or by any other person, as a result or by virtue of the breach. 
-(4) A court may, for the purposes of Subsection (3), treat a person as a person 
-who will receive or obtain or has received or obtained, as a result or by virtue of a breach of an undertaking, a benefit or adva ntage in relation to the application or 
-operation of this Act, if the person has not become, or could not reasonably be 
-expected to have become, or will not become, or may not reasonably expected to 
-become liable to pay tax or the liability of the person to pay tax has been, or could 
-s. 354D.  Income Tax 1959  
- 
- – 420 –  reasonably be expected to have been, or will be, or may reasonably be expected to be 
-reduced, by reason that– 
-(a) the person has not, or could not reasonably be expected to have derived, 
-or will not, or may not reasonably be expected to, derive income that the person would have, or could reasonably be expected to have derived, or 
-will, or could reasonably be expected to, derive, if the breach had not 
-taken place; or 
-(b) the person has, or could reasonably be expected to have incurred, or 
-will, or may reasonably be expected to, incur, a loss or outgoing that the 
-person would not have, or could not reasonably be expected to have, 
-incurred, or will not, or may not reasonably be expected to, incur, if the breach had not taken place, 
-but this subsection shall not be taken as limiting the generality of Subsection (3). 
-(5) The Commissioner General may institute a proceeding in any court, being a 
-court having jurisdiction in proceedings for the recovery of debts up to an amount of 
-not less than the amount that could be recovered in that proceeding, for the recovery on behalf of the State of a debt referred to in Subsection (3). 
-354D. GROUNDS ON WHICH ISSUE OF CERTIFICATES MAY BE REFUSED. 
-(1) Where application is made to the Commissioner General, under Section 
-354B for the issue of a tax clearance certific ate in respect of an act or thing proposed 
-to be done by the applicant, the Commissioner General may refuse to issue the 
-certificate if the applicant does not satisf y the Commissioner General that the act or 
-thing will not, or may not reasonably be e xpected to, involve or assist in, or be 
-associated with, the avoidance or evasion, whether in Papua New Guinea or 
-elsewhere, of Papua New Guinea tax by th e applicant or by another person and, 
-without limiting the generality of the foregoing, does not satisfy the Commissioner 
-General that– 
-(a) a person (whether or not the applicant), either alone or in association 
-with another person and whether in Papua New Guinea or elsewhere, 
-as a result or by virtue of the doing of the proposed act or thing or of an 
-associated act or thing proposed to be done or done– 
-(i) will not, or may not reasonably be expected to, receive or obtain; 
-or 
-(ii) has not, or could not reasonably be expected to have, received or 
-obtained, 
-a benefit or advantage in relation to the application or 
-operation of this Act and the act or thing, or the associated act or thing– 
-(iii) would not be done, or could not reasonably be expected to be done 
-in the same form or in the same way; or 
-Income Tax 1959  s. 354E.
- 
- – 421 –  (iv) would not have been done, or could not reasonably have been 
-expected to have been done, or done in the same form or in the same way, 
-but for that benefit or advantage; and 
-(b) as a result or by virtue of the doing of the proposed act or thing or an 
-associated act or thing proposed to be done or done, an amount of Papua 
-New Guinea tax that will become, or may reasonably be expected to 
-become, or has become or could reason ably be expected to have become 
-payable will not be, or may not reasonably be expected to be, or has or 
-has not been, or could not reasonably be expected to have been, able to 
-be collected. 
-(2) A person may, for the purposes of Subsection (1), be treated as a person 
-who will receive or obtain or has received or obtained, as a result or by virtue of the doing of an act or thing, a benefit or ad vantage in relation to the application or 
-operation of this Act, if the person has not become, or could not reasonably be 
-expected to have become, or will not become, or may not reasonably be expected to become, liable to pay tax or the liability of the person to pay tax has been, or could reasonably be expected to have been, or will be, or may reasonably be expected to be, reduced, by reason that– 
-(a) the person has not, or could not reasonably be expected to have derived, 
-or will not, or may not reasonably be expected to, derive income that the person would have, or could reasonably be expected to, derive if the act or thing had not been, or were not, done; or 
-(b) the person has, or could reasonably be expected to have, incurred, or 
-will, or may reasonably be expected to, incur, a loss or outgoing that the 
-person would not have, or could not reasonably be expected to incur, if 
-that act or thing had not been, or were not, done, 
-but this subsection shall not be taken as limiting the generality of Subsection (1). 
-(3) For the purposes of this section– (a) the Commissioner General may have regard to arrangements, 
-understandings and practices not having legal force in the same manner 
-as if they had legal force; and 
-(b) the fact that an act or thing is, forms part of or relates to an ordinary 
-business or family dealing is irrelevant. 
-(4) Where the Commissioner General refuses to issue a tax clearance 
-certificate, he shall cause to be served on the applicant for the issue of the certificate 
-notice of the refusal. 
-354E. OBJECTIONS. 
-(1) Where an application is made under Section 354B for the issue of a tax 
-clearance certificate and the application is refused, the applicant may, within 60 days 
-s. 354F.  Income Tax 1959  
- 
- – 422 –  after service on him of notice of the refusal, post to or lodge with the Commissioner 
-General an objection in writing against the refusal stating fully and in detail the grounds on which he relies. 
-(2) The Commissioner General shall consider the objection and may either 
-disallow it or allow it. 
-(3) The Commissioner General shall cause to be served on the objector notice of 
-his decision. 
-(4) A person who is dissatisfied with the decision of the Commissioner General 
-on an objection by that person may, within 60 days after service on him of notice of 
-that decision, request the Commissioner General in writing to refer the decision to 
-the Review Tribunal for review. 
-354F. REFERENCES TO THE REVI EW TRIBUNALS AND APPEALS AND 
-REFERENCES TO COURTS. 
-(1) Where a person has, in accordance with Section 354E(4) requested the 
-Commissioner General to refer a decision to the Review Tribunal, the Commissioner 
-General shall, if the person’s request is accompanied by a fee of K20.00, refer the 
-decision to the Review Tribunal as soon as is practicable after receipt of the request. 
-(2) For the purposes of this section– 
-(a) reference to a Review Tribunal is a reference to the Review Tribunal 
-constituted by virtue of Part V; and 
-(b) the Review Tribunal has the same powers in relation to the decisions 
-and determinations of the Commissioner General as those contained 
-within Section 253(1). 
-(3) Upon a reference to a Review Tribunal– (a) the person who made the request is limited to the grounds stated in his 
-objection; and 
-(b) the burden of proving that the issue of a tax clearance certificate should 
-not have been refused lies on that person. 
-(4) Upon the request of the Commissioner General or the person who 
-requested the review, the Review Tribunal shall, when giving its decision, state in writing its findings of fact and its reasons in law for the decision. 
-(5) The Commissioner General or the person who requested a review by a 
-Review Tribunal may, within 30 days after the date of the decision, appeal to the 
-National Court from any decision of the Review Tribunal under this section which 
-involves a question of law. 
-(6) If a tax clearance certificate is issued as a result of a reference to a Review 
-Tribunal under Subsection (1) (whether or not there is an appeal or reference to the 
-National Court under Subsection  (5)), the fee paid in accordance with Subsection (1) 
-in respect of the reference to the Review Tribunal shall be refunded to the person who requested the review. 
-Income Tax 1959  s. 354G.
- 
- – 423 –  354G. COMMISSIONER GENERAL MAY OBTAIN INFORMATION OR 
-EVIDENCE. 
-For the purposes of this Division the powers of the Commissioner General, or 
-an officer authorized by him in that behalf to gain access to and obtain information and evidence are as contained in Sections 365 and 366. 
-354H. OFFENCES. 
-(1) A person who– 
-(a) fails or neglects to comply with a requirement of the Commissioner 
-General as and when required under Section 354G; or 
-(b) without just cause or excuse shown by him, refuses or neglects to attend 
-and answer questions when required by the Commissioner General or 
-an officer authorized by him, or to  answer truly and fully any question 
-put to him, or to produce a book, document or other paper required of 
-him, by the Commissioner General or any such officer; or 
-(c) makes in, or in connection with, an application under Section 354B, a 
-statement that is false or misleading in a material particular, or makes 
-a false or misleading answer whether or ally or in writing, to a question 
-put to him by the Commissioner General or an officer authorized by the Commissioner General, 
-is guilty of an offence. 
-Penalty: 
-365A fine of not less than K1,000.00 and not exceeding K50,000.00. 
-(2) Upon the conviction of a person for an offence against Subsection (1)(a) or 
-(b), the court may in addition to imposing  any penalty under Subsection (1), order 
-him, within a time specified in the order, to do the act which he has failed, refused or neglected to do, and a person who does not comply with such an order is guilty of a 
-further offence. 
-Penalty: 
-366A fine of not less than K1,000.00 and not exceeding K50,000.00. 
-(3) An order under Subsection (2) may b e  m a d e  o r a l l y  b y  t h e  c o u r t  t o  t h e  
-defendant, or may be in writing and served in such manner as is prescribed. 
-Division 2A.367 
-Certificates of Compliance. 
-354I. OBJECT. 
-368The object of this Division is to enab le the Commissioner General to obtain 
-information to ensure compliance by the taxpayer with any of the Acts administered 
-by the Commissioner General. 
-                                         
-365 Section 354H Subsection (1) amended by No. 22 of 2004, s. 93.  
-366 Section 354H Subsection (2) amended by No. 22 of 2004, s. 93.  
-367 Division IX.2A inserted by No 35 of 1984, s11; repealed and replaced by No 6 of 1986, s9.  
-s. 354J.  Income Tax 1959  
- 
- – 424 –  354J. APPLICATION. 
-369Notwithstanding the provisions of Division VI.2, this Division shall apply to 
-a business income payment made after 31 December 1992 where the payment is an eligible payment as defined in this Division. 
-354K. INTERPRETATION. 
-370In this Division, unless the contrary intention appears– 
-“certificate of compliance”  means a certificate issued by the Commissioner 
-General under this Division and in cludes an unexpired Nil Deduction 
-Authority issued under Section 298; 
-“contract”  means a contract, whether express or implied, whether or not in 
-writing and whether or not enforceable, or intended to be enforceable, 
-by legal proceedings; 
-“eligible payment”  means a payment of a kind declared by the Regulations 
-to be an eligible payment for the purposes of this Division and that is– 
-(a) made, or is liable to be made under which, in whole or in part, 
-involves the performance of work (whether or not by the person to 
-whom the payment is made or is liable to be made) but does not include– 
-(i) a payment of salary or wages; or 
-(ii) a payment under a contract that is a prescribed contract 
-for the purposes of Division III.14A; or 
-(iii) a payment of exempt income; or 
-(iv) a payment made to or by a trustee of the estate of a 
-bankrupt or the liquidator of a company that is being 
-wound up; and 
-(b) made for the performance of a contract prescribed for the purpose 
-of this Division; 
-“income reporting statement”  means a statement by the paying authority 
-on a form approved by Commissioner General containing details of payments to a person in respect of an eligible payment; 
-“payee”  means a person who receives or is likely to receive an eligible 
-payment; 
-“paying authority”  means a person who makes, or is likely to make an 
-eligible payment and– 
-(a) is not a natural person; or 
-                                                                                                                                   
-368 Section 354I repealed and replaced by No 6 of 1986, s9.  
-369 Section 354J repealed and replaced by No 6 of 1986, s9.  
-370 Section 354K repealed and replaced by No 6 of 1986, s9.  
-Income Tax 1959  s. 354L.
- 
- – 425 –  (b) is a natural person and the paym ent is not wholly or principally 
-of a private or domestic nature; 
-“paying authority registration”  means a document in the form approved by 
-the Commissioner General for the purposes of Section 354O; 
-“work”  includes– 
-(a) services; and 
-(b) the provision of materials or goods in connection with the 
-services; and 
-(c) any services of a professional, technical, or artistic nature. 
-354L. POWER TO ISSUE CERTIFICATES. 
-371(1) Subject to the requirements of th is Division, the Commissioner General 
-may, upon application by any person required to obtain a compliance certificate, issue a compliance certificate and such number of official copies as is deemed 
-necessary, to such person in relation to a specified period. 
-(2) Subject to Subsection (3), the Commissioner General shall not issue a 
-certificate of compliance to a person unless the Commissioner General is satisfied 
-that the person– 
-(a) maintains such accounting and taxati on records which correctly record 
-and explain the transactions and financial position of his business including a statement of income and expenditure over the relevant period and a statement of assets and liabilities; and 
-(b) conducts all financial transactions relating to the business through a 
-bank account or accounts that are separate from any private or domestic 
-account; and 
-(c) satisfactorily complies with his ob ligations relating to liability for 
-taxation. 
-(3) Notwithstanding the provisions of Su bsection (2), where the Commissioner 
-General is of the opinion that a person applying for a compliance certificate, and 
-having satisfied the requirements of Subsecti on (2), has assisted or has been involved 
-in aiding another person to avoid the requirements of Subsection (2), he may refuse 
-to issue a compliance certificate to such person. 
-(4) Where the Commissioner General having regard to– 
-(a) the purposes of this Division; and 
-(b) the special circumstances (if any) that exist or existed in relation to the 
-person; and 
-(c) such other matter as the Commissioner General considers relevant, 
-                                         
-371 Section 354L repealed and replaced by No 6 of 1986, s9.  
-s. 354M.  Income Tax 1959  
- 
- – 426 –  is of the opinion that it would be unreasonable to refuse to issue a certificate of 
-compliance to any person, he may issue such a person with a certificate of compliance. 
-(5) A compliance certificate issued under Subsection (1) shall remain in force 
-until the holder is notified by the Commissioner General that his certificate has been 
-cancelled. 
-354M. DUTY TO OBTAIN COMPLIANCE CERTIFICATE. 
-372(1) A person who– 
-(a) proposes to enter into a contract for which he would be entitled to 
-receive an eligible payment of K500.00 or more shall apply in writing to 
-the Commissioner General for a certificate of compliance to be issued under this Division; and 
-(b) is the holder of an unexpired certificate of compliance shall be deemed 
-to have complied with the requirements of this Subsection. 
-(2) A person, who fails to comply with the requirements of Subsection (1)(a), is 
-guilty of an offence. 
-Penalty: 
-373A fine of not less than K500.00 and not exceeding K5,000.00. 
-(3) Where the Commissioner General receives an application lodged under 
-Subsection (1) and the Commissioner General is satisfied that the applicant has met 
-the requirements of Section 354L(2), he ma y issue that person with a certificate of 
-compliance. 
-(4) A person who has been issued a nil deduction authority under Section 289 
-shall be deemed to have complied with the requirements of Subsection (1) until the expiration of the nil deduction authority he holds. 
-(5) A person who has been issued a certificate, or is the holder of an unexpired 
-nil deduction authority issued under Section 289, shall produce such certificate or nil 
-deduction authority to the paying authority with whom he intends to enter into a contract. 
-(6) A person, who fails to comply with the requirements of Subsection (5), is 
-guilty of an offence. 
-Penalty: 
-374A fine of not less than K500.00 and not exceeding K5,000.00. 
-354N. DUTIES OF A PAYING AUTHORITY. 
-375(1) A paying authority shall, prior to entering into a contract on which he 
-will be liable to make an eligible payment of K500.00 or more, require the person 
-                                         
-372 Section 354M repealed and replaced by No 6 of 1986, s9.  
-373 Section 354M Subsection (2) amended by No. 22 of 2004, s. 94.  
-374 Section 354M Subsection (6) amended by No. 22 of 2004, s. 94.  
-375 Section 354N repealed and replaced by No 6 of 1986, s9.  
-Income Tax 1959  s. 354N.
- 
- – 427 –  with whom the contract is to be made to produce to him a certificate of compliance 
-issued by the Commissioner General. 
-(2)376 [Repealed .] 
-(3) A paying authority shall, where he makes in relation to one contract an 
-eligible payment of K500.00 or more, or in relation to one payee eligible payments for 
-several contracts and the total amount paid exceeds K3,000.00 in any one year, 
-furnish an annual income reporting st atement containing the following:– 
-(i) the amount of the payment or payments made during the year; 
-(ii) the name and address of the payee or payees; 
-(iii) the income tax file number of the payee or payees; 
-(iv) the compliance certificate number or numbers of the payee or payees; 
-(v) in relation to an eligible payment that exceeds K500.00, a signed 
-declaration that prior to entering into the contract or contracts the payee had produced to him a certificate of compliance issued by the Commissioner General. 
-(4) A paying authority required to lodg e an annual income reporting statement 
-shall– 
-(a) complete and lodge the income reporting statement required under 
-Subsection (3) by 15 March in the succeeding year; and 
-(b) lodge a duplicate of the income re porting statement together with the 
-income tax return for the relevant year of income as required under Part IV. 
-(5) A paying authority, who fails to comply with the requirements of 
-Subsections (3) and (4), is guilty of an offence. 
-Penalty: 
-377A fine of not less than K500.00 but not exceeding K5,000.00. 
-(6) A paying authority shall keep a re gister containing particulars of all 
-eligible payments made and shall, when required to do so by the Commissioner 
-General, produce the register for inspection. 
-(7) A paying authority, who fails to comply with the requirements of 
-Subsection (6), is guilty of an offence. 
-Penalty: 378A fine of not less than K500.00 and not exceeding K5,000.00. 
-(8) A paying authority who makes a paym ent or payments not falling within 
-the provisions of Subsection (3) shall by March in the succeeding year furnish an 
-annual income reporting statement containing  a signed declaration that no eligible 
-payments were made exceeding K500.00 in relation to any one contract, and that the 
-total amounts paid to any one payee did not exceed K3,000.00 in that year. 
-                                         
-376 Section 354N(2) repealed by No 36 of 1994.  
-377 Section 354N Subsection (5) amended by No. 22 of 2004, s. 95.  
-378 Section 354N Subsection (7) amended by No. 22 of 2004, s. 95.  
-s. 354O.  Income Tax 1959  
- 
- – 428 –  (9) A paying authority, who fails to comply with the requirements of 
-Subsection (8) or makes a false declaration in an income reporting statement, is guilty of an offence. 
-Penalty: 
-379A fine of not less than K500.00 but not exceeding K5,000.00. 
-354O. REGISTRATION PAYING AUTHORITIES. 
-380(1) Subject to Subsection (2), a person who is a paying authority by virtue of 
-the provisions of this Division shall, before 15 January or within 14 days after the 
-person enters into a contract or becomes eligible to make an eligible payment, 
-complete a registration form approved by the Commissioner General. 
-(2) A person who is registered as a paying authority under Section 277 shall be 
-deemed to have complied with the requiremen ts of Subsection (1) until the expiration 
-of the registration he holds. 
-(3) A paying authority, who fails to comply with the requirements of 
-Subsection (1), is guilty of an offence. 
-Penalty: 381A fine of not less than K500.00 and not exceeding K5,000.00. 
-354P. VARIATION. 
-The Commissioner General may vary any of the requirements stated in 
-Sections 354L, 354M and 354N for the purpose of meeting the special circumstances of any case or class of cases. 
-354Q. REVOCATION OF CERTIFICATES. 
-(1) The Commissioner General, may, at any time, revoke a compliance 
-certificate. 
-(2) Where the Commissioner General revokes a compliance certificate, he shall 
-notify the person to whom the certificate was issued of such cancellation and state 
-the reason for cancellation. 
-(3) A person who is notified by the Commissioner General of a revocation 
-effected under Subsection (1) shall, within 14 days after receiving notice of revocation, return to the Commissioner General the certificate including all official 
-copies of the certificate in his possession. 
-(4) A person, who fails to comply with the requirements of Subsection (3), is 
-guilty of an offence. 
-Penalty: 
-382A fine of not less than K500.00 and not exceeding K5,000.00. 
-                                         
-379 Section 354N Subsection (9) amended by No. 22 of 2004, s. 95.  
-380 Section 354O repealed and replaced by No 6 of 1986, s9.  
-381 Section 354O Subsection (3) amended by No. 22 of 2004, s. 96.  
-382 Section 354Q Subsection (4) amended by No. 22 of 2004, s. 97.  
-Income Tax 1959  s. 354R.
- 
- – 429 –  354R. CANCELLATION OF PAYING AUTHORITY REGISTRATION. 
-(1) The Commissioner General may– (a) upon application in writing by a paying authority setting out his 
-reasons for seeking a cancellati on of his registration; or 
-(b) for any other reason, 
-cancel the registration of a paying au thority and the Commissioner General shall 
-notify the paying authority of such cancellation. 
-(2) A cancellation under Subsection (1) sh all take effect from the date specified 
-in the notice of cancellation. 
-354S. NOTIFICATION AND REVIEW OF DECISIONS. 
-(1) Where the Commissioner General makes a decision on an application 
-under Section 354M or revocation under Section 354Q, the Commissioner General 
-shall give notice in writing of his decision to the applicant. 
-(2) Where a person has been notified of a decision by the Commissioner 
-General made under this section, and is dissatisfied with that decision, the person may, within 60 days after service on the person of the notice of decision by the 
-Commissioner General, lodge with the Commissioner General an objection in writing 
-against the decision stating fully and in detail the grounds on which the person 
-relies. 
-(3) The provisions of Division V.2 (other than Section 245) apply in relation to 
-an objection made under Subsection (2) in a like manner as those provisions apply in 
-relation to an objection against an assessment. 
-354T. OFFENCES. 
-A person who– 
-(a) alters a certificate of compliance or produces to a paying authority a 
-certificate of compliance or an o fficial copy thereof which has been 
-altered without the authority of the Commissioner General; or 
-(b) without lawful excuse, has in his possession a forgery or colourable 
-imitation of a certificate of compliance; or 
-(c) falsely pretends to be the person named in a certificate of compliance; or 
-(d) by the production of a document other than a certificate of compliance 
-that is for the time being in fo rce, causes a paying authority to 
-contravene the provisions of Section 354N(1) or (3); or 
-(e) makes, for the purposes of this Division or Regulations prescribing 
-matters in relation to this Division, a declaration that is false or 
-misleading in any particular, 
-is guilty of an offence. 
-s. 354U.  Income Tax 1959  
- 
- – 430 –  Penalty: 383A fine of not less than K1,000.0 0 and not exceeding K50,000.00 or 
-imprisonment for 12 months, or both. 
-354U. JOINDER OF CHARGES UNDER THIS DIVISION. 
-(1) Charges against the same person for any number of offences against this 
-Division may be joined for any complaint if those charges are founded on the same 
-facts or forms, or are part of, a series of offences of the same or similar character. 
-(2) Where more than one charge is included in the same complaint in 
-pursuance of Subsection (1), particulars of each offence charged shall be set out in a 
-separate paragraph. 
-(3) All charges so joined shall be tried together unless the court considers it 
-just that any charge should be tried sepa rately and makes an or der to that effect. 
-(4) If a person is found guilty of more than one offence, the court may, if it 
-thinks fit, impose one penalty in respect of all offences of which the person had been 
-found guilty, but the penalty shall not exceed the sum of the maximum penalties that 
-could have been imposed if penalties were imposed for each offence separately. 
-354V. POWER OF THE COMMISSIONER GENERAL TO OBTAIN 
-INFORMATION. 
-Section 366 applies, for the purposes of this Division, as if the reference in 
-Subsection (1)(b) of that section to a pers on’s income or assessment were a reference 
-to a matter relevant to the administration of this Division. 
-354W. DECLARATIONS. 
-Any form that is approved by the Commissioner General for the purposes of 
-this Division may require a declaration to be made by the person using the form. 
-354X. TAXPAYER TO KEEP RECORDS. 
-(1) A compliance certificate issued under Section 354M and the income 
-reporting statement required under Section 354N shall be retained for a period of seven years after the completion of the transactions, acts or operations to which they relate. 
-(2) A person, who fails to comply with the requirements of Subsection (1), is 
-guilty of an offence. 
-Penalty: 
-384A fine of not less than K500.00 but not exceeding K5,000.00. 
-                                         
-383 Section 354T Amended by No. 22 of 2004, s. 98.  
-384 Section 354X Subsection (2) amended by No. 22 of 2004, s. 99.  
-Income Tax 1959  s. 354Y.
- 
- – 431 –  354Y. TRUSTEE. 
-A payment made by a natural person shall be taken not to be of a private or 
-domestic nature if it is made by the pers on is his capacity as a trustee of a trust 
-estate or as a member of a religious, char itable, social, cultural, recreational or other 
-organisation or body. 
-354Z. SPECIAL PROVISIONS RELATING TO PARTNERSHIPS. 
-(1) Subject to this section, this Division applies in relation to the making and 
-receipt of payments by a partnership as if that partnership were a person. 
-(2) Where, but for this subsection, an obligation would be imposed on a 
-partnership by the operation of Subsection (1), the obligation may be discharged by 
-any of the partners. 
-(3) Where, by virtue of the operation of Subsection (1), an amount payable 
-under this Division by a partnership, the pa rtners are jointly and severally liable to 
-pay that amount. 
-(4) Where, by virtue of the operation of Subsection (1), an offence against this 
-D iv is ion  is deemed to have bee n  c ommitte d by a partnership, that offence shall be 
-deemed to have been committed by each of the partners. 
-354ZA. PROSECUTIONS. 
-A prosecution for an offence against any of the provisions of this section may 
-be commenced at any time. 
-Division 3. 
-Miscellaneous. 
-355. AGENTS AND TRUSTEES. 
-With respect to every agent and with respect also to every trustee, the 
-following provisions apply:– 
-(a) He is answerable as taxpayer for the doing of all such things as are 
-required to be done by virtue of this Act in respect of the income derived by him in his representative capacity, or derived by the principal by 
-virtue of his agency, and for the payment of tax or salary or wages tax 
-on that income. 
-(b) He shall make the returns in respect of that income and be assessed on 
-that income, but in his representative capacity only, and each return 
-and assessment shall, except as otherwise provided by this Act, be 
-separate and distinct from any other. 
-(c) If he is a trustee of the estate of a deceased person, the returns shall be 
-the same as far as practicable as the deceased person, if living, would 
-have been liable to make. 
-s. 356.  Income Tax 1959  
- 
- – 432 –  (d) He is, by force of this section, authorized and required to retain from 
-time to time out of any money that comes to him in his representative capacity so much as is sufficient to  pay the tax or salary or wages tax 
-that is or will become due in respect of the income. 
-(e) He is, by force of this section, made personally liable for the tax or 
-salary or wages tax payable in respect of the income to the extent of any 
-amount that he has retained, or sh ould have retained, under Paragraph 
-(d), but he is not otherwise personally liable for the tax or salary or wages tax. 
-(f) He is, by force of this section, indemnified for all payments that he 
-makes in pursuance of this Act or of any requirement of the Commissioner General. 
-(g) Where, as one of two or more joint agents or trustees, he pays an 
-amount for which they are jointly liable, the other or others are liable to 
-pay him each his equal shar e of the amount so paid. 
-(h) For the purpose of ensuring the payment of tax or salary or wages tax, 
-the Commissioner General has the same remedies against attachable 
-property of any kind vested in or under the control of management or in 
-the possession of an agent or trustee as he would have against the 
-property of any other taxpayer in respect of tax or salary or wages tax. 
-356. PERSON IN RECEIPT OR CONTROL OF MONEY FOR NON-
-RESIDENT. 
-(1) Subject to this Act, the following provisions apply with respect to every 
-person having the receipt, control or disposal of money belonging to a non-resident who derives income from a source in Papua New Guinea or who is a shareholder, 
-debenture holder or depositor in a company deriving income from a source in Papua 
-New Guinea:– 
-(a) He shall, when required by the Commissioner General, pay the tax or 
-salary or wages tax due and payable by the non-resident. 
-(b) He is, by force of this section, authorized and required to retain from 
-time to time out of any money that comes to him on behalf of the non-
-resident so much as is sufficient to pay the tax or salary or wages tax 
-that is or will become due by the non-resident. 
-(c) He is, by force of this section, made personally liable for the tax or 
-salary or wages tax payable by him on behalf of the non-resident to the extent of any amount that he has retained, or should have retained, 
-under Paragraph (b), but he is not otherwise personally liable for the 
-tax or salary or wages tax. 
-(d) He is, by force of this section, indemnified for all payments that he 
-makes in pursuance of this Act or of any requirement of the 
-Commissioner General. 
-Income Tax 1959  s. 357.
- 
- – 433 –  (2) A person who is liable to pay money to a non-resident shall be deemed to be 
-a person having the control of money belo nging to the non-resident, and all money 
-due by him to the non-resident shall be deemed to be money that comes to him on behalf of the non-resident. 
-(3) Where the State, an authority of the State or a public authority constituted 
-by or under an Act, a Provincial Govern ment, a local government body, or a local 
-level government body by whatever name known established by a provincial law has the receipt, control or disposal of money belonging to a non-resident, this section 
-(other than Subsection (1)(c)) applies to and in relation to the State, authority of the 
-State or public authority, Provincial Government, local government or local level 
-government, as the case may be, in the same manner as it applies to and in relation 
-to any other person. 
-357. PERSON PAYING ROYALTY TO NON-RESIDENT. 
-(1) The object of this section is to facilitate the collection of income tax from 
-non-residents in relation to royalties derived by them, such tax being referred to in 
-this section as “royalty tax” , and this section shall be construed and administered 
-accordingly. 
-(2) Where a person pays, is liable to pay or credits a royalty to a non-resident 
-the person shall deduct from the royalty– 
-(a) where the recipient is an associated person–30% of the gross amount of 
-the royalty; or 
-(b) where the recipient is not an associated person–10% of the gross 
-amount of the royalty; or 
-(c) where Subsection (3) applies, the amount ascertained from the 
-Commissioner General in accordance with that subsection. 
-(3) A person who is liable to pay money as or by way of royalty (being an 
-amount that consists of or includes an amount of assessable income from mining 
-operations or assessable income from petroleum operations) to a non-resident shall, before making any payment to or on behalf of that non-resident, furnish to the 
-Commissioner General a statement of the amount of the royalty due to the non-
-resident and ascertain from the Commission er General the amount, if any, to be 
-retained in respect of tax due, or which may become due, by the non-resident. 
-(4)
-385 386A person, other than the State, or an authority of the State, who does 
-not make a deduction from a royalty as required by this section is guilty of an offence 
-against this Act punishable upon conviction by a fine of not less than K500.00 and 
-not exceeding K5,000.00. 
-(5) Where a person is convicted under Su bsection (4), the Court may order the 
-person to pay, in addition to any fine, an  amount not exceeding the amount required 
-to be deducted under Subsection (2). 
-                                         
-385 Section 357 Subsection (4) amended by No. 22 of 2004, s. 100.  
-386 Section 357 Subsection (4) amended by No. 22 of 2004, s. 100.  
-s. 357.  Income Tax 1959  
- 
- – 434 –  (6) Where a person has contravened Subsection (2) by reason of having made a 
-deduction at the rate referred to in Subsection (2)(b) and not the rate referred to in Subsection (2)(a), it shall be a defence if the person proves, on the balance of probabilities, that he did not know and could not reasonably have known that the recipient was an associated person. 
-(7) Where a person has made a deduction from a royalty and that deduction 
-was made, or purports to have been made, under Subsection (2), that person shall, within 21 days after the end of the month in which the royalty was paid, became liable to be paid or was credited– 
-(a) pay to the Commissioner General an amount equal to the deduction; 
-and 
-(b) furnish to the Commissioner General a statement in the form 
-authorized by the Commissioner General signed by or on behalf of the person who made the deduction. 
-(8) A person making a payment in pursuance of this section shall be deemed to 
-have been acting under the authority of the taxpayer and of all other persons concerned and is, by force of this subsection, indemnified in respect of that payment. 
-(9) Where an amount (in this subsection referred to as the “principal 
-amount” ) payable to the Commissioner General by a person by virtue of Subsection 
-(7) remains unpaid after the end of the period within which it is required to be paid– 
-(a) the principal amount continues to be payable by the person to the 
-Commissioner General; and 
-(b) the person is liable to pay to the Commissioner General by way of 
-penalty an amount calculated at the rate of 20% per annum from the 
-end of that period on so much of the principal amount as remains 
-unpaid. 
-(10) The Commissioner General may, in any case, for reasons that he thinks 
-sufficient, remit any penalty payable under Subsection (9), or any part of such a 
-penalty. 
-(11) A person, other than the State, or an authority of the State, who fails to 
-comply with Subsection (7)(a) is guilty of an offence. 
-Penalty: 
-387A fine of not less than K500.00 and not exceeding K5,000.00 or 
-imprisonment for a period not exceeding six months, or where the 
-person is a company, a fine of not less than K1,000.00 and not 
-exceeding K50,000.00. 
-(12) A person, other than the State, or an authority of the State, who fails to 
-comply with Subsection (7)(b) is guilty of an offence. 
-Penalty: A fine not exceeding K500.00. 
-                                         
-387 Section 357 Subsection (11) amended by No. 22 of 2004, s. 100.  
-Income Tax 1959  s. 357.
- 
- – 435 –  (13) Where in a fiscal year a non-resident  who has derived or is about to derive 
-income by way of royalties, seeks leav e in writing to adopt a basis of annual 
-assessment by virtue of Section 7 of the Income Tax, Dividend (Withholding) Tax and 
-Interest (Withholding) Tax Rates Act 1984 , the Commissioner General may so grant 
-leave, provided that it is established to his satisfaction that the non-resident shall 
-not default in either the lodgement of that return or in the payment of any tax due or 
-which may become due in respect of the royalty income. 
-(14) For the purposes of Subsection (1 3), the Commissioner General may seek 
-an undertaking in writing from a person wh o or which pays or is about to pay money 
-as or by way of royalty to a non-resident, to the effect that should the non-resident 
-default in respect of the provisions to Subsection (13), that person shall pay any tax unpaid by reason of that default. 
-(15) An amount payable to the Commissioner General under the provisions of 
-this section is a debt due to the State and payable to the Commissioner General, and 
-may be sued for and recovered in a court of competent jurisdiction by the 
-Commissioner General suing in his official name. 
-(16) In an action against a person for the recovery of an amount payable to the 
-Commissioner General under the provisions of this section a certificate in writing 
-signed by the Commissioner General or an Assistant Commissioner certifying that– 
-(a) the person named in the certificate paid, was liable to pay or credited a 
-royalty to a non-resident; and 
-(b) the sum specified in the certificate was, at the date of the certificate, 
-due by that person to the State in  respect of amounts payable to the 
-Commissioner General under the provisions of this section, 
-is evidence of the matters stated in the certificate. 
-(17) A person who receives, is entitled to receive or is credited with a royalty is 
-liable to pay by way of an instalment of ro yalty tax, an amount equal to the amount 
-required to be deducted. 
-(18) An amount deducted and paid to the Commissioner General pursuant to 
-Subsection (2) shall be deemed to be an instalment of royalty tax paid on behalf of a 
-non-resident who received, was entitled to receive or was credited with the royalty. 
-(19) Without limiting the powers of the Commissioner General to raise or 
-amend assessments where a person has derived royalty income to which this section applies during a year of income and the pers on has not lodged a return in relation to 
-that income at or before the end of the next succeeding year of income, there shall be 
-deemed to be an assessment of royalty tax equal to the sum of the amounts of instalments paid by or on behalf of the person. 
-(20) In any assessment in relation to a year of income in respect of royalty 
-income to which this section applies, a person by or on whose behalf an instalment of 
-royalty tax has been paid is entitled to a credit equal to the sum of the instalments so 
-paid. 
-s. 358.  Income Tax 1959  
- 
- – 436 –  358. PAYMENT OF TAX BY BANKER. 
-Where any income of a person out of Papua New Guinea is paid into the 
-account of that person with a banker, the Commissioner General may, by notice in writing to the banker, appoint him to be the person’s agent in respect of the money so 
-paid so long as the banker is indebted in respect of that money and, upon notice so 
-being given to the banker, the banker shall be deemed to be that person’s agent 
-accordingly. 
-359. RECOVERY OF TAX PAID ON BEHALF OF ANOTHER PERSON. 
-A person who, in pursuance of this Act, pays any tax or salary or wages tax for 
-or on behalf of any other person may recover the amount of that tax or salary or 
-wages tax from that other person as a debt, together with the costs of recovery, in any court of competent jurisdiction, or may re tain or deduct the amount of that tax or 
-salary or wages tax out of any money in his hands belonging or payable to that other person. 
-360. CONTRIBUTION FROM JOINT TAXPAYERS. 
-Where two or more persons are jointly liabl e to pay tax or salary or wages tax, 
-they are each liable for the whole tax or salary or wages tax, but any of them who has 
-paid the tax or salary or wages tax in resp ect of any of the taxable income or income 
-derived by way of salary or wages– 
-(a) is entitled to receive by way of contribution from any other of those 
-persons a sum bearing the same proportion to the tax or salary or wages 
-tax as that other person’s share of the taxable income or income derived 
-by way of salary or wages bears to the whole taxable income or income derived by way of salary or wages; and 
-(b) may– 
-(i) recover that sum from that other person in any court of 
-competent jurisdiction; or 
-(ii) retain or deduct that sum out of any money in his hands 
-belonging or payable to that other person. 
-361. CONTRACTS OR ARRANGEMENTS TO EVADE TAX. 
-(1) In this section– 
-“arrangement”  means any contract, agreement, plan, or understanding 
-(whether enforceable or unenforceable) including all steps and 
-transactions by which it is carried into effect; 
-“liability”  includes a potential or prospective liability in respect of future 
-income or taxable gain; 
-“tax avoidance”  includes– 
-Income Tax 1959  s. 361.
- 
- – 437 –  (a) directly or indirectly altering the incidence of any income tax, 
-dividend (withholding) tax, specif ic gains tax or salary or wages 
-tax; 
-(b) directly or indirectly relieving any person from liability to pay 
-any income tax, dividend (withholding) tax, specific gains tax or 
-salary or wages tax or make any return required to be made under this Act; 
-(c) directly or indirectly defeating, avoiding, evading, reducing or 
-postponing any duty or liability imposed on any person by this 
-Act; or 
-(d) preventing the operation of this Act in any respect. 
-(2) Every arrangement made or entered into, whether before or after the 
-commencement of Section 11 of the Income Tax (Amendment No 3) Act  1978, is 
-absolutely void as against the Commissioner General for income tax, dividend 
-(withholding) tax, specific gains tax or salary or wages tax purposes or in regard to 
-any proceeding under this Act if and to the extent that, directly or indirectly– 
-(a) its purpose or effect is tax avoidance; or 
-(b) where it has two or more purposes or effects, one of its purposes or 
-effects (not being a merely incidental purpose or effect) is tax avoidance, 
-whether or not any other of its purposes or effects relate to, or are 
-referable to, ordinary business or family dealings, 
-whether or not any person affected by that arrangement is a party to the 
-arrangement. 
-(3) Where an arrangement is void by virtue of Subsection (2), the assessable 
-income, the non-assessable income, taxable gains and the salary or wages income of 
-any person affected by that arrangement sh all, for the purposes of assessing that 
-person’s liability to income tax, dividend  (withholding) tax, specific gains tax or 
-s a l a r y  o r  w a g e s  t a x ,  b e  a d j u s t e d  i n  s u c h  m a n n e r  a s  t h e  C o m m i s s i o n e r  G e n e r a l  
-considers appropriate so as to counteract any tax advantage obtained by that person 
-from or under that arrangement and, wi thout limiting the generality of this 
-subsection, the Commissioner General may have regard to such income as in his opinion– 
-(a) that person would have, or might be expected to have, or would in all 
-likelihood have, derived if that a rrangement had not been made or 
-entered into; or 
-(b) that person would have derived if he had been entitled to the benefit of 
-all income or taxable gain, or of such part thereof as the Commissioner General considers proper, derived by any other person as a result of that 
-arrangement. 
-(4) Where any income is included in th e salary or wages income, assessable 
-income or, as the case may be, in the non-assessable income of any person pursuant 
-to Subsection (3), then, for the purposes of this Act, that income shall be deemed to 
-s. 361.  Income Tax 1959  
- 
- – 438 –  have been derived by that person and shall be deemed not to have been derived by 
-any other person. 
-(4A) Where an arrangement referred to in this section purports to structure an 
-employee’s pay package, and the purpose or one of the purposes or effect of such arrangement is to avoid the paym ent of salary or wages tax– 
-(a) the employer, who is a party to such arrangement, in addition to any 
-other penalty stipulated under this section, is liable to a fine of not less than K5,000.00 and not exceeding K50,000.00; and 
-(b) the employee for whom the arrangement is made shall be assessable to 
-tax on the full amount of the benefit without regard to the exempt 
-amounts stipulated under Section 65E(1). 
-(5) Without limiting the generality of Su bsections (1) to (4) (inclusive), but 
-subject to Subsection (6) where in any year  of income a person sells or otherwise 
-disposes of any shares in a company under an arrangement (being an arrangement of 
-a kind referred to in Subsection (2)) under which that person receives or is credited 
-with, or there is dealt with on his behalf, any consideration (whether in money or in 
-money’s worth) for the sale or other disposal, being consideration the whole or, as the case may be, a part of which, in the opinio n of the Commissioner General, represents 
-or is equivalent to or is in substitution  for any amount which, if that arrangement 
-had not been made or entered into, that person– 
-(a) would have derived or would derive; or 
-(b) might be expected to have derived or to derive; or 
-(c) in all likelihood would have derived or would derive, 
-as income by way of dividends or taxable gains in that or any subsequent year or 
-years of income, whether in one sum in any of those years or otherwise, an amount 
-equal to the value of that consideration or, as the case may be, of that part of that 
-consideration, shall be deemed to be a dividend or a taxable gain paid by the company and derived by that person in the first-mentioned year of income. 
-(6) Subsection (5) shall not apply where specific gains tax has been paid in 
-respect of a gain under Division III.14B wh ere the calculation of the taxable gain is 
-based upon the taxpayer’s share of undistributed profits. 
-(7) A person who, with intent to defraud the State– (a) directly or indirectly alters the incidence of any income tax, dividend 
-(withholding) tax, specific gains tax or salary or wages tax; or 
-(b) directly or indirectly relieves any person from liability to pay any 
-income tax, dividend (withholding) tax, specific gains tax or salary or 
-wages tax or make any return required to be made under this Act; or 
-(c) directly or indirectly defeats, avoids, evades, reduces or postpones any 
-duty or liability imposed on any person by this Act, 
-is guilty of an offence. 
-Income Tax 1959  s. 362.
- 
- – 439 –  Penalty: 388In the case of a natural person – A fine of not less than K1,000.00 
-and not exceeding K50,000.00 and a term of imprisonment not exceeding five years; and 
-In the case of a company – A fine of not less than K1,000.00 and not exceeding 
-K50,000.00 
-(8) A prosecution for an offence against this section may be commenced at any 
-time. 
-362. COVENANT BY MORTGAGOR TO PAY TAX. 
-(1) A covenant or stipulation in a mortga ge that has or purports to have the 
-purpose or effect of imposing on the mort gagor the obligation of paying tax on the 
-interest to be paid under the mortgage– 
-(a) if the mortgage was entered into on or before 31 January 1959–is not 
-valid to impose on the mortgagor th e obligation of paying tax to any 
-greater amount than the amount (if any) that would have been payable 
-by the mortgagor if his taxable income consisted solely of a sum 
-equivalent to the amount of intere st to be paid under the mortgage 
-without taking into account any tax payable on that interest; and 
-(b) if the mortgage was entered into after that date–is absolutely void. 
-(2) A covenant or stipulation in a mortgage, whether entered into before or 
-after the commencement of this Act, that has or purports to have the purpose or effect of including in or adding to the interest payable, in any specified 
-circumstances, by the mortgagor any amount in respect of tax payable by the 
-mortgagee upon the interest to be paid under the mortgage is void to the extent only to which it has or purports to have that purpose or effect. 
-(3) Where, in a mortgage, provision is made for the reduction of the rate or 
-amount of interest in the event of prompt payment of the interest or in any other 
-circumstances, and for the rate or amount of that reduction to be diminished by or in 
-proportion to any amount of tax payabl e by the mortgagee, the portion of the 
-provision that provides for that diminution is void, and the reduction of the rate or amount of interest takes effect as if the portion of the provision that provides for that 
-diminution had not been inserted. 
-(4) A provision in a mortgage by or und er which it is provided that any tax 
-payable by the mortgagee, or any portion of  that tax, shall or may be taken into 
-account for the purpose of fixing, measuring or calculating the rate of interest payable under the mortgage or any reduction or alteration of that rate is, to the 
-extent to which it provides for tax to be so taken into account (but not otherwise), 
-void, whether the provision is in the form of a covenant or agreement to pay interest, or a proviso or a stipulation for an alternative, substituted or reduced rate of interest instead of a higher rate payable by the mortgagor pursuant to such a covenant or 
-agreement, or otherwise. 
-                                         
-388 Section 361 Subsection (7) amended by No. 22 of 2004, s. 101.  
-s. 363.  Income Tax 1959  
- 
- – 440 –  (5) In this section– 
-“mortgage”  includes any charge, lien or encumbrance to secure the 
-repayment of money, and any collat eral or supplementary agreement, 
-whether in writing or otherwise, and whether or not it is one by which the terms of any mortgage are varied or supplemented, or the due date 
-for the payment of money secured by mortgage is altered or an 
-extension of time is granted; 
-“tax”  means income tax or dividend (withholding) tax. 
-363. PERIODICAL PAYMENTS IN THE NATURE OF INCOME. 
-Where under any contract, agreement or  arrangement made or entered into 
-orally or in writing, either before or af ter the commencement of this Act, a person 
-assigns, conveys, transfers or disposes of any property on terms and conditions that 
-include the payment for the assignment, conveyance, transfer or disposal of the 
-property by periodical payments that, in the opinion of the Commissioner General, 
-are either wholly or in part really in the nature of income of that person, such of 
-those payments as are derived in the year of income shall, to the extent to which they 
-are in that opinion in the nature of inco me, be included in his assessable income. 
-364. TAXPAYER TO KEEP RECORDS. 
-(1) Subject to Subsections (2) and (3), a person carrying on a business shall 
-keep in Papua New Guinea, in the English language, sufficient records of his income 
-and expenditure to enable his assessable income and allowable deductions to be 
-readily ascertained, and shall retain those records in Papua New Guinea for a period 
-of at least seven years after the completion of the transactions, acts or operations to which they relate. 
-Penalty: 
-389A fine of not less than K500.00 and not exceeding K5,000.00. 
-(2) The Commissioner General may, by no tice in writing and subject to such 
-conditions as he thinks fit to impose, permit a person carrying on business to keep records referred to in Subsection (1) outside of Papua New Guinea, and that person, when so keeping those records, shall comp ly with the conditions specified in the 
-notice. 
-Penalty: 
-390A fine of not less than K500.00 and not exceeding K5,000.00. 
-(3) This section does not require the preservation of any records– 
-(a) in respect of which the Commissioner General has notified the taxpayer 
-that their preservation is not required; or 
-(b) of a company that has gone into liquidation and which has been finally 
-dissolved. 
-                                         
-389 Section 364 Subsection (1) amended by No. 22 of 2004, s. 102.  
-390 Section 364 Subsection (2) amended by No. 22 of 2004, s. 102.  
-Income Tax 1959  s. 365.
- 
- – 441 –  (4) For the purposes of this section, a taxpayer shall be deemed to be keeping 
-records in the English language if he k eeps records stored in magnetic tapes or 
-computer disks or other information or st orage devices which are readily accessible 
-and convertible into written form in the English language. 
-365. ACCESS, ETC., TO BOOKS, ETC. 
-(1) Subject to this section, the Commissi oner General, or an officer authorized 
-by him in that behalf, shall at all times have full and free access to all buildings, 
-places, computers, books, documents, records, papers and other information storage 
-devices for any of the purposes of this Act,  and for that purpose may seize, retain and 
-remove for inspection or make extracts from or copies of any such computer, book, 
-documentary or paper records. 
-(2) An officer is not entitled to remain on or in any building or place under this 
-section if, on being requested by the occupier of the building or place for proof of authority, the officer does not produce an authority in writing signed by the 
-Commissioner General stating that the officer is authorized to exercise powers under 
-this section. 
-(3) The occupier of a building or place en tered or proposed to be entered by the 
-Commissioner General, or by an officer under Subsection (1), shall provide the 
-Commissioner General or the officer with all reasonable facilities and assistance for 
-the effective exercise of powers under this section. 
-(4)
-391 [Repealed .] 
-366. COMMISSIONER GENERAL MAY OBTAIN INFORMATION AND 
-EVIDENCE. 
-(1) The Commissioner General may, by notice in writing, require a person, 
-whether a taxpayer or not, including a person employed in the Public Service or by 
-an authority constituted by or under a law of Papua New Guinea– 
-(a) to furnish him with such information as he may require; and 
-(b) to attend and give evidence before him or before any officer authorized 
-by him in that behalf concerning hi s or any other person’s income or 
-assessment, and may require him to produce all books, documents and 
-other papers in his custody or under his control relating to that income 
-or assessment. 
-(2) The Commissioner General may require the information or evidence 
-referred to in Subsection (1) to be given on  oath, and verbally or in writing, and for 
-that purpose he or the officer so authorized by him may administer on oath. 
-(3) The Regulations may prescribe scales of expenses to be allowed to persons 
-required under this section to attend. 
-                                         
-391 Section 365(4) repealed by No 35 of 1998, s26.  
-s. 367.  Income Tax 1959  
- 
- – 442 –  367. HARDSHIP RELIEF. 
-(1) There shall be a Hardship Relief Board comprising of– (a) the Commissioner General; and 
-(b) the Commissioner of Taxation; and 
-(c) the Commissioner of Customs; and 
-(d) the Secretary for Finance, 
-or of such substitutes for all or any of them as the Minister appoints from time to 
-time. 
-(2) In any Board proceedings– (a) the Commissioner General or his substitute shall be the Chairman of 
-the Board and in the case of a tied vote the Chairman shall have an 
-additional casting vote; and 
-(b) the Commissioner General or his substitute and any two of the other 
-Board members or their respective  substitutes shall constitute a 
-quorum; and 
-(c) the decision of the majority shall prevail. 
-(3) In any case where it is shown to the satisfaction of the Board that a 
-taxpayer (being a natural person) is in such impecunious circumstances or is 
-deceased and the exaction of the full amount of any tax (assessed or charged or imposed under this Act) will entail serious financial hardship on the taxpayer or the 
-beneficiaries of the deceased taxpayer, th e Board may release the taxpayer or the 
-trustee of the estate of the deceased taxpayer, as the case may be, wholly or in part 
-from tax liability. 
-(4) Where the amount of the tax liabi lity does not exceed K1,000.00 all the 
-powers conferred on the Board may be exercised by the Commissioner General and notwithstanding the other provisions of this section, the Board shall be deemed to 
-consist of the Commissioner General. 
-368
-392. [ REPEALED .] 
-369. REGULATIONS. 
-The Head of State, acting on advice may make regulations, not inconsistent 
-with this Act, prescribing all matters that by this Act are required or permitted to be prescribed, or that are necessary or convenient to be prescribed, for giving effect to this Act and, in particular, prescribing penalties of not less than K40.00 and not 
-exceeding K500.00 for any breach of the regulations. 
- 
- 
-                                         
-392 Section 368 repealed by No 36 of 1976.  
-Income Tax 1959  s. 369.
- 
- – 443 –  Office of Legislative Counsel, PNG 
+177 Section 155D Subsection (2) amended by No. 22 of 2004, s. 28; Subsection (2) amended by No. 22 of
